@@ -1,0 +1,4033 @@
+date,zone_id,collection_type,waste_tons
+2024-01-01,A,MSW_total,5394.0
+2024-01-01,A,MSW_total,5394.0
+2024-02-01,A,MSW_total,5046.0
+2024-02-01,A,MSW_total,5046.0
+2024-03-01,A,MSW_total,5394.0
+2024-03-01,A,MSW_total,5394.0
+2024-04-01,A,MSW_total,5220.0
+2024-04-01,A,MSW_total,5220.0
+2024-05-01,A,MSW_total,5394.0
+2024-05-01,A,MSW_total,5394.0
+2024-06-01,A,MSW_total,5220.0
+2024-06-01,A,MSW_total,5220.0
+2024-07-01,A,MSW_total,5394.0
+2024-07-01,A,MSW_total,5394.0
+2024-08-01,A,MSW_total,5394.0
+2024-08-01,A,MSW_total,5394.0
+2024-09-01,A,MSW_total,5220.0
+2024-09-01,A,MSW_total,5220.0
+2024-10-01,A,MSW_total,5394.0
+2024-10-01,A,MSW_total,5394.0
+2024-11-01,A,MSW_total,5220.0
+2024-11-01,A,MSW_total,5220.0
+2024-12-01,A,MSW_total,5394.0
+2024-12-01,A,MSW_total,5394.0
+2025-01-01,A,MSW_total,5394.0
+2025-01-01,A,MSW_total,5394.0
+2025-02-01,A,MSW_total,4872.0
+2025-02-01,A,MSW_total,4872.0
+2025-03-01,A,MSW_total,5394.0
+2025-03-01,A,MSW_total,5394.0
+2025-04-01,A,MSW_total,5220.0
+2025-04-01,A,MSW_total,5220.0
+2025-05-01,A,MSW_total,5394.0
+2025-05-01,A,MSW_total,5394.0
+2025-06-01,A,MSW_total,5220.0
+2025-06-01,A,MSW_total,5220.0
+2025-07-01,A,MSW_total,5394.0
+2025-07-01,A,MSW_total,5394.0
+2025-08-01,A,MSW_total,5394.0
+2025-08-01,A,MSW_total,5394.0
+2025-09-01,A,MSW_total,5220.0
+2025-09-01,A,MSW_total,5220.0
+2025-10-01,A,MSW_total,5394.0
+2025-10-01,A,MSW_total,5394.0
+2025-11-01,A,MSW_total,5220.0
+2025-11-01,A,MSW_total,5220.0
+2025-12-01,A,MSW_total,5394.0
+2025-12-01,A,MSW_total,5394.0
+2024-01-01,A,dry_non_recyclable,2589.12
+2024-02-01,A,dry_non_recyclable,2422.08
+2024-03-01,A,dry_non_recyclable,2589.12
+2024-04-01,A,dry_non_recyclable,2505.6
+2024-05-01,A,dry_non_recyclable,2589.12
+2024-06-01,A,dry_non_recyclable,2505.6
+2024-07-01,A,dry_non_recyclable,2589.12
+2024-08-01,A,dry_non_recyclable,2589.12
+2024-09-01,A,dry_non_recyclable,2505.6
+2024-10-01,A,dry_non_recyclable,2589.12
+2024-11-01,A,dry_non_recyclable,2505.6
+2024-12-01,A,dry_non_recyclable,2589.12
+2025-01-01,A,dry_non_recyclable,2589.12
+2025-02-01,A,dry_non_recyclable,2338.56
+2025-03-01,A,dry_non_recyclable,2589.12
+2025-04-01,A,dry_non_recyclable,2505.6
+2025-05-01,A,dry_non_recyclable,2589.12
+2025-06-01,A,dry_non_recyclable,2505.6
+2025-07-01,A,dry_non_recyclable,2589.12
+2025-08-01,A,dry_non_recyclable,2589.12
+2025-09-01,A,dry_non_recyclable,2505.6
+2025-10-01,A,dry_non_recyclable,2589.12
+2025-11-01,A,dry_non_recyclable,2505.6
+2025-12-01,A,dry_non_recyclable,2589.12
+2024-01-01,A,dry_recyclable,647.28
+2024-02-01,A,dry_recyclable,605.52
+2024-03-01,A,dry_recyclable,647.28
+2024-04-01,A,dry_recyclable,626.4
+2024-05-01,A,dry_recyclable,647.28
+2024-06-01,A,dry_recyclable,626.4
+2024-07-01,A,dry_recyclable,647.28
+2024-08-01,A,dry_recyclable,647.28
+2024-09-01,A,dry_recyclable,626.4
+2024-10-01,A,dry_recyclable,647.28
+2024-11-01,A,dry_recyclable,626.4
+2024-12-01,A,dry_recyclable,647.28
+2025-01-01,A,dry_recyclable,647.28
+2025-02-01,A,dry_recyclable,584.64
+2025-03-01,A,dry_recyclable,647.28
+2025-04-01,A,dry_recyclable,626.4
+2025-05-01,A,dry_recyclable,647.28
+2025-06-01,A,dry_recyclable,626.4
+2025-07-01,A,dry_recyclable,647.28
+2025-08-01,A,dry_recyclable,647.28
+2025-09-01,A,dry_recyclable,626.4
+2025-10-01,A,dry_recyclable,647.28
+2025-11-01,A,dry_recyclable,626.4
+2025-12-01,A,dry_recyclable,647.28
+2024-01-01,A,wet,2157.6
+2024-02-01,A,wet,2018.3999999999999
+2024-03-01,A,wet,2157.6
+2024-04-01,A,wet,2088.0
+2024-05-01,A,wet,2157.6
+2024-06-01,A,wet,2088.0
+2024-07-01,A,wet,2157.6
+2024-08-01,A,wet,2157.6
+2024-09-01,A,wet,2088.0
+2024-10-01,A,wet,2157.6
+2024-11-01,A,wet,2088.0
+2024-12-01,A,wet,2157.6
+2025-01-01,A,wet,2157.6
+2025-02-01,A,wet,1948.7999999999997
+2025-03-01,A,wet,2157.6
+2025-04-01,A,wet,2088.0
+2025-05-01,A,wet,2157.6
+2025-06-01,A,wet,2088.0
+2025-07-01,A,wet,2157.6
+2025-08-01,A,wet,2157.6
+2025-09-01,A,wet,2088.0
+2025-10-01,A,wet,2157.6
+2025-11-01,A,wet,2088.0
+2025-12-01,A,wet,2157.6
+2024-01-01,B,MSW_total,3472.0
+2024-01-01,B,MSW_total,3472.0
+2024-02-01,B,MSW_total,3248.0
+2024-02-01,B,MSW_total,3248.0
+2024-03-01,B,MSW_total,3472.0
+2024-03-01,B,MSW_total,3472.0
+2024-04-01,B,MSW_total,3360.0
+2024-04-01,B,MSW_total,3360.0
+2024-05-01,B,MSW_total,3472.0
+2024-05-01,B,MSW_total,3472.0
+2024-06-01,B,MSW_total,3360.0
+2024-06-01,B,MSW_total,3360.0
+2024-07-01,B,MSW_total,3472.0
+2024-07-01,B,MSW_total,3472.0
+2024-08-01,B,MSW_total,3472.0
+2024-08-01,B,MSW_total,3472.0
+2024-09-01,B,MSW_total,3360.0
+2024-09-01,B,MSW_total,3360.0
+2024-10-01,B,MSW_total,3472.0
+2024-10-01,B,MSW_total,3472.0
+2024-11-01,B,MSW_total,3360.0
+2024-11-01,B,MSW_total,3360.0
+2024-12-01,B,MSW_total,3472.0
+2024-12-01,B,MSW_total,3472.0
+2025-01-01,B,MSW_total,3472.0
+2025-01-01,B,MSW_total,3472.0
+2025-02-01,B,MSW_total,3136.0
+2025-02-01,B,MSW_total,3136.0
+2025-03-01,B,MSW_total,3472.0
+2025-03-01,B,MSW_total,3472.0
+2025-04-01,B,MSW_total,3360.0
+2025-04-01,B,MSW_total,3360.0
+2025-05-01,B,MSW_total,3472.0
+2025-05-01,B,MSW_total,3472.0
+2025-06-01,B,MSW_total,3360.0
+2025-06-01,B,MSW_total,3360.0
+2025-07-01,B,MSW_total,3472.0
+2025-07-01,B,MSW_total,3472.0
+2025-08-01,B,MSW_total,3472.0
+2025-08-01,B,MSW_total,3472.0
+2025-09-01,B,MSW_total,3360.0
+2025-09-01,B,MSW_total,3360.0
+2025-10-01,B,MSW_total,3472.0
+2025-10-01,B,MSW_total,3472.0
+2025-11-01,B,MSW_total,3360.0
+2025-11-01,B,MSW_total,3360.0
+2025-12-01,B,MSW_total,3472.0
+2025-12-01,B,MSW_total,3472.0
+2024-01-01,B,dry_non_recyclable,1666.56
+2024-02-01,B,dry_non_recyclable,1559.04
+2024-03-01,B,dry_non_recyclable,1666.56
+2024-04-01,B,dry_non_recyclable,1612.8
+2024-05-01,B,dry_non_recyclable,1666.56
+2024-06-01,B,dry_non_recyclable,1612.8
+2024-07-01,B,dry_non_recyclable,1666.56
+2024-08-01,B,dry_non_recyclable,1666.56
+2024-09-01,B,dry_non_recyclable,1612.8
+2024-10-01,B,dry_non_recyclable,1666.56
+2024-11-01,B,dry_non_recyclable,1612.8
+2024-12-01,B,dry_non_recyclable,1666.56
+2025-01-01,B,dry_non_recyclable,1666.56
+2025-02-01,B,dry_non_recyclable,1505.28
+2025-03-01,B,dry_non_recyclable,1666.56
+2025-04-01,B,dry_non_recyclable,1612.8
+2025-05-01,B,dry_non_recyclable,1666.56
+2025-06-01,B,dry_non_recyclable,1612.8
+2025-07-01,B,dry_non_recyclable,1666.56
+2025-08-01,B,dry_non_recyclable,1666.56
+2025-09-01,B,dry_non_recyclable,1612.8
+2025-10-01,B,dry_non_recyclable,1666.56
+2025-11-01,B,dry_non_recyclable,1612.8
+2025-12-01,B,dry_non_recyclable,1666.56
+2024-01-01,B,dry_recyclable,416.64
+2024-02-01,B,dry_recyclable,389.76
+2024-03-01,B,dry_recyclable,416.64
+2024-04-01,B,dry_recyclable,403.2
+2024-05-01,B,dry_recyclable,416.64
+2024-06-01,B,dry_recyclable,403.2
+2024-07-01,B,dry_recyclable,416.64
+2024-08-01,B,dry_recyclable,416.64
+2024-09-01,B,dry_recyclable,403.2
+2024-10-01,B,dry_recyclable,416.64
+2024-11-01,B,dry_recyclable,403.2
+2024-12-01,B,dry_recyclable,416.64
+2025-01-01,B,dry_recyclable,416.64
+2025-02-01,B,dry_recyclable,376.32
+2025-03-01,B,dry_recyclable,416.64
+2025-04-01,B,dry_recyclable,403.2
+2025-05-01,B,dry_recyclable,416.64
+2025-06-01,B,dry_recyclable,403.2
+2025-07-01,B,dry_recyclable,416.64
+2025-08-01,B,dry_recyclable,416.64
+2025-09-01,B,dry_recyclable,403.2
+2025-10-01,B,dry_recyclable,416.64
+2025-11-01,B,dry_recyclable,403.2
+2025-12-01,B,dry_recyclable,416.64
+2024-01-01,B,wet,1388.8
+2024-02-01,B,wet,1299.1999999999998
+2024-03-01,B,wet,1388.8
+2024-04-01,B,wet,1344.0
+2024-05-01,B,wet,1388.8
+2024-06-01,B,wet,1344.0
+2024-07-01,B,wet,1388.8
+2024-08-01,B,wet,1388.8
+2024-09-01,B,wet,1344.0
+2024-10-01,B,wet,1388.8
+2024-11-01,B,wet,1344.0
+2024-12-01,B,wet,1388.8
+2025-01-01,B,wet,1388.8
+2025-02-01,B,wet,1254.3999999999999
+2025-03-01,B,wet,1388.8
+2025-04-01,B,wet,1344.0
+2025-05-01,B,wet,1388.8
+2025-06-01,B,wet,1344.0
+2025-07-01,B,wet,1388.8
+2025-08-01,B,wet,1388.8
+2025-09-01,B,wet,1344.0
+2025-10-01,B,wet,1388.8
+2025-11-01,B,wet,1344.0
+2025-12-01,B,wet,1388.8
+2024-01-01,C,MSW_total,3968.0
+2024-01-01,C,MSW_total,3968.0
+2024-02-01,C,MSW_total,3712.0
+2024-02-01,C,MSW_total,3712.0
+2024-03-01,C,MSW_total,3968.0
+2024-03-01,C,MSW_total,3968.0
+2024-04-01,C,MSW_total,3840.0
+2024-04-01,C,MSW_total,3840.0
+2024-05-01,C,MSW_total,3968.0
+2024-05-01,C,MSW_total,3968.0
+2024-06-01,C,MSW_total,3840.0
+2024-06-01,C,MSW_total,3840.0
+2024-07-01,C,MSW_total,3968.0
+2024-07-01,C,MSW_total,3968.0
+2024-08-01,C,MSW_total,3968.0
+2024-08-01,C,MSW_total,3968.0
+2024-09-01,C,MSW_total,3840.0
+2024-09-01,C,MSW_total,3840.0
+2024-10-01,C,MSW_total,3968.0
+2024-10-01,C,MSW_total,3968.0
+2024-11-01,C,MSW_total,3840.0
+2024-11-01,C,MSW_total,3840.0
+2024-12-01,C,MSW_total,3968.0
+2024-12-01,C,MSW_total,3968.0
+2025-01-01,C,MSW_total,3968.0
+2025-01-01,C,MSW_total,3968.0
+2025-02-01,C,MSW_total,3584.0
+2025-02-01,C,MSW_total,3584.0
+2025-03-01,C,MSW_total,3968.0
+2025-03-01,C,MSW_total,3968.0
+2025-04-01,C,MSW_total,3840.0
+2025-04-01,C,MSW_total,3840.0
+2025-05-01,C,MSW_total,3968.0
+2025-05-01,C,MSW_total,3968.0
+2025-06-01,C,MSW_total,3840.0
+2025-06-01,C,MSW_total,3840.0
+2025-07-01,C,MSW_total,3968.0
+2025-07-01,C,MSW_total,3968.0
+2025-08-01,C,MSW_total,3968.0
+2025-08-01,C,MSW_total,3968.0
+2025-09-01,C,MSW_total,3840.0
+2025-09-01,C,MSW_total,3840.0
+2025-10-01,C,MSW_total,3968.0
+2025-10-01,C,MSW_total,3968.0
+2025-11-01,C,MSW_total,3840.0
+2025-11-01,C,MSW_total,3840.0
+2025-12-01,C,MSW_total,3968.0
+2025-12-01,C,MSW_total,3968.0
+2024-01-01,C,dry_non_recyclable,1904.6399999999999
+2024-02-01,C,dry_non_recyclable,1781.76
+2024-03-01,C,dry_non_recyclable,1904.6399999999999
+2024-04-01,C,dry_non_recyclable,1843.1999999999998
+2024-05-01,C,dry_non_recyclable,1904.6399999999999
+2024-06-01,C,dry_non_recyclable,1843.1999999999998
+2024-07-01,C,dry_non_recyclable,1904.6399999999999
+2024-08-01,C,dry_non_recyclable,1904.6399999999999
+2024-09-01,C,dry_non_recyclable,1843.1999999999998
+2024-10-01,C,dry_non_recyclable,1904.6399999999999
+2024-11-01,C,dry_non_recyclable,1843.1999999999998
+2024-12-01,C,dry_non_recyclable,1904.6399999999999
+2025-01-01,C,dry_non_recyclable,1904.6399999999999
+2025-02-01,C,dry_non_recyclable,1720.32
+2025-03-01,C,dry_non_recyclable,1904.6399999999999
+2025-04-01,C,dry_non_recyclable,1843.1999999999998
+2025-05-01,C,dry_non_recyclable,1904.6399999999999
+2025-06-01,C,dry_non_recyclable,1843.1999999999998
+2025-07-01,C,dry_non_recyclable,1904.6399999999999
+2025-08-01,C,dry_non_recyclable,1904.6399999999999
+2025-09-01,C,dry_non_recyclable,1843.1999999999998
+2025-10-01,C,dry_non_recyclable,1904.6399999999999
+2025-11-01,C,dry_non_recyclable,1843.1999999999998
+2025-12-01,C,dry_non_recyclable,1904.6399999999999
+2024-01-01,C,dry_recyclable,476.15999999999997
+2024-02-01,C,dry_recyclable,445.44
+2024-03-01,C,dry_recyclable,476.15999999999997
+2024-04-01,C,dry_recyclable,460.79999999999995
+2024-05-01,C,dry_recyclable,476.15999999999997
+2024-06-01,C,dry_recyclable,460.79999999999995
+2024-07-01,C,dry_recyclable,476.15999999999997
+2024-08-01,C,dry_recyclable,476.15999999999997
+2024-09-01,C,dry_recyclable,460.79999999999995
+2024-10-01,C,dry_recyclable,476.15999999999997
+2024-11-01,C,dry_recyclable,460.79999999999995
+2024-12-01,C,dry_recyclable,476.15999999999997
+2025-01-01,C,dry_recyclable,476.15999999999997
+2025-02-01,C,dry_recyclable,430.08
+2025-03-01,C,dry_recyclable,476.15999999999997
+2025-04-01,C,dry_recyclable,460.79999999999995
+2025-05-01,C,dry_recyclable,476.15999999999997
+2025-06-01,C,dry_recyclable,460.79999999999995
+2025-07-01,C,dry_recyclable,476.15999999999997
+2025-08-01,C,dry_recyclable,476.15999999999997
+2025-09-01,C,dry_recyclable,460.79999999999995
+2025-10-01,C,dry_recyclable,476.15999999999997
+2025-11-01,C,dry_recyclable,460.79999999999995
+2025-12-01,C,dry_recyclable,476.15999999999997
+2024-01-01,C,wet,1587.2
+2024-02-01,C,wet,1484.8000000000002
+2024-03-01,C,wet,1587.2
+2024-04-01,C,wet,1536.0
+2024-05-01,C,wet,1587.2
+2024-06-01,C,wet,1536.0
+2024-07-01,C,wet,1587.2
+2024-08-01,C,wet,1587.2
+2024-09-01,C,wet,1536.0
+2024-10-01,C,wet,1587.2
+2024-11-01,C,wet,1536.0
+2024-12-01,C,wet,1587.2
+2025-01-01,C,wet,1587.2
+2025-02-01,C,wet,1433.6000000000001
+2025-03-01,C,wet,1587.2
+2025-04-01,C,wet,1536.0
+2025-05-01,C,wet,1587.2
+2025-06-01,C,wet,1536.0
+2025-07-01,C,wet,1587.2
+2025-08-01,C,wet,1587.2
+2025-09-01,C,wet,1536.0
+2025-10-01,C,wet,1587.2
+2025-11-01,C,wet,1536.0
+2025-12-01,C,wet,1587.2
+2024-01-01,Central,MSW_total,31000.0
+2024-02-01,Central,MSW_total,29000.0
+2024-03-01,Central,MSW_total,31000.0
+2024-04-01,Central,MSW_total,30000.0
+2024-05-01,Central,MSW_total,31000.0
+2024-06-01,Central,MSW_total,30000.0
+2024-07-01,Central,MSW_total,31000.0
+2024-08-01,Central,MSW_total,31000.0
+2024-09-01,Central,MSW_total,30000.0
+2024-10-01,Central,MSW_total,31000.0
+2024-11-01,Central,MSW_total,30000.0
+2024-12-01,Central,MSW_total,31000.0
+2025-01-01,Central,MSW_total,31000.0
+2025-02-01,Central,MSW_total,28000.0
+2025-03-01,Central,MSW_total,31000.0
+2025-04-01,Central,MSW_total,30000.0
+2025-05-01,Central,MSW_total,31000.0
+2025-06-01,Central,MSW_total,30000.0
+2025-07-01,Central,MSW_total,31000.0
+2025-08-01,Central,MSW_total,31000.0
+2025-09-01,Central,MSW_total,30000.0
+2025-10-01,Central,MSW_total,31000.0
+2025-11-01,Central,MSW_total,30000.0
+2025-12-01,Central,MSW_total,31000.0
+2024-01-01,Central,dry_non_recyclable,14880.0
+2024-02-01,Central,dry_non_recyclable,13920.0
+2024-03-01,Central,dry_non_recyclable,14880.0
+2024-04-01,Central,dry_non_recyclable,14400.0
+2024-05-01,Central,dry_non_recyclable,14880.0
+2024-06-01,Central,dry_non_recyclable,14400.0
+2024-07-01,Central,dry_non_recyclable,14880.0
+2024-08-01,Central,dry_non_recyclable,14880.0
+2024-09-01,Central,dry_non_recyclable,14400.0
+2024-10-01,Central,dry_non_recyclable,14880.0
+2024-11-01,Central,dry_non_recyclable,14400.0
+2024-12-01,Central,dry_non_recyclable,14880.0
+2025-01-01,Central,dry_non_recyclable,14880.0
+2025-02-01,Central,dry_non_recyclable,13440.0
+2025-03-01,Central,dry_non_recyclable,14880.0
+2025-04-01,Central,dry_non_recyclable,14400.0
+2025-05-01,Central,dry_non_recyclable,14880.0
+2025-06-01,Central,dry_non_recyclable,14400.0
+2025-07-01,Central,dry_non_recyclable,14880.0
+2025-08-01,Central,dry_non_recyclable,14880.0
+2025-09-01,Central,dry_non_recyclable,14400.0
+2025-10-01,Central,dry_non_recyclable,14880.0
+2025-11-01,Central,dry_non_recyclable,14400.0
+2025-12-01,Central,dry_non_recyclable,14880.0
+2024-01-01,Central,dry_recyclable,3720.0
+2024-02-01,Central,dry_recyclable,3480.0
+2024-03-01,Central,dry_recyclable,3720.0
+2024-04-01,Central,dry_recyclable,3600.0
+2024-05-01,Central,dry_recyclable,3720.0
+2024-06-01,Central,dry_recyclable,3600.0
+2024-07-01,Central,dry_recyclable,3720.0
+2024-08-01,Central,dry_recyclable,3720.0
+2024-09-01,Central,dry_recyclable,3600.0
+2024-10-01,Central,dry_recyclable,3720.0
+2024-11-01,Central,dry_recyclable,3600.0
+2024-12-01,Central,dry_recyclable,3720.0
+2025-01-01,Central,dry_recyclable,3720.0
+2025-02-01,Central,dry_recyclable,3360.0
+2025-03-01,Central,dry_recyclable,3720.0
+2025-04-01,Central,dry_recyclable,3600.0
+2025-05-01,Central,dry_recyclable,3720.0
+2025-06-01,Central,dry_recyclable,3600.0
+2025-07-01,Central,dry_recyclable,3720.0
+2025-08-01,Central,dry_recyclable,3720.0
+2025-09-01,Central,dry_recyclable,3600.0
+2025-10-01,Central,dry_recyclable,3720.0
+2025-11-01,Central,dry_recyclable,3600.0
+2025-12-01,Central,dry_recyclable,3720.0
+2024-01-01,Central,wet,12400.0
+2024-02-01,Central,wet,11600.0
+2024-03-01,Central,wet,12400.0
+2024-04-01,Central,wet,12000.0
+2024-05-01,Central,wet,12400.0
+2024-06-01,Central,wet,12000.0
+2024-07-01,Central,wet,12400.0
+2024-08-01,Central,wet,12400.0
+2024-09-01,Central,wet,12000.0
+2024-10-01,Central,wet,12400.0
+2024-11-01,Central,wet,12000.0
+2024-12-01,Central,wet,12400.0
+2025-01-01,Central,wet,12400.0
+2025-02-01,Central,wet,11200.0
+2025-03-01,Central,wet,12400.0
+2025-04-01,Central,wet,12000.0
+2025-05-01,Central,wet,12400.0
+2025-06-01,Central,wet,12000.0
+2025-07-01,Central,wet,12400.0
+2025-08-01,Central,wet,12400.0
+2025-09-01,Central,wet,12000.0
+2025-10-01,Central,wet,12400.0
+2025-11-01,Central,wet,12000.0
+2025-12-01,Central,wet,12400.0
+2024-01-01,City SP,MSW_total,29450.0
+2024-02-01,City SP,MSW_total,27550.0
+2024-03-01,City SP,MSW_total,29450.0
+2024-04-01,City SP,MSW_total,28500.0
+2024-05-01,City SP,MSW_total,29450.0
+2024-06-01,City SP,MSW_total,28500.0
+2024-07-01,City SP,MSW_total,29450.0
+2024-08-01,City SP,MSW_total,29450.0
+2024-09-01,City SP,MSW_total,28500.0
+2024-10-01,City SP,MSW_total,29450.0
+2024-11-01,City SP,MSW_total,28500.0
+2024-12-01,City SP,MSW_total,29450.0
+2025-01-01,City SP,MSW_total,29450.0
+2025-02-01,City SP,MSW_total,26600.0
+2025-03-01,City SP,MSW_total,29450.0
+2025-04-01,City SP,MSW_total,28500.0
+2025-05-01,City SP,MSW_total,29450.0
+2025-06-01,City SP,MSW_total,28500.0
+2025-07-01,City SP,MSW_total,29450.0
+2025-08-01,City SP,MSW_total,29450.0
+2025-09-01,City SP,MSW_total,28500.0
+2025-10-01,City SP,MSW_total,29450.0
+2025-11-01,City SP,MSW_total,28500.0
+2025-12-01,City SP,MSW_total,29450.0
+2024-01-01,City SP,dry_non_recyclable,14136.0
+2024-02-01,City SP,dry_non_recyclable,13224.0
+2024-03-01,City SP,dry_non_recyclable,14136.0
+2024-04-01,City SP,dry_non_recyclable,13680.0
+2024-05-01,City SP,dry_non_recyclable,14136.0
+2024-06-01,City SP,dry_non_recyclable,13680.0
+2024-07-01,City SP,dry_non_recyclable,14136.0
+2024-08-01,City SP,dry_non_recyclable,14136.0
+2024-09-01,City SP,dry_non_recyclable,13680.0
+2024-10-01,City SP,dry_non_recyclable,14136.0
+2024-11-01,City SP,dry_non_recyclable,13680.0
+2024-12-01,City SP,dry_non_recyclable,14136.0
+2025-01-01,City SP,dry_non_recyclable,14136.0
+2025-02-01,City SP,dry_non_recyclable,12768.0
+2025-03-01,City SP,dry_non_recyclable,14136.0
+2025-04-01,City SP,dry_non_recyclable,13680.0
+2025-05-01,City SP,dry_non_recyclable,14136.0
+2025-06-01,City SP,dry_non_recyclable,13680.0
+2025-07-01,City SP,dry_non_recyclable,14136.0
+2025-08-01,City SP,dry_non_recyclable,14136.0
+2025-09-01,City SP,dry_non_recyclable,13680.0
+2025-10-01,City SP,dry_non_recyclable,14136.0
+2025-11-01,City SP,dry_non_recyclable,13680.0
+2025-12-01,City SP,dry_non_recyclable,14136.0
+2024-01-01,City SP,dry_recyclable,3534.0
+2024-02-01,City SP,dry_recyclable,3306.0
+2024-03-01,City SP,dry_recyclable,3534.0
+2024-04-01,City SP,dry_recyclable,3420.0
+2024-05-01,City SP,dry_recyclable,3534.0
+2024-06-01,City SP,dry_recyclable,3420.0
+2024-07-01,City SP,dry_recyclable,3534.0
+2024-08-01,City SP,dry_recyclable,3534.0
+2024-09-01,City SP,dry_recyclable,3420.0
+2024-10-01,City SP,dry_recyclable,3534.0
+2024-11-01,City SP,dry_recyclable,3420.0
+2024-12-01,City SP,dry_recyclable,3534.0
+2025-01-01,City SP,dry_recyclable,3534.0
+2025-02-01,City SP,dry_recyclable,3192.0
+2025-03-01,City SP,dry_recyclable,3534.0
+2025-04-01,City SP,dry_recyclable,3420.0
+2025-05-01,City SP,dry_recyclable,3534.0
+2025-06-01,City SP,dry_recyclable,3420.0
+2025-07-01,City SP,dry_recyclable,3534.0
+2025-08-01,City SP,dry_recyclable,3534.0
+2025-09-01,City SP,dry_recyclable,3420.0
+2025-10-01,City SP,dry_recyclable,3534.0
+2025-11-01,City SP,dry_recyclable,3420.0
+2025-12-01,City SP,dry_recyclable,3534.0
+2024-01-01,City SP,wet,11780.0
+2024-02-01,City SP,wet,11020.0
+2024-03-01,City SP,wet,11780.0
+2024-04-01,City SP,wet,11400.0
+2024-05-01,City SP,wet,11780.0
+2024-06-01,City SP,wet,11400.0
+2024-07-01,City SP,wet,11780.0
+2024-08-01,City SP,wet,11780.0
+2024-09-01,City SP,wet,11400.0
+2024-10-01,City SP,wet,11780.0
+2024-11-01,City SP,wet,11400.0
+2024-12-01,City SP,wet,11780.0
+2025-01-01,City SP,wet,11780.0
+2025-02-01,City SP,wet,10640.0
+2025-03-01,City SP,wet,11780.0
+2025-04-01,City SP,wet,11400.0
+2025-05-01,City SP,wet,11780.0
+2025-06-01,City SP,wet,11400.0
+2025-07-01,City SP,wet,11780.0
+2025-08-01,City SP,wet,11780.0
+2025-09-01,City SP,wet,11400.0
+2025-10-01,City SP,wet,11780.0
+2025-11-01,City SP,wet,11400.0
+2025-12-01,City SP,wet,11780.0
+2024-01-01,Civil Line,MSW_total,24800.0
+2024-02-01,Civil Line,MSW_total,23200.0
+2024-03-01,Civil Line,MSW_total,24800.0
+2024-04-01,Civil Line,MSW_total,24000.0
+2024-05-01,Civil Line,MSW_total,24800.0
+2024-06-01,Civil Line,MSW_total,24000.0
+2024-07-01,Civil Line,MSW_total,24800.0
+2024-08-01,Civil Line,MSW_total,24800.0
+2024-09-01,Civil Line,MSW_total,24000.0
+2024-10-01,Civil Line,MSW_total,24800.0
+2024-11-01,Civil Line,MSW_total,24000.0
+2024-12-01,Civil Line,MSW_total,24800.0
+2025-01-01,Civil Line,MSW_total,24800.0
+2025-02-01,Civil Line,MSW_total,22400.0
+2025-03-01,Civil Line,MSW_total,24800.0
+2025-04-01,Civil Line,MSW_total,24000.0
+2025-05-01,Civil Line,MSW_total,24800.0
+2025-06-01,Civil Line,MSW_total,24000.0
+2025-07-01,Civil Line,MSW_total,24800.0
+2025-08-01,Civil Line,MSW_total,24800.0
+2025-09-01,Civil Line,MSW_total,24000.0
+2025-10-01,Civil Line,MSW_total,24800.0
+2025-11-01,Civil Line,MSW_total,24000.0
+2025-12-01,Civil Line,MSW_total,24800.0
+2024-01-01,Civil Line,dry_non_recyclable,11904.0
+2024-02-01,Civil Line,dry_non_recyclable,11136.0
+2024-03-01,Civil Line,dry_non_recyclable,11904.0
+2024-04-01,Civil Line,dry_non_recyclable,11520.0
+2024-05-01,Civil Line,dry_non_recyclable,11904.0
+2024-06-01,Civil Line,dry_non_recyclable,11520.0
+2024-07-01,Civil Line,dry_non_recyclable,11904.0
+2024-08-01,Civil Line,dry_non_recyclable,11904.0
+2024-09-01,Civil Line,dry_non_recyclable,11520.0
+2024-10-01,Civil Line,dry_non_recyclable,11904.0
+2024-11-01,Civil Line,dry_non_recyclable,11520.0
+2024-12-01,Civil Line,dry_non_recyclable,11904.0
+2025-01-01,Civil Line,dry_non_recyclable,11904.0
+2025-02-01,Civil Line,dry_non_recyclable,10752.0
+2025-03-01,Civil Line,dry_non_recyclable,11904.0
+2025-04-01,Civil Line,dry_non_recyclable,11520.0
+2025-05-01,Civil Line,dry_non_recyclable,11904.0
+2025-06-01,Civil Line,dry_non_recyclable,11520.0
+2025-07-01,Civil Line,dry_non_recyclable,11904.0
+2025-08-01,Civil Line,dry_non_recyclable,11904.0
+2025-09-01,Civil Line,dry_non_recyclable,11520.0
+2025-10-01,Civil Line,dry_non_recyclable,11904.0
+2025-11-01,Civil Line,dry_non_recyclable,11520.0
+2025-12-01,Civil Line,dry_non_recyclable,11904.0
+2024-01-01,Civil Line,dry_recyclable,2976.0
+2024-02-01,Civil Line,dry_recyclable,2784.0
+2024-03-01,Civil Line,dry_recyclable,2976.0
+2024-04-01,Civil Line,dry_recyclable,2880.0
+2024-05-01,Civil Line,dry_recyclable,2976.0
+2024-06-01,Civil Line,dry_recyclable,2880.0
+2024-07-01,Civil Line,dry_recyclable,2976.0
+2024-08-01,Civil Line,dry_recyclable,2976.0
+2024-09-01,Civil Line,dry_recyclable,2880.0
+2024-10-01,Civil Line,dry_recyclable,2976.0
+2024-11-01,Civil Line,dry_recyclable,2880.0
+2024-12-01,Civil Line,dry_recyclable,2976.0
+2025-01-01,Civil Line,dry_recyclable,2976.0
+2025-02-01,Civil Line,dry_recyclable,2688.0
+2025-03-01,Civil Line,dry_recyclable,2976.0
+2025-04-01,Civil Line,dry_recyclable,2880.0
+2025-05-01,Civil Line,dry_recyclable,2976.0
+2025-06-01,Civil Line,dry_recyclable,2880.0
+2025-07-01,Civil Line,dry_recyclable,2976.0
+2025-08-01,Civil Line,dry_recyclable,2976.0
+2025-09-01,Civil Line,dry_recyclable,2880.0
+2025-10-01,Civil Line,dry_recyclable,2976.0
+2025-11-01,Civil Line,dry_recyclable,2880.0
+2025-12-01,Civil Line,dry_recyclable,2976.0
+2024-01-01,Civil Line,wet,9920.0
+2024-02-01,Civil Line,wet,9280.0
+2024-03-01,Civil Line,wet,9920.0
+2024-04-01,Civil Line,wet,9600.0
+2024-05-01,Civil Line,wet,9920.0
+2024-06-01,Civil Line,wet,9600.0
+2024-07-01,Civil Line,wet,9920.0
+2024-08-01,Civil Line,wet,9920.0
+2024-09-01,Civil Line,wet,9600.0
+2024-10-01,Civil Line,wet,9920.0
+2024-11-01,Civil Line,wet,9600.0
+2024-12-01,Civil Line,wet,9920.0
+2025-01-01,Civil Line,wet,9920.0
+2025-02-01,Civil Line,wet,8960.0
+2025-03-01,Civil Line,wet,9920.0
+2025-04-01,Civil Line,wet,9600.0
+2025-05-01,Civil Line,wet,9920.0
+2025-06-01,Civil Line,wet,9600.0
+2025-07-01,Civil Line,wet,9920.0
+2025-08-01,Civil Line,wet,9920.0
+2025-09-01,Civil Line,wet,9600.0
+2025-10-01,Civil Line,wet,9920.0
+2025-11-01,Civil Line,wet,9600.0
+2025-12-01,Civil Line,wet,9920.0
+2024-01-01,D,MSW_total,6293.0
+2024-01-01,D,MSW_total,6293.0
+2024-02-01,D,MSW_total,5887.0
+2024-02-01,D,MSW_total,5887.0
+2024-03-01,D,MSW_total,6293.0
+2024-03-01,D,MSW_total,6293.0
+2024-04-01,D,MSW_total,6090.0
+2024-04-01,D,MSW_total,6090.0
+2024-05-01,D,MSW_total,6293.0
+2024-05-01,D,MSW_total,6293.0
+2024-06-01,D,MSW_total,6090.0
+2024-06-01,D,MSW_total,6090.0
+2024-07-01,D,MSW_total,6293.0
+2024-07-01,D,MSW_total,6293.0
+2024-08-01,D,MSW_total,6293.0
+2024-08-01,D,MSW_total,6293.0
+2024-09-01,D,MSW_total,6090.0
+2024-09-01,D,MSW_total,6090.0
+2024-10-01,D,MSW_total,6293.0
+2024-10-01,D,MSW_total,6293.0
+2024-11-01,D,MSW_total,6090.0
+2024-11-01,D,MSW_total,6090.0
+2024-12-01,D,MSW_total,6293.0
+2024-12-01,D,MSW_total,6293.0
+2025-01-01,D,MSW_total,6293.0
+2025-01-01,D,MSW_total,6293.0
+2025-02-01,D,MSW_total,5684.0
+2025-02-01,D,MSW_total,5684.0
+2025-03-01,D,MSW_total,6293.0
+2025-03-01,D,MSW_total,6293.0
+2025-04-01,D,MSW_total,6090.0
+2025-04-01,D,MSW_total,6090.0
+2025-05-01,D,MSW_total,6293.0
+2025-05-01,D,MSW_total,6293.0
+2025-06-01,D,MSW_total,6090.0
+2025-06-01,D,MSW_total,6090.0
+2025-07-01,D,MSW_total,6293.0
+2025-07-01,D,MSW_total,6293.0
+2025-08-01,D,MSW_total,6293.0
+2025-08-01,D,MSW_total,6293.0
+2025-09-01,D,MSW_total,6090.0
+2025-09-01,D,MSW_total,6090.0
+2025-10-01,D,MSW_total,6293.0
+2025-10-01,D,MSW_total,6293.0
+2025-11-01,D,MSW_total,6090.0
+2025-11-01,D,MSW_total,6090.0
+2025-12-01,D,MSW_total,6293.0
+2025-12-01,D,MSW_total,6293.0
+2024-01-01,D,dry_non_recyclable,3020.64
+2024-02-01,D,dry_non_recyclable,2825.7599999999998
+2024-03-01,D,dry_non_recyclable,3020.64
+2024-04-01,D,dry_non_recyclable,2923.2
+2024-05-01,D,dry_non_recyclable,3020.64
+2024-06-01,D,dry_non_recyclable,2923.2
+2024-07-01,D,dry_non_recyclable,3020.64
+2024-08-01,D,dry_non_recyclable,3020.64
+2024-09-01,D,dry_non_recyclable,2923.2
+2024-10-01,D,dry_non_recyclable,3020.64
+2024-11-01,D,dry_non_recyclable,2923.2
+2024-12-01,D,dry_non_recyclable,3020.64
+2025-01-01,D,dry_non_recyclable,3020.64
+2025-02-01,D,dry_non_recyclable,2728.3199999999997
+2025-03-01,D,dry_non_recyclable,3020.64
+2025-04-01,D,dry_non_recyclable,2923.2
+2025-05-01,D,dry_non_recyclable,3020.64
+2025-06-01,D,dry_non_recyclable,2923.2
+2025-07-01,D,dry_non_recyclable,3020.64
+2025-08-01,D,dry_non_recyclable,3020.64
+2025-09-01,D,dry_non_recyclable,2923.2
+2025-10-01,D,dry_non_recyclable,3020.64
+2025-11-01,D,dry_non_recyclable,2923.2
+2025-12-01,D,dry_non_recyclable,3020.64
+2024-01-01,D,dry_recyclable,755.16
+2024-02-01,D,dry_recyclable,706.4399999999999
+2024-03-01,D,dry_recyclable,755.16
+2024-04-01,D,dry_recyclable,730.8
+2024-05-01,D,dry_recyclable,755.16
+2024-06-01,D,dry_recyclable,730.8
+2024-07-01,D,dry_recyclable,755.16
+2024-08-01,D,dry_recyclable,755.16
+2024-09-01,D,dry_recyclable,730.8
+2024-10-01,D,dry_recyclable,755.16
+2024-11-01,D,dry_recyclable,730.8
+2024-12-01,D,dry_recyclable,755.16
+2025-01-01,D,dry_recyclable,755.16
+2025-02-01,D,dry_recyclable,682.0799999999999
+2025-03-01,D,dry_recyclable,755.16
+2025-04-01,D,dry_recyclable,730.8
+2025-05-01,D,dry_recyclable,755.16
+2025-06-01,D,dry_recyclable,730.8
+2025-07-01,D,dry_recyclable,755.16
+2025-08-01,D,dry_recyclable,755.16
+2025-09-01,D,dry_recyclable,730.8
+2025-10-01,D,dry_recyclable,755.16
+2025-11-01,D,dry_recyclable,730.8
+2025-12-01,D,dry_recyclable,755.16
+2024-01-01,D,wet,2517.2000000000003
+2024-02-01,D,wet,2354.8
+2024-03-01,D,wet,2517.2000000000003
+2024-04-01,D,wet,2436.0
+2024-05-01,D,wet,2517.2000000000003
+2024-06-01,D,wet,2436.0
+2024-07-01,D,wet,2517.2000000000003
+2024-08-01,D,wet,2517.2000000000003
+2024-09-01,D,wet,2436.0
+2024-10-01,D,wet,2517.2000000000003
+2024-11-01,D,wet,2436.0
+2024-12-01,D,wet,2517.2000000000003
+2025-01-01,D,wet,2517.2000000000003
+2025-02-01,D,wet,2273.6
+2025-03-01,D,wet,2517.2000000000003
+2025-04-01,D,wet,2436.0
+2025-05-01,D,wet,2517.2000000000003
+2025-06-01,D,wet,2436.0
+2025-07-01,D,wet,2517.2000000000003
+2025-08-01,D,wet,2517.2000000000003
+2025-09-01,D,wet,2436.0
+2025-10-01,D,wet,2517.2000000000003
+2025-11-01,D,wet,2436.0
+2025-12-01,D,wet,2517.2000000000003
+2024-01-01,E,MSW_total,7843.0
+2024-01-01,E,MSW_total,7843.0
+2024-02-01,E,MSW_total,7337.0
+2024-02-01,E,MSW_total,7337.0
+2024-03-01,E,MSW_total,7843.0
+2024-03-01,E,MSW_total,7843.0
+2024-04-01,E,MSW_total,7590.0
+2024-04-01,E,MSW_total,7590.0
+2024-05-01,E,MSW_total,7843.0
+2024-05-01,E,MSW_total,7843.0
+2024-06-01,E,MSW_total,7590.0
+2024-06-01,E,MSW_total,7590.0
+2024-07-01,E,MSW_total,7843.0
+2024-07-01,E,MSW_total,7843.0
+2024-08-01,E,MSW_total,7843.0
+2024-08-01,E,MSW_total,7843.0
+2024-09-01,E,MSW_total,7590.0
+2024-09-01,E,MSW_total,7590.0
+2024-10-01,E,MSW_total,7843.0
+2024-10-01,E,MSW_total,7843.0
+2024-11-01,E,MSW_total,7590.0
+2024-11-01,E,MSW_total,7590.0
+2024-12-01,E,MSW_total,7843.0
+2024-12-01,E,MSW_total,7843.0
+2025-01-01,E,MSW_total,7843.0
+2025-01-01,E,MSW_total,7843.0
+2025-02-01,E,MSW_total,7084.0
+2025-02-01,E,MSW_total,7084.0
+2025-03-01,E,MSW_total,7843.0
+2025-03-01,E,MSW_total,7843.0
+2025-04-01,E,MSW_total,7590.0
+2025-04-01,E,MSW_total,7590.0
+2025-05-01,E,MSW_total,7843.0
+2025-05-01,E,MSW_total,7843.0
+2025-06-01,E,MSW_total,7590.0
+2025-06-01,E,MSW_total,7590.0
+2025-07-01,E,MSW_total,7843.0
+2025-07-01,E,MSW_total,7843.0
+2025-08-01,E,MSW_total,7843.0
+2025-08-01,E,MSW_total,7843.0
+2025-09-01,E,MSW_total,7590.0
+2025-09-01,E,MSW_total,7590.0
+2025-10-01,E,MSW_total,7843.0
+2025-10-01,E,MSW_total,7843.0
+2025-11-01,E,MSW_total,7590.0
+2025-11-01,E,MSW_total,7590.0
+2025-12-01,E,MSW_total,7843.0
+2025-12-01,E,MSW_total,7843.0
+2024-01-01,E,dry_non_recyclable,3764.64
+2024-02-01,E,dry_non_recyclable,3521.7599999999998
+2024-03-01,E,dry_non_recyclable,3764.64
+2024-04-01,E,dry_non_recyclable,3643.2
+2024-05-01,E,dry_non_recyclable,3764.64
+2024-06-01,E,dry_non_recyclable,3643.2
+2024-07-01,E,dry_non_recyclable,3764.64
+2024-08-01,E,dry_non_recyclable,3764.64
+2024-09-01,E,dry_non_recyclable,3643.2
+2024-10-01,E,dry_non_recyclable,3764.64
+2024-11-01,E,dry_non_recyclable,3643.2
+2024-12-01,E,dry_non_recyclable,3764.64
+2025-01-01,E,dry_non_recyclable,3764.64
+2025-02-01,E,dry_non_recyclable,3400.3199999999997
+2025-03-01,E,dry_non_recyclable,3764.64
+2025-04-01,E,dry_non_recyclable,3643.2
+2025-05-01,E,dry_non_recyclable,3764.64
+2025-06-01,E,dry_non_recyclable,3643.2
+2025-07-01,E,dry_non_recyclable,3764.64
+2025-08-01,E,dry_non_recyclable,3764.64
+2025-09-01,E,dry_non_recyclable,3643.2
+2025-10-01,E,dry_non_recyclable,3764.64
+2025-11-01,E,dry_non_recyclable,3643.2
+2025-12-01,E,dry_non_recyclable,3764.64
+2024-01-01,E,dry_recyclable,941.16
+2024-02-01,E,dry_recyclable,880.4399999999999
+2024-03-01,E,dry_recyclable,941.16
+2024-04-01,E,dry_recyclable,910.8
+2024-05-01,E,dry_recyclable,941.16
+2024-06-01,E,dry_recyclable,910.8
+2024-07-01,E,dry_recyclable,941.16
+2024-08-01,E,dry_recyclable,941.16
+2024-09-01,E,dry_recyclable,910.8
+2024-10-01,E,dry_recyclable,941.16
+2024-11-01,E,dry_recyclable,910.8
+2024-12-01,E,dry_recyclable,941.16
+2025-01-01,E,dry_recyclable,941.16
+2025-02-01,E,dry_recyclable,850.0799999999999
+2025-03-01,E,dry_recyclable,941.16
+2025-04-01,E,dry_recyclable,910.8
+2025-05-01,E,dry_recyclable,941.16
+2025-06-01,E,dry_recyclable,910.8
+2025-07-01,E,dry_recyclable,941.16
+2025-08-01,E,dry_recyclable,941.16
+2025-09-01,E,dry_recyclable,910.8
+2025-10-01,E,dry_recyclable,941.16
+2025-11-01,E,dry_recyclable,910.8
+2025-12-01,E,dry_recyclable,941.16
+2024-01-01,E,wet,3137.2000000000003
+2024-02-01,E,wet,2934.8
+2024-03-01,E,wet,3137.2000000000003
+2024-04-01,E,wet,3036.0
+2024-05-01,E,wet,3137.2000000000003
+2024-06-01,E,wet,3036.0
+2024-07-01,E,wet,3137.2000000000003
+2024-08-01,E,wet,3137.2000000000003
+2024-09-01,E,wet,3036.0
+2024-10-01,E,wet,3137.2000000000003
+2024-11-01,E,wet,3036.0
+2024-12-01,E,wet,3137.2000000000003
+2025-01-01,E,wet,3137.2000000000003
+2025-02-01,E,wet,2833.6
+2025-03-01,E,wet,3137.2000000000003
+2025-04-01,E,wet,3036.0
+2025-05-01,E,wet,3137.2000000000003
+2025-06-01,E,wet,3036.0
+2025-07-01,E,wet,3137.2000000000003
+2025-08-01,E,wet,3137.2000000000003
+2025-09-01,E,wet,3036.0
+2025-10-01,E,wet,3137.2000000000003
+2025-11-01,E,wet,3036.0
+2025-12-01,E,wet,3137.2000000000003
+2024-01-01,F/N,MSW_total,8215.0
+2024-01-01,F/N,MSW_total,8215.0
+2024-02-01,F/N,MSW_total,7685.0
+2024-02-01,F/N,MSW_total,7685.0
+2024-03-01,F/N,MSW_total,8215.0
+2024-03-01,F/N,MSW_total,8215.0
+2024-04-01,F/N,MSW_total,7950.0
+2024-04-01,F/N,MSW_total,7950.0
+2024-05-01,F/N,MSW_total,8215.0
+2024-05-01,F/N,MSW_total,8215.0
+2024-06-01,F/N,MSW_total,7950.0
+2024-06-01,F/N,MSW_total,7950.0
+2024-07-01,F/N,MSW_total,8215.0
+2024-07-01,F/N,MSW_total,8215.0
+2024-08-01,F/N,MSW_total,8215.0
+2024-08-01,F/N,MSW_total,8215.0
+2024-09-01,F/N,MSW_total,7950.0
+2024-09-01,F/N,MSW_total,7950.0
+2024-10-01,F/N,MSW_total,8215.0
+2024-10-01,F/N,MSW_total,8215.0
+2024-11-01,F/N,MSW_total,7950.0
+2024-11-01,F/N,MSW_total,7950.0
+2024-12-01,F/N,MSW_total,8215.0
+2024-12-01,F/N,MSW_total,8215.0
+2025-01-01,F/N,MSW_total,8215.0
+2025-01-01,F/N,MSW_total,8215.0
+2025-02-01,F/N,MSW_total,7420.0
+2025-02-01,F/N,MSW_total,7420.0
+2025-03-01,F/N,MSW_total,8215.0
+2025-03-01,F/N,MSW_total,8215.0
+2025-04-01,F/N,MSW_total,7950.0
+2025-04-01,F/N,MSW_total,7950.0
+2025-05-01,F/N,MSW_total,8215.0
+2025-05-01,F/N,MSW_total,8215.0
+2025-06-01,F/N,MSW_total,7950.0
+2025-06-01,F/N,MSW_total,7950.0
+2025-07-01,F/N,MSW_total,8215.0
+2025-07-01,F/N,MSW_total,8215.0
+2025-08-01,F/N,MSW_total,8215.0
+2025-08-01,F/N,MSW_total,8215.0
+2025-09-01,F/N,MSW_total,7950.0
+2025-09-01,F/N,MSW_total,7950.0
+2025-10-01,F/N,MSW_total,8215.0
+2025-10-01,F/N,MSW_total,8215.0
+2025-11-01,F/N,MSW_total,7950.0
+2025-11-01,F/N,MSW_total,7950.0
+2025-12-01,F/N,MSW_total,8215.0
+2025-12-01,F/N,MSW_total,8215.0
+2024-01-01,F/N,dry_non_recyclable,3943.2000000000003
+2024-02-01,F/N,dry_non_recyclable,3688.8
+2024-03-01,F/N,dry_non_recyclable,3943.2000000000003
+2024-04-01,F/N,dry_non_recyclable,3816.0
+2024-05-01,F/N,dry_non_recyclable,3943.2000000000003
+2024-06-01,F/N,dry_non_recyclable,3816.0
+2024-07-01,F/N,dry_non_recyclable,3943.2000000000003
+2024-08-01,F/N,dry_non_recyclable,3943.2000000000003
+2024-09-01,F/N,dry_non_recyclable,3816.0
+2024-10-01,F/N,dry_non_recyclable,3943.2000000000003
+2024-11-01,F/N,dry_non_recyclable,3816.0
+2024-12-01,F/N,dry_non_recyclable,3943.2000000000003
+2025-01-01,F/N,dry_non_recyclable,3943.2000000000003
+2025-02-01,F/N,dry_non_recyclable,3561.6
+2025-03-01,F/N,dry_non_recyclable,3943.2000000000003
+2025-04-01,F/N,dry_non_recyclable,3816.0
+2025-05-01,F/N,dry_non_recyclable,3943.2000000000003
+2025-06-01,F/N,dry_non_recyclable,3816.0
+2025-07-01,F/N,dry_non_recyclable,3943.2000000000003
+2025-08-01,F/N,dry_non_recyclable,3943.2000000000003
+2025-09-01,F/N,dry_non_recyclable,3816.0
+2025-10-01,F/N,dry_non_recyclable,3943.2000000000003
+2025-11-01,F/N,dry_non_recyclable,3816.0
+2025-12-01,F/N,dry_non_recyclable,3943.2000000000003
+2024-01-01,F/N,dry_recyclable,985.8000000000001
+2024-02-01,F/N,dry_recyclable,922.2
+2024-03-01,F/N,dry_recyclable,985.8000000000001
+2024-04-01,F/N,dry_recyclable,954.0
+2024-05-01,F/N,dry_recyclable,985.8000000000001
+2024-06-01,F/N,dry_recyclable,954.0
+2024-07-01,F/N,dry_recyclable,985.8000000000001
+2024-08-01,F/N,dry_recyclable,985.8000000000001
+2024-09-01,F/N,dry_recyclable,954.0
+2024-10-01,F/N,dry_recyclable,985.8000000000001
+2024-11-01,F/N,dry_recyclable,954.0
+2024-12-01,F/N,dry_recyclable,985.8000000000001
+2025-01-01,F/N,dry_recyclable,985.8000000000001
+2025-02-01,F/N,dry_recyclable,890.4
+2025-03-01,F/N,dry_recyclable,985.8000000000001
+2025-04-01,F/N,dry_recyclable,954.0
+2025-05-01,F/N,dry_recyclable,985.8000000000001
+2025-06-01,F/N,dry_recyclable,954.0
+2025-07-01,F/N,dry_recyclable,985.8000000000001
+2025-08-01,F/N,dry_recyclable,985.8000000000001
+2025-09-01,F/N,dry_recyclable,954.0
+2025-10-01,F/N,dry_recyclable,985.8000000000001
+2025-11-01,F/N,dry_recyclable,954.0
+2025-12-01,F/N,dry_recyclable,985.8000000000001
+2024-01-01,F/N,wet,3286.0
+2024-02-01,F/N,wet,3074.0
+2024-03-01,F/N,wet,3286.0
+2024-04-01,F/N,wet,3180.0
+2024-05-01,F/N,wet,3286.0
+2024-06-01,F/N,wet,3180.0
+2024-07-01,F/N,wet,3286.0
+2024-08-01,F/N,wet,3286.0
+2024-09-01,F/N,wet,3180.0
+2024-10-01,F/N,wet,3286.0
+2024-11-01,F/N,wet,3180.0
+2024-12-01,F/N,wet,3286.0
+2025-01-01,F/N,wet,3286.0
+2025-02-01,F/N,wet,2968.0
+2025-03-01,F/N,wet,3286.0
+2025-04-01,F/N,wet,3180.0
+2025-05-01,F/N,wet,3286.0
+2025-06-01,F/N,wet,3180.0
+2025-07-01,F/N,wet,3286.0
+2025-08-01,F/N,wet,3286.0
+2025-09-01,F/N,wet,3180.0
+2025-10-01,F/N,wet,3286.0
+2025-11-01,F/N,wet,3180.0
+2025-12-01,F/N,wet,3286.0
+2024-01-01,F/S,MSW_total,5053.0
+2024-01-01,F/S,MSW_total,5053.0
+2024-02-01,F/S,MSW_total,4727.0
+2024-02-01,F/S,MSW_total,4727.0
+2024-03-01,F/S,MSW_total,5053.0
+2024-03-01,F/S,MSW_total,5053.0
+2024-04-01,F/S,MSW_total,4890.0
+2024-04-01,F/S,MSW_total,4890.0
+2024-05-01,F/S,MSW_total,5053.0
+2024-05-01,F/S,MSW_total,5053.0
+2024-06-01,F/S,MSW_total,4890.0
+2024-06-01,F/S,MSW_total,4890.0
+2024-07-01,F/S,MSW_total,5053.0
+2024-07-01,F/S,MSW_total,5053.0
+2024-08-01,F/S,MSW_total,5053.0
+2024-08-01,F/S,MSW_total,5053.0
+2024-09-01,F/S,MSW_total,4890.0
+2024-09-01,F/S,MSW_total,4890.0
+2024-10-01,F/S,MSW_total,5053.0
+2024-10-01,F/S,MSW_total,5053.0
+2024-11-01,F/S,MSW_total,4890.0
+2024-11-01,F/S,MSW_total,4890.0
+2024-12-01,F/S,MSW_total,5053.0
+2024-12-01,F/S,MSW_total,5053.0
+2025-01-01,F/S,MSW_total,5053.0
+2025-01-01,F/S,MSW_total,5053.0
+2025-02-01,F/S,MSW_total,4564.0
+2025-02-01,F/S,MSW_total,4564.0
+2025-03-01,F/S,MSW_total,5053.0
+2025-03-01,F/S,MSW_total,5053.0
+2025-04-01,F/S,MSW_total,4890.0
+2025-04-01,F/S,MSW_total,4890.0
+2025-05-01,F/S,MSW_total,5053.0
+2025-05-01,F/S,MSW_total,5053.0
+2025-06-01,F/S,MSW_total,4890.0
+2025-06-01,F/S,MSW_total,4890.0
+2025-07-01,F/S,MSW_total,5053.0
+2025-07-01,F/S,MSW_total,5053.0
+2025-08-01,F/S,MSW_total,5053.0
+2025-08-01,F/S,MSW_total,5053.0
+2025-09-01,F/S,MSW_total,4890.0
+2025-09-01,F/S,MSW_total,4890.0
+2025-10-01,F/S,MSW_total,5053.0
+2025-10-01,F/S,MSW_total,5053.0
+2025-11-01,F/S,MSW_total,4890.0
+2025-11-01,F/S,MSW_total,4890.0
+2025-12-01,F/S,MSW_total,5053.0
+2025-12-01,F/S,MSW_total,5053.0
+2024-01-01,F/S,dry_non_recyclable,2425.44
+2024-02-01,F/S,dry_non_recyclable,2268.96
+2024-03-01,F/S,dry_non_recyclable,2425.44
+2024-04-01,F/S,dry_non_recyclable,2347.2
+2024-05-01,F/S,dry_non_recyclable,2425.44
+2024-06-01,F/S,dry_non_recyclable,2347.2
+2024-07-01,F/S,dry_non_recyclable,2425.44
+2024-08-01,F/S,dry_non_recyclable,2425.44
+2024-09-01,F/S,dry_non_recyclable,2347.2
+2024-10-01,F/S,dry_non_recyclable,2425.44
+2024-11-01,F/S,dry_non_recyclable,2347.2
+2024-12-01,F/S,dry_non_recyclable,2425.44
+2025-01-01,F/S,dry_non_recyclable,2425.44
+2025-02-01,F/S,dry_non_recyclable,2190.72
+2025-03-01,F/S,dry_non_recyclable,2425.44
+2025-04-01,F/S,dry_non_recyclable,2347.2
+2025-05-01,F/S,dry_non_recyclable,2425.44
+2025-06-01,F/S,dry_non_recyclable,2347.2
+2025-07-01,F/S,dry_non_recyclable,2425.44
+2025-08-01,F/S,dry_non_recyclable,2425.44
+2025-09-01,F/S,dry_non_recyclable,2347.2
+2025-10-01,F/S,dry_non_recyclable,2425.44
+2025-11-01,F/S,dry_non_recyclable,2347.2
+2025-12-01,F/S,dry_non_recyclable,2425.44
+2024-01-01,F/S,dry_recyclable,606.36
+2024-02-01,F/S,dry_recyclable,567.24
+2024-03-01,F/S,dry_recyclable,606.36
+2024-04-01,F/S,dry_recyclable,586.8
+2024-05-01,F/S,dry_recyclable,606.36
+2024-06-01,F/S,dry_recyclable,586.8
+2024-07-01,F/S,dry_recyclable,606.36
+2024-08-01,F/S,dry_recyclable,606.36
+2024-09-01,F/S,dry_recyclable,586.8
+2024-10-01,F/S,dry_recyclable,606.36
+2024-11-01,F/S,dry_recyclable,586.8
+2024-12-01,F/S,dry_recyclable,606.36
+2025-01-01,F/S,dry_recyclable,606.36
+2025-02-01,F/S,dry_recyclable,547.68
+2025-03-01,F/S,dry_recyclable,606.36
+2025-04-01,F/S,dry_recyclable,586.8
+2025-05-01,F/S,dry_recyclable,606.36
+2025-06-01,F/S,dry_recyclable,586.8
+2025-07-01,F/S,dry_recyclable,606.36
+2025-08-01,F/S,dry_recyclable,606.36
+2025-09-01,F/S,dry_recyclable,586.8
+2025-10-01,F/S,dry_recyclable,606.36
+2025-11-01,F/S,dry_recyclable,586.8
+2025-12-01,F/S,dry_recyclable,606.36
+2024-01-01,F/S,wet,2021.2
+2024-02-01,F/S,wet,1890.8000000000002
+2024-03-01,F/S,wet,2021.2
+2024-04-01,F/S,wet,1956.0
+2024-05-01,F/S,wet,2021.2
+2024-06-01,F/S,wet,1956.0
+2024-07-01,F/S,wet,2021.2
+2024-08-01,F/S,wet,2021.2
+2024-09-01,F/S,wet,1956.0
+2024-10-01,F/S,wet,2021.2
+2024-11-01,F/S,wet,1956.0
+2024-12-01,F/S,wet,2021.2
+2025-01-01,F/S,wet,2021.2
+2025-02-01,F/S,wet,1825.6000000000001
+2025-03-01,F/S,wet,2021.2
+2025-04-01,F/S,wet,1956.0
+2025-05-01,F/S,wet,2021.2
+2025-06-01,F/S,wet,1956.0
+2025-07-01,F/S,wet,2021.2
+2025-08-01,F/S,wet,2021.2
+2025-09-01,F/S,wet,1956.0
+2025-10-01,F/S,wet,2021.2
+2025-11-01,F/S,wet,1956.0
+2025-12-01,F/S,wet,2021.2
+2024-01-01,G/N,MSW_total,14229.0
+2024-01-01,G/N,MSW_total,14229.0
+2024-02-01,G/N,MSW_total,13311.0
+2024-02-01,G/N,MSW_total,13311.0
+2024-03-01,G/N,MSW_total,14229.0
+2024-03-01,G/N,MSW_total,14229.0
+2024-04-01,G/N,MSW_total,13770.0
+2024-04-01,G/N,MSW_total,13770.0
+2024-05-01,G/N,MSW_total,14229.0
+2024-05-01,G/N,MSW_total,14229.0
+2024-06-01,G/N,MSW_total,13770.0
+2024-06-01,G/N,MSW_total,13770.0
+2024-07-01,G/N,MSW_total,14229.0
+2024-07-01,G/N,MSW_total,14229.0
+2024-08-01,G/N,MSW_total,14229.0
+2024-08-01,G/N,MSW_total,14229.0
+2024-09-01,G/N,MSW_total,13770.0
+2024-09-01,G/N,MSW_total,13770.0
+2024-10-01,G/N,MSW_total,14229.0
+2024-10-01,G/N,MSW_total,14229.0
+2024-11-01,G/N,MSW_total,13770.0
+2024-11-01,G/N,MSW_total,13770.0
+2024-12-01,G/N,MSW_total,14229.0
+2024-12-01,G/N,MSW_total,14229.0
+2025-01-01,G/N,MSW_total,14229.0
+2025-01-01,G/N,MSW_total,14229.0
+2025-02-01,G/N,MSW_total,12852.0
+2025-02-01,G/N,MSW_total,12852.0
+2025-03-01,G/N,MSW_total,14229.0
+2025-03-01,G/N,MSW_total,14229.0
+2025-04-01,G/N,MSW_total,13770.0
+2025-04-01,G/N,MSW_total,13770.0
+2025-05-01,G/N,MSW_total,14229.0
+2025-05-01,G/N,MSW_total,14229.0
+2025-06-01,G/N,MSW_total,13770.0
+2025-06-01,G/N,MSW_total,13770.0
+2025-07-01,G/N,MSW_total,14229.0
+2025-07-01,G/N,MSW_total,14229.0
+2025-08-01,G/N,MSW_total,14229.0
+2025-08-01,G/N,MSW_total,14229.0
+2025-09-01,G/N,MSW_total,13770.0
+2025-09-01,G/N,MSW_total,13770.0
+2025-10-01,G/N,MSW_total,14229.0
+2025-10-01,G/N,MSW_total,14229.0
+2025-11-01,G/N,MSW_total,13770.0
+2025-11-01,G/N,MSW_total,13770.0
+2025-12-01,G/N,MSW_total,14229.0
+2025-12-01,G/N,MSW_total,14229.0
+2024-01-01,G/N,dry_non_recyclable,6829.92
+2024-02-01,G/N,dry_non_recyclable,6389.28
+2024-03-01,G/N,dry_non_recyclable,6829.92
+2024-04-01,G/N,dry_non_recyclable,6609.599999999999
+2024-05-01,G/N,dry_non_recyclable,6829.92
+2024-06-01,G/N,dry_non_recyclable,6609.599999999999
+2024-07-01,G/N,dry_non_recyclable,6829.92
+2024-08-01,G/N,dry_non_recyclable,6829.92
+2024-09-01,G/N,dry_non_recyclable,6609.599999999999
+2024-10-01,G/N,dry_non_recyclable,6829.92
+2024-11-01,G/N,dry_non_recyclable,6609.599999999999
+2024-12-01,G/N,dry_non_recyclable,6829.92
+2025-01-01,G/N,dry_non_recyclable,6829.92
+2025-02-01,G/N,dry_non_recyclable,6168.96
+2025-03-01,G/N,dry_non_recyclable,6829.92
+2025-04-01,G/N,dry_non_recyclable,6609.599999999999
+2025-05-01,G/N,dry_non_recyclable,6829.92
+2025-06-01,G/N,dry_non_recyclable,6609.599999999999
+2025-07-01,G/N,dry_non_recyclable,6829.92
+2025-08-01,G/N,dry_non_recyclable,6829.92
+2025-09-01,G/N,dry_non_recyclable,6609.599999999999
+2025-10-01,G/N,dry_non_recyclable,6829.92
+2025-11-01,G/N,dry_non_recyclable,6609.599999999999
+2025-12-01,G/N,dry_non_recyclable,6829.92
+2024-01-01,G/N,dry_recyclable,1707.48
+2024-02-01,G/N,dry_recyclable,1597.32
+2024-03-01,G/N,dry_recyclable,1707.48
+2024-04-01,G/N,dry_recyclable,1652.3999999999999
+2024-05-01,G/N,dry_recyclable,1707.48
+2024-06-01,G/N,dry_recyclable,1652.3999999999999
+2024-07-01,G/N,dry_recyclable,1707.48
+2024-08-01,G/N,dry_recyclable,1707.48
+2024-09-01,G/N,dry_recyclable,1652.3999999999999
+2024-10-01,G/N,dry_recyclable,1707.48
+2024-11-01,G/N,dry_recyclable,1652.3999999999999
+2024-12-01,G/N,dry_recyclable,1707.48
+2025-01-01,G/N,dry_recyclable,1707.48
+2025-02-01,G/N,dry_recyclable,1542.24
+2025-03-01,G/N,dry_recyclable,1707.48
+2025-04-01,G/N,dry_recyclable,1652.3999999999999
+2025-05-01,G/N,dry_recyclable,1707.48
+2025-06-01,G/N,dry_recyclable,1652.3999999999999
+2025-07-01,G/N,dry_recyclable,1707.48
+2025-08-01,G/N,dry_recyclable,1707.48
+2025-09-01,G/N,dry_recyclable,1652.3999999999999
+2025-10-01,G/N,dry_recyclable,1707.48
+2025-11-01,G/N,dry_recyclable,1652.3999999999999
+2025-12-01,G/N,dry_recyclable,1707.48
+2024-01-01,G/N,wet,5691.599999999999
+2024-02-01,G/N,wet,5324.4
+2024-03-01,G/N,wet,5691.599999999999
+2024-04-01,G/N,wet,5508.0
+2024-05-01,G/N,wet,5691.599999999999
+2024-06-01,G/N,wet,5508.0
+2024-07-01,G/N,wet,5691.599999999999
+2024-08-01,G/N,wet,5691.599999999999
+2024-09-01,G/N,wet,5508.0
+2024-10-01,G/N,wet,5691.599999999999
+2024-11-01,G/N,wet,5508.0
+2024-12-01,G/N,wet,5691.599999999999
+2025-01-01,G/N,wet,5691.599999999999
+2025-02-01,G/N,wet,5140.8
+2025-03-01,G/N,wet,5691.599999999999
+2025-04-01,G/N,wet,5508.0
+2025-05-01,G/N,wet,5691.599999999999
+2025-06-01,G/N,wet,5508.0
+2025-07-01,G/N,wet,5691.599999999999
+2025-08-01,G/N,wet,5691.599999999999
+2025-09-01,G/N,wet,5508.0
+2025-10-01,G/N,wet,5691.599999999999
+2025-11-01,G/N,wet,5508.0
+2025-12-01,G/N,wet,5691.599999999999
+2024-01-01,G/S,MSW_total,6572.0
+2024-01-01,G/S,MSW_total,6572.0
+2024-02-01,G/S,MSW_total,6148.0
+2024-02-01,G/S,MSW_total,6148.0
+2024-03-01,G/S,MSW_total,6572.0
+2024-03-01,G/S,MSW_total,6572.0
+2024-04-01,G/S,MSW_total,6360.0
+2024-04-01,G/S,MSW_total,6360.0
+2024-05-01,G/S,MSW_total,6572.0
+2024-05-01,G/S,MSW_total,6572.0
+2024-06-01,G/S,MSW_total,6360.0
+2024-06-01,G/S,MSW_total,6360.0
+2024-07-01,G/S,MSW_total,6572.0
+2024-07-01,G/S,MSW_total,6572.0
+2024-08-01,G/S,MSW_total,6572.0
+2024-08-01,G/S,MSW_total,6572.0
+2024-09-01,G/S,MSW_total,6360.0
+2024-09-01,G/S,MSW_total,6360.0
+2024-10-01,G/S,MSW_total,6572.0
+2024-10-01,G/S,MSW_total,6572.0
+2024-11-01,G/S,MSW_total,6360.0
+2024-11-01,G/S,MSW_total,6360.0
+2024-12-01,G/S,MSW_total,6572.0
+2024-12-01,G/S,MSW_total,6572.0
+2025-01-01,G/S,MSW_total,6572.0
+2025-01-01,G/S,MSW_total,6572.0
+2025-02-01,G/S,MSW_total,5936.0
+2025-02-01,G/S,MSW_total,5936.0
+2025-03-01,G/S,MSW_total,6572.0
+2025-03-01,G/S,MSW_total,6572.0
+2025-04-01,G/S,MSW_total,6360.0
+2025-04-01,G/S,MSW_total,6360.0
+2025-05-01,G/S,MSW_total,6572.0
+2025-05-01,G/S,MSW_total,6572.0
+2025-06-01,G/S,MSW_total,6360.0
+2025-06-01,G/S,MSW_total,6360.0
+2025-07-01,G/S,MSW_total,6572.0
+2025-07-01,G/S,MSW_total,6572.0
+2025-08-01,G/S,MSW_total,6572.0
+2025-08-01,G/S,MSW_total,6572.0
+2025-09-01,G/S,MSW_total,6360.0
+2025-09-01,G/S,MSW_total,6360.0
+2025-10-01,G/S,MSW_total,6572.0
+2025-10-01,G/S,MSW_total,6572.0
+2025-11-01,G/S,MSW_total,6360.0
+2025-11-01,G/S,MSW_total,6360.0
+2025-12-01,G/S,MSW_total,6572.0
+2025-12-01,G/S,MSW_total,6572.0
+2024-01-01,G/S,dry_non_recyclable,3154.56
+2024-02-01,G/S,dry_non_recyclable,2951.04
+2024-03-01,G/S,dry_non_recyclable,3154.56
+2024-04-01,G/S,dry_non_recyclable,3052.8
+2024-05-01,G/S,dry_non_recyclable,3154.56
+2024-06-01,G/S,dry_non_recyclable,3052.8
+2024-07-01,G/S,dry_non_recyclable,3154.56
+2024-08-01,G/S,dry_non_recyclable,3154.56
+2024-09-01,G/S,dry_non_recyclable,3052.8
+2024-10-01,G/S,dry_non_recyclable,3154.56
+2024-11-01,G/S,dry_non_recyclable,3052.8
+2024-12-01,G/S,dry_non_recyclable,3154.56
+2025-01-01,G/S,dry_non_recyclable,3154.56
+2025-02-01,G/S,dry_non_recyclable,2849.28
+2025-03-01,G/S,dry_non_recyclable,3154.56
+2025-04-01,G/S,dry_non_recyclable,3052.8
+2025-05-01,G/S,dry_non_recyclable,3154.56
+2025-06-01,G/S,dry_non_recyclable,3052.8
+2025-07-01,G/S,dry_non_recyclable,3154.56
+2025-08-01,G/S,dry_non_recyclable,3154.56
+2025-09-01,G/S,dry_non_recyclable,3052.8
+2025-10-01,G/S,dry_non_recyclable,3154.56
+2025-11-01,G/S,dry_non_recyclable,3052.8
+2025-12-01,G/S,dry_non_recyclable,3154.56
+2024-01-01,G/S,dry_recyclable,788.64
+2024-02-01,G/S,dry_recyclable,737.76
+2024-03-01,G/S,dry_recyclable,788.64
+2024-04-01,G/S,dry_recyclable,763.2
+2024-05-01,G/S,dry_recyclable,788.64
+2024-06-01,G/S,dry_recyclable,763.2
+2024-07-01,G/S,dry_recyclable,788.64
+2024-08-01,G/S,dry_recyclable,788.64
+2024-09-01,G/S,dry_recyclable,763.2
+2024-10-01,G/S,dry_recyclable,788.64
+2024-11-01,G/S,dry_recyclable,763.2
+2024-12-01,G/S,dry_recyclable,788.64
+2025-01-01,G/S,dry_recyclable,788.64
+2025-02-01,G/S,dry_recyclable,712.32
+2025-03-01,G/S,dry_recyclable,788.64
+2025-04-01,G/S,dry_recyclable,763.2
+2025-05-01,G/S,dry_recyclable,788.64
+2025-06-01,G/S,dry_recyclable,763.2
+2025-07-01,G/S,dry_recyclable,788.64
+2025-08-01,G/S,dry_recyclable,788.64
+2025-09-01,G/S,dry_recyclable,763.2
+2025-10-01,G/S,dry_recyclable,788.64
+2025-11-01,G/S,dry_recyclable,763.2
+2025-12-01,G/S,dry_recyclable,788.64
+2024-01-01,G/S,wet,2628.7999999999997
+2024-02-01,G/S,wet,2459.2
+2024-03-01,G/S,wet,2628.7999999999997
+2024-04-01,G/S,wet,2544.0
+2024-05-01,G/S,wet,2628.7999999999997
+2024-06-01,G/S,wet,2544.0
+2024-07-01,G/S,wet,2628.7999999999997
+2024-08-01,G/S,wet,2628.7999999999997
+2024-09-01,G/S,wet,2544.0
+2024-10-01,G/S,wet,2628.7999999999997
+2024-11-01,G/S,wet,2544.0
+2024-12-01,G/S,wet,2628.7999999999997
+2025-01-01,G/S,wet,2628.7999999999997
+2025-02-01,G/S,wet,2374.4
+2025-03-01,G/S,wet,2628.7999999999997
+2025-04-01,G/S,wet,2544.0
+2025-05-01,G/S,wet,2628.7999999999997
+2025-06-01,G/S,wet,2544.0
+2025-07-01,G/S,wet,2628.7999999999997
+2025-08-01,G/S,wet,2628.7999999999997
+2025-09-01,G/S,wet,2544.0
+2025-10-01,G/S,wet,2628.7999999999997
+2025-11-01,G/S,wet,2544.0
+2025-12-01,G/S,wet,2628.7999999999997
+2024-01-01,H/E,MSW_total,9734.0
+2024-01-01,H/E,MSW_total,9734.0
+2024-02-01,H/E,MSW_total,9106.0
+2024-02-01,H/E,MSW_total,9106.0
+2024-03-01,H/E,MSW_total,9734.0
+2024-03-01,H/E,MSW_total,9734.0
+2024-04-01,H/E,MSW_total,9420.0
+2024-04-01,H/E,MSW_total,9420.0
+2024-05-01,H/E,MSW_total,9734.0
+2024-05-01,H/E,MSW_total,9734.0
+2024-06-01,H/E,MSW_total,9420.0
+2024-06-01,H/E,MSW_total,9420.0
+2024-07-01,H/E,MSW_total,9734.0
+2024-07-01,H/E,MSW_total,9734.0
+2024-08-01,H/E,MSW_total,9734.0
+2024-08-01,H/E,MSW_total,9734.0
+2024-09-01,H/E,MSW_total,9420.0
+2024-09-01,H/E,MSW_total,9420.0
+2024-10-01,H/E,MSW_total,9734.0
+2024-10-01,H/E,MSW_total,9734.0
+2024-11-01,H/E,MSW_total,9420.0
+2024-11-01,H/E,MSW_total,9420.0
+2024-12-01,H/E,MSW_total,9734.0
+2024-12-01,H/E,MSW_total,9734.0
+2025-01-01,H/E,MSW_total,9734.0
+2025-01-01,H/E,MSW_total,9734.0
+2025-02-01,H/E,MSW_total,8792.0
+2025-02-01,H/E,MSW_total,8792.0
+2025-03-01,H/E,MSW_total,9734.0
+2025-03-01,H/E,MSW_total,9734.0
+2025-04-01,H/E,MSW_total,9420.0
+2025-04-01,H/E,MSW_total,9420.0
+2025-05-01,H/E,MSW_total,9734.0
+2025-05-01,H/E,MSW_total,9734.0
+2025-06-01,H/E,MSW_total,9420.0
+2025-06-01,H/E,MSW_total,9420.0
+2025-07-01,H/E,MSW_total,9734.0
+2025-07-01,H/E,MSW_total,9734.0
+2025-08-01,H/E,MSW_total,9734.0
+2025-08-01,H/E,MSW_total,9734.0
+2025-09-01,H/E,MSW_total,9420.0
+2025-09-01,H/E,MSW_total,9420.0
+2025-10-01,H/E,MSW_total,9734.0
+2025-10-01,H/E,MSW_total,9734.0
+2025-11-01,H/E,MSW_total,9420.0
+2025-11-01,H/E,MSW_total,9420.0
+2025-12-01,H/E,MSW_total,9734.0
+2025-12-01,H/E,MSW_total,9734.0
+2024-01-01,H/E,dry_non_recyclable,4672.32
+2024-02-01,H/E,dry_non_recyclable,4370.88
+2024-03-01,H/E,dry_non_recyclable,4672.32
+2024-04-01,H/E,dry_non_recyclable,4521.6
+2024-05-01,H/E,dry_non_recyclable,4672.32
+2024-06-01,H/E,dry_non_recyclable,4521.6
+2024-07-01,H/E,dry_non_recyclable,4672.32
+2024-08-01,H/E,dry_non_recyclable,4672.32
+2024-09-01,H/E,dry_non_recyclable,4521.6
+2024-10-01,H/E,dry_non_recyclable,4672.32
+2024-11-01,H/E,dry_non_recyclable,4521.6
+2024-12-01,H/E,dry_non_recyclable,4672.32
+2025-01-01,H/E,dry_non_recyclable,4672.32
+2025-02-01,H/E,dry_non_recyclable,4220.16
+2025-03-01,H/E,dry_non_recyclable,4672.32
+2025-04-01,H/E,dry_non_recyclable,4521.6
+2025-05-01,H/E,dry_non_recyclable,4672.32
+2025-06-01,H/E,dry_non_recyclable,4521.6
+2025-07-01,H/E,dry_non_recyclable,4672.32
+2025-08-01,H/E,dry_non_recyclable,4672.32
+2025-09-01,H/E,dry_non_recyclable,4521.6
+2025-10-01,H/E,dry_non_recyclable,4672.32
+2025-11-01,H/E,dry_non_recyclable,4521.6
+2025-12-01,H/E,dry_non_recyclable,4672.32
+2024-01-01,H/E,dry_recyclable,1168.08
+2024-02-01,H/E,dry_recyclable,1092.72
+2024-03-01,H/E,dry_recyclable,1168.08
+2024-04-01,H/E,dry_recyclable,1130.4
+2024-05-01,H/E,dry_recyclable,1168.08
+2024-06-01,H/E,dry_recyclable,1130.4
+2024-07-01,H/E,dry_recyclable,1168.08
+2024-08-01,H/E,dry_recyclable,1168.08
+2024-09-01,H/E,dry_recyclable,1130.4
+2024-10-01,H/E,dry_recyclable,1168.08
+2024-11-01,H/E,dry_recyclable,1130.4
+2024-12-01,H/E,dry_recyclable,1168.08
+2025-01-01,H/E,dry_recyclable,1168.08
+2025-02-01,H/E,dry_recyclable,1055.04
+2025-03-01,H/E,dry_recyclable,1168.08
+2025-04-01,H/E,dry_recyclable,1130.4
+2025-05-01,H/E,dry_recyclable,1168.08
+2025-06-01,H/E,dry_recyclable,1130.4
+2025-07-01,H/E,dry_recyclable,1168.08
+2025-08-01,H/E,dry_recyclable,1168.08
+2025-09-01,H/E,dry_recyclable,1130.4
+2025-10-01,H/E,dry_recyclable,1168.08
+2025-11-01,H/E,dry_recyclable,1130.4
+2025-12-01,H/E,dry_recyclable,1168.08
+2024-01-01,H/E,wet,3893.6
+2024-02-01,H/E,wet,3642.3999999999996
+2024-03-01,H/E,wet,3893.6
+2024-04-01,H/E,wet,3768.0
+2024-05-01,H/E,wet,3893.6
+2024-06-01,H/E,wet,3768.0
+2024-07-01,H/E,wet,3893.6
+2024-08-01,H/E,wet,3893.6
+2024-09-01,H/E,wet,3768.0
+2024-10-01,H/E,wet,3893.6
+2024-11-01,H/E,wet,3768.0
+2024-12-01,H/E,wet,3893.6
+2025-01-01,H/E,wet,3893.6
+2025-02-01,H/E,wet,3516.7999999999997
+2025-03-01,H/E,wet,3893.6
+2025-04-01,H/E,wet,3768.0
+2025-05-01,H/E,wet,3893.6
+2025-06-01,H/E,wet,3768.0
+2025-07-01,H/E,wet,3893.6
+2025-08-01,H/E,wet,3893.6
+2025-09-01,H/E,wet,3768.0
+2025-10-01,H/E,wet,3893.6
+2025-11-01,H/E,wet,3768.0
+2025-12-01,H/E,wet,3893.6
+2024-01-01,H/W,MSW_total,7533.0
+2024-01-01,H/W,MSW_total,7533.0
+2024-02-01,H/W,MSW_total,7047.0
+2024-02-01,H/W,MSW_total,7047.0
+2024-03-01,H/W,MSW_total,7533.0
+2024-03-01,H/W,MSW_total,7533.0
+2024-04-01,H/W,MSW_total,7290.0
+2024-04-01,H/W,MSW_total,7290.0
+2024-05-01,H/W,MSW_total,7533.0
+2024-05-01,H/W,MSW_total,7533.0
+2024-06-01,H/W,MSW_total,7290.0
+2024-06-01,H/W,MSW_total,7290.0
+2024-07-01,H/W,MSW_total,7533.0
+2024-07-01,H/W,MSW_total,7533.0
+2024-08-01,H/W,MSW_total,7533.0
+2024-08-01,H/W,MSW_total,7533.0
+2024-09-01,H/W,MSW_total,7290.0
+2024-09-01,H/W,MSW_total,7290.0
+2024-10-01,H/W,MSW_total,7533.0
+2024-10-01,H/W,MSW_total,7533.0
+2024-11-01,H/W,MSW_total,7290.0
+2024-11-01,H/W,MSW_total,7290.0
+2024-12-01,H/W,MSW_total,7533.0
+2024-12-01,H/W,MSW_total,7533.0
+2025-01-01,H/W,MSW_total,7533.0
+2025-01-01,H/W,MSW_total,7533.0
+2025-02-01,H/W,MSW_total,6804.0
+2025-02-01,H/W,MSW_total,6804.0
+2025-03-01,H/W,MSW_total,7533.0
+2025-03-01,H/W,MSW_total,7533.0
+2025-04-01,H/W,MSW_total,7290.0
+2025-04-01,H/W,MSW_total,7290.0
+2025-05-01,H/W,MSW_total,7533.0
+2025-05-01,H/W,MSW_total,7533.0
+2025-06-01,H/W,MSW_total,7290.0
+2025-06-01,H/W,MSW_total,7290.0
+2025-07-01,H/W,MSW_total,7533.0
+2025-07-01,H/W,MSW_total,7533.0
+2025-08-01,H/W,MSW_total,7533.0
+2025-08-01,H/W,MSW_total,7533.0
+2025-09-01,H/W,MSW_total,7290.0
+2025-09-01,H/W,MSW_total,7290.0
+2025-10-01,H/W,MSW_total,7533.0
+2025-10-01,H/W,MSW_total,7533.0
+2025-11-01,H/W,MSW_total,7290.0
+2025-11-01,H/W,MSW_total,7290.0
+2025-12-01,H/W,MSW_total,7533.0
+2025-12-01,H/W,MSW_total,7533.0
+2024-01-01,H/W,dry_non_recyclable,3615.84
+2024-02-01,H/W,dry_non_recyclable,3382.56
+2024-03-01,H/W,dry_non_recyclable,3615.84
+2024-04-01,H/W,dry_non_recyclable,3499.2
+2024-05-01,H/W,dry_non_recyclable,3615.84
+2024-06-01,H/W,dry_non_recyclable,3499.2
+2024-07-01,H/W,dry_non_recyclable,3615.84
+2024-08-01,H/W,dry_non_recyclable,3615.84
+2024-09-01,H/W,dry_non_recyclable,3499.2
+2024-10-01,H/W,dry_non_recyclable,3615.84
+2024-11-01,H/W,dry_non_recyclable,3499.2
+2024-12-01,H/W,dry_non_recyclable,3615.84
+2025-01-01,H/W,dry_non_recyclable,3615.84
+2025-02-01,H/W,dry_non_recyclable,3265.92
+2025-03-01,H/W,dry_non_recyclable,3615.84
+2025-04-01,H/W,dry_non_recyclable,3499.2
+2025-05-01,H/W,dry_non_recyclable,3615.84
+2025-06-01,H/W,dry_non_recyclable,3499.2
+2025-07-01,H/W,dry_non_recyclable,3615.84
+2025-08-01,H/W,dry_non_recyclable,3615.84
+2025-09-01,H/W,dry_non_recyclable,3499.2
+2025-10-01,H/W,dry_non_recyclable,3615.84
+2025-11-01,H/W,dry_non_recyclable,3499.2
+2025-12-01,H/W,dry_non_recyclable,3615.84
+2024-01-01,H/W,dry_recyclable,903.96
+2024-02-01,H/W,dry_recyclable,845.64
+2024-03-01,H/W,dry_recyclable,903.96
+2024-04-01,H/W,dry_recyclable,874.8
+2024-05-01,H/W,dry_recyclable,903.96
+2024-06-01,H/W,dry_recyclable,874.8
+2024-07-01,H/W,dry_recyclable,903.96
+2024-08-01,H/W,dry_recyclable,903.96
+2024-09-01,H/W,dry_recyclable,874.8
+2024-10-01,H/W,dry_recyclable,903.96
+2024-11-01,H/W,dry_recyclable,874.8
+2024-12-01,H/W,dry_recyclable,903.96
+2025-01-01,H/W,dry_recyclable,903.96
+2025-02-01,H/W,dry_recyclable,816.48
+2025-03-01,H/W,dry_recyclable,903.96
+2025-04-01,H/W,dry_recyclable,874.8
+2025-05-01,H/W,dry_recyclable,903.96
+2025-06-01,H/W,dry_recyclable,874.8
+2025-07-01,H/W,dry_recyclable,903.96
+2025-08-01,H/W,dry_recyclable,903.96
+2025-09-01,H/W,dry_recyclable,874.8
+2025-10-01,H/W,dry_recyclable,903.96
+2025-11-01,H/W,dry_recyclable,874.8
+2025-12-01,H/W,dry_recyclable,903.96
+2024-01-01,H/W,wet,3013.2000000000003
+2024-02-01,H/W,wet,2818.8
+2024-03-01,H/W,wet,3013.2000000000003
+2024-04-01,H/W,wet,2916.0
+2024-05-01,H/W,wet,3013.2000000000003
+2024-06-01,H/W,wet,2916.0
+2024-07-01,H/W,wet,3013.2000000000003
+2024-08-01,H/W,wet,3013.2000000000003
+2024-09-01,H/W,wet,2916.0
+2024-10-01,H/W,wet,3013.2000000000003
+2024-11-01,H/W,wet,2916.0
+2024-12-01,H/W,wet,3013.2000000000003
+2025-01-01,H/W,wet,3013.2000000000003
+2025-02-01,H/W,wet,2721.6
+2025-03-01,H/W,wet,3013.2000000000003
+2025-04-01,H/W,wet,2916.0
+2025-05-01,H/W,wet,3013.2000000000003
+2025-06-01,H/W,wet,2916.0
+2025-07-01,H/W,wet,3013.2000000000003
+2025-08-01,H/W,wet,3013.2000000000003
+2025-09-01,H/W,wet,2916.0
+2025-10-01,H/W,wet,3013.2000000000003
+2025-11-01,H/W,wet,2916.0
+2025-12-01,H/W,wet,3013.2000000000003
+2024-01-01,K/E,MSW_total,13671.0
+2024-01-01,K/E,MSW_total,13671.0
+2024-02-01,K/E,MSW_total,12789.0
+2024-02-01,K/E,MSW_total,12789.0
+2024-03-01,K/E,MSW_total,13671.0
+2024-03-01,K/E,MSW_total,13671.0
+2024-04-01,K/E,MSW_total,13230.0
+2024-04-01,K/E,MSW_total,13230.0
+2024-05-01,K/E,MSW_total,13671.0
+2024-05-01,K/E,MSW_total,13671.0
+2024-06-01,K/E,MSW_total,13230.0
+2024-06-01,K/E,MSW_total,13230.0
+2024-07-01,K/E,MSW_total,13671.0
+2024-07-01,K/E,MSW_total,13671.0
+2024-08-01,K/E,MSW_total,13671.0
+2024-08-01,K/E,MSW_total,13671.0
+2024-09-01,K/E,MSW_total,13230.0
+2024-09-01,K/E,MSW_total,13230.0
+2024-10-01,K/E,MSW_total,13671.0
+2024-10-01,K/E,MSW_total,13671.0
+2024-11-01,K/E,MSW_total,13230.0
+2024-11-01,K/E,MSW_total,13230.0
+2024-12-01,K/E,MSW_total,13671.0
+2024-12-01,K/E,MSW_total,13671.0
+2025-01-01,K/E,MSW_total,13671.0
+2025-01-01,K/E,MSW_total,13671.0
+2025-02-01,K/E,MSW_total,12348.0
+2025-02-01,K/E,MSW_total,12348.0
+2025-03-01,K/E,MSW_total,13671.0
+2025-03-01,K/E,MSW_total,13671.0
+2025-04-01,K/E,MSW_total,13230.0
+2025-04-01,K/E,MSW_total,13230.0
+2025-05-01,K/E,MSW_total,13671.0
+2025-05-01,K/E,MSW_total,13671.0
+2025-06-01,K/E,MSW_total,13230.0
+2025-06-01,K/E,MSW_total,13230.0
+2025-07-01,K/E,MSW_total,13671.0
+2025-07-01,K/E,MSW_total,13671.0
+2025-08-01,K/E,MSW_total,13671.0
+2025-08-01,K/E,MSW_total,13671.0
+2025-09-01,K/E,MSW_total,13230.0
+2025-09-01,K/E,MSW_total,13230.0
+2025-10-01,K/E,MSW_total,13671.0
+2025-10-01,K/E,MSW_total,13671.0
+2025-11-01,K/E,MSW_total,13230.0
+2025-11-01,K/E,MSW_total,13230.0
+2025-12-01,K/E,MSW_total,13671.0
+2025-12-01,K/E,MSW_total,13671.0
+2024-01-01,K/E,dry_non_recyclable,6562.08
+2024-02-01,K/E,dry_non_recyclable,6138.72
+2024-03-01,K/E,dry_non_recyclable,6562.08
+2024-04-01,K/E,dry_non_recyclable,6350.400000000001
+2024-05-01,K/E,dry_non_recyclable,6562.08
+2024-06-01,K/E,dry_non_recyclable,6350.400000000001
+2024-07-01,K/E,dry_non_recyclable,6562.08
+2024-08-01,K/E,dry_non_recyclable,6562.08
+2024-09-01,K/E,dry_non_recyclable,6350.400000000001
+2024-10-01,K/E,dry_non_recyclable,6562.08
+2024-11-01,K/E,dry_non_recyclable,6350.400000000001
+2024-12-01,K/E,dry_non_recyclable,6562.08
+2025-01-01,K/E,dry_non_recyclable,6562.08
+2025-02-01,K/E,dry_non_recyclable,5927.04
+2025-03-01,K/E,dry_non_recyclable,6562.08
+2025-04-01,K/E,dry_non_recyclable,6350.400000000001
+2025-05-01,K/E,dry_non_recyclable,6562.08
+2025-06-01,K/E,dry_non_recyclable,6350.400000000001
+2025-07-01,K/E,dry_non_recyclable,6562.08
+2025-08-01,K/E,dry_non_recyclable,6562.08
+2025-09-01,K/E,dry_non_recyclable,6350.400000000001
+2025-10-01,K/E,dry_non_recyclable,6562.08
+2025-11-01,K/E,dry_non_recyclable,6350.400000000001
+2025-12-01,K/E,dry_non_recyclable,6562.08
+2024-01-01,K/E,dry_recyclable,1640.52
+2024-02-01,K/E,dry_recyclable,1534.68
+2024-03-01,K/E,dry_recyclable,1640.52
+2024-04-01,K/E,dry_recyclable,1587.6000000000001
+2024-05-01,K/E,dry_recyclable,1640.52
+2024-06-01,K/E,dry_recyclable,1587.6000000000001
+2024-07-01,K/E,dry_recyclable,1640.52
+2024-08-01,K/E,dry_recyclable,1640.52
+2024-09-01,K/E,dry_recyclable,1587.6000000000001
+2024-10-01,K/E,dry_recyclable,1640.52
+2024-11-01,K/E,dry_recyclable,1587.6000000000001
+2024-12-01,K/E,dry_recyclable,1640.52
+2025-01-01,K/E,dry_recyclable,1640.52
+2025-02-01,K/E,dry_recyclable,1481.76
+2025-03-01,K/E,dry_recyclable,1640.52
+2025-04-01,K/E,dry_recyclable,1587.6000000000001
+2025-05-01,K/E,dry_recyclable,1640.52
+2025-06-01,K/E,dry_recyclable,1587.6000000000001
+2025-07-01,K/E,dry_recyclable,1640.52
+2025-08-01,K/E,dry_recyclable,1640.52
+2025-09-01,K/E,dry_recyclable,1587.6000000000001
+2025-10-01,K/E,dry_recyclable,1640.52
+2025-11-01,K/E,dry_recyclable,1587.6000000000001
+2025-12-01,K/E,dry_recyclable,1640.52
+2024-01-01,K/E,wet,5468.400000000001
+2024-02-01,K/E,wet,5115.6
+2024-03-01,K/E,wet,5468.400000000001
+2024-04-01,K/E,wet,5292.0
+2024-05-01,K/E,wet,5468.400000000001
+2024-06-01,K/E,wet,5292.0
+2024-07-01,K/E,wet,5468.400000000001
+2024-08-01,K/E,wet,5468.400000000001
+2024-09-01,K/E,wet,5292.0
+2024-10-01,K/E,wet,5468.400000000001
+2024-11-01,K/E,wet,5292.0
+2024-12-01,K/E,wet,5468.400000000001
+2025-01-01,K/E,wet,5468.400000000001
+2025-02-01,K/E,wet,4939.2
+2025-03-01,K/E,wet,5468.400000000001
+2025-04-01,K/E,wet,5292.0
+2025-05-01,K/E,wet,5468.400000000001
+2025-06-01,K/E,wet,5292.0
+2025-07-01,K/E,wet,5468.400000000001
+2025-08-01,K/E,wet,5468.400000000001
+2025-09-01,K/E,wet,5292.0
+2025-10-01,K/E,wet,5468.400000000001
+2025-11-01,K/E,wet,5292.0
+2025-12-01,K/E,wet,5468.400000000001
+2024-01-01,K/W,MSW_total,12555.0
+2024-01-01,K/W,MSW_total,12555.0
+2024-02-01,K/W,MSW_total,11745.0
+2024-02-01,K/W,MSW_total,11745.0
+2024-03-01,K/W,MSW_total,12555.0
+2024-03-01,K/W,MSW_total,12555.0
+2024-04-01,K/W,MSW_total,12150.0
+2024-04-01,K/W,MSW_total,12150.0
+2024-05-01,K/W,MSW_total,12555.0
+2024-05-01,K/W,MSW_total,12555.0
+2024-06-01,K/W,MSW_total,12150.0
+2024-06-01,K/W,MSW_total,12150.0
+2024-07-01,K/W,MSW_total,12555.0
+2024-07-01,K/W,MSW_total,12555.0
+2024-08-01,K/W,MSW_total,12555.0
+2024-08-01,K/W,MSW_total,12555.0
+2024-09-01,K/W,MSW_total,12150.0
+2024-09-01,K/W,MSW_total,12150.0
+2024-10-01,K/W,MSW_total,12555.0
+2024-10-01,K/W,MSW_total,12555.0
+2024-11-01,K/W,MSW_total,12150.0
+2024-11-01,K/W,MSW_total,12150.0
+2024-12-01,K/W,MSW_total,12555.0
+2024-12-01,K/W,MSW_total,12555.0
+2025-01-01,K/W,MSW_total,12555.0
+2025-01-01,K/W,MSW_total,12555.0
+2025-02-01,K/W,MSW_total,11340.0
+2025-02-01,K/W,MSW_total,11340.0
+2025-03-01,K/W,MSW_total,12555.0
+2025-03-01,K/W,MSW_total,12555.0
+2025-04-01,K/W,MSW_total,12150.0
+2025-04-01,K/W,MSW_total,12150.0
+2025-05-01,K/W,MSW_total,12555.0
+2025-05-01,K/W,MSW_total,12555.0
+2025-06-01,K/W,MSW_total,12150.0
+2025-06-01,K/W,MSW_total,12150.0
+2025-07-01,K/W,MSW_total,12555.0
+2025-07-01,K/W,MSW_total,12555.0
+2025-08-01,K/W,MSW_total,12555.0
+2025-08-01,K/W,MSW_total,12555.0
+2025-09-01,K/W,MSW_total,12150.0
+2025-09-01,K/W,MSW_total,12150.0
+2025-10-01,K/W,MSW_total,12555.0
+2025-10-01,K/W,MSW_total,12555.0
+2025-11-01,K/W,MSW_total,12150.0
+2025-11-01,K/W,MSW_total,12150.0
+2025-12-01,K/W,MSW_total,12555.0
+2025-12-01,K/W,MSW_total,12555.0
+2024-01-01,K/W,dry_non_recyclable,6026.400000000001
+2024-02-01,K/W,dry_non_recyclable,5637.6
+2024-03-01,K/W,dry_non_recyclable,6026.400000000001
+2024-04-01,K/W,dry_non_recyclable,5832.0
+2024-05-01,K/W,dry_non_recyclable,6026.400000000001
+2024-06-01,K/W,dry_non_recyclable,5832.0
+2024-07-01,K/W,dry_non_recyclable,6026.400000000001
+2024-08-01,K/W,dry_non_recyclable,6026.400000000001
+2024-09-01,K/W,dry_non_recyclable,5832.0
+2024-10-01,K/W,dry_non_recyclable,6026.400000000001
+2024-11-01,K/W,dry_non_recyclable,5832.0
+2024-12-01,K/W,dry_non_recyclable,6026.400000000001
+2025-01-01,K/W,dry_non_recyclable,6026.400000000001
+2025-02-01,K/W,dry_non_recyclable,5443.2
+2025-03-01,K/W,dry_non_recyclable,6026.400000000001
+2025-04-01,K/W,dry_non_recyclable,5832.0
+2025-05-01,K/W,dry_non_recyclable,6026.400000000001
+2025-06-01,K/W,dry_non_recyclable,5832.0
+2025-07-01,K/W,dry_non_recyclable,6026.400000000001
+2025-08-01,K/W,dry_non_recyclable,6026.400000000001
+2025-09-01,K/W,dry_non_recyclable,5832.0
+2025-10-01,K/W,dry_non_recyclable,6026.400000000001
+2025-11-01,K/W,dry_non_recyclable,5832.0
+2025-12-01,K/W,dry_non_recyclable,6026.400000000001
+2024-01-01,K/W,dry_recyclable,1506.6000000000001
+2024-02-01,K/W,dry_recyclable,1409.4
+2024-03-01,K/W,dry_recyclable,1506.6000000000001
+2024-04-01,K/W,dry_recyclable,1458.0
+2024-05-01,K/W,dry_recyclable,1506.6000000000001
+2024-06-01,K/W,dry_recyclable,1458.0
+2024-07-01,K/W,dry_recyclable,1506.6000000000001
+2024-08-01,K/W,dry_recyclable,1506.6000000000001
+2024-09-01,K/W,dry_recyclable,1458.0
+2024-10-01,K/W,dry_recyclable,1506.6000000000001
+2024-11-01,K/W,dry_recyclable,1458.0
+2024-12-01,K/W,dry_recyclable,1506.6000000000001
+2025-01-01,K/W,dry_recyclable,1506.6000000000001
+2025-02-01,K/W,dry_recyclable,1360.8
+2025-03-01,K/W,dry_recyclable,1506.6000000000001
+2025-04-01,K/W,dry_recyclable,1458.0
+2025-05-01,K/W,dry_recyclable,1506.6000000000001
+2025-06-01,K/W,dry_recyclable,1458.0
+2025-07-01,K/W,dry_recyclable,1506.6000000000001
+2025-08-01,K/W,dry_recyclable,1506.6000000000001
+2025-09-01,K/W,dry_recyclable,1458.0
+2025-10-01,K/W,dry_recyclable,1506.6000000000001
+2025-11-01,K/W,dry_recyclable,1458.0
+2025-12-01,K/W,dry_recyclable,1506.6000000000001
+2024-01-01,K/W,wet,5022.0
+2024-02-01,K/W,wet,4698.0
+2024-03-01,K/W,wet,5022.0
+2024-04-01,K/W,wet,4860.0
+2024-05-01,K/W,wet,5022.0
+2024-06-01,K/W,wet,4860.0
+2024-07-01,K/W,wet,5022.0
+2024-08-01,K/W,wet,5022.0
+2024-09-01,K/W,wet,4860.0
+2024-10-01,K/W,wet,5022.0
+2024-11-01,K/W,wet,4860.0
+2024-12-01,K/W,wet,5022.0
+2025-01-01,K/W,wet,5022.0
+2025-02-01,K/W,wet,4536.0
+2025-03-01,K/W,wet,5022.0
+2025-04-01,K/W,wet,4860.0
+2025-05-01,K/W,wet,5022.0
+2025-06-01,K/W,wet,4860.0
+2025-07-01,K/W,wet,5022.0
+2025-08-01,K/W,wet,5022.0
+2025-09-01,K/W,wet,4860.0
+2025-10-01,K/W,wet,5022.0
+2025-11-01,K/W,wet,4860.0
+2025-12-01,K/W,wet,5022.0
+2024-01-01,Karol Bagh,MSW_total,26350.0
+2024-02-01,Karol Bagh,MSW_total,24650.0
+2024-03-01,Karol Bagh,MSW_total,26350.0
+2024-04-01,Karol Bagh,MSW_total,25500.0
+2024-05-01,Karol Bagh,MSW_total,26350.0
+2024-06-01,Karol Bagh,MSW_total,25500.0
+2024-07-01,Karol Bagh,MSW_total,26350.0
+2024-08-01,Karol Bagh,MSW_total,26350.0
+2024-09-01,Karol Bagh,MSW_total,25500.0
+2024-10-01,Karol Bagh,MSW_total,26350.0
+2024-11-01,Karol Bagh,MSW_total,25500.0
+2024-12-01,Karol Bagh,MSW_total,26350.0
+2025-01-01,Karol Bagh,MSW_total,26350.0
+2025-02-01,Karol Bagh,MSW_total,23800.0
+2025-03-01,Karol Bagh,MSW_total,26350.0
+2025-04-01,Karol Bagh,MSW_total,25500.0
+2025-05-01,Karol Bagh,MSW_total,26350.0
+2025-06-01,Karol Bagh,MSW_total,25500.0
+2025-07-01,Karol Bagh,MSW_total,26350.0
+2025-08-01,Karol Bagh,MSW_total,26350.0
+2025-09-01,Karol Bagh,MSW_total,25500.0
+2025-10-01,Karol Bagh,MSW_total,26350.0
+2025-11-01,Karol Bagh,MSW_total,25500.0
+2025-12-01,Karol Bagh,MSW_total,26350.0
+2024-01-01,Karol Bagh,dry_non_recyclable,12648.0
+2024-02-01,Karol Bagh,dry_non_recyclable,11832.0
+2024-03-01,Karol Bagh,dry_non_recyclable,12648.0
+2024-04-01,Karol Bagh,dry_non_recyclable,12240.0
+2024-05-01,Karol Bagh,dry_non_recyclable,12648.0
+2024-06-01,Karol Bagh,dry_non_recyclable,12240.0
+2024-07-01,Karol Bagh,dry_non_recyclable,12648.0
+2024-08-01,Karol Bagh,dry_non_recyclable,12648.0
+2024-09-01,Karol Bagh,dry_non_recyclable,12240.0
+2024-10-01,Karol Bagh,dry_non_recyclable,12648.0
+2024-11-01,Karol Bagh,dry_non_recyclable,12240.0
+2024-12-01,Karol Bagh,dry_non_recyclable,12648.0
+2025-01-01,Karol Bagh,dry_non_recyclable,12648.0
+2025-02-01,Karol Bagh,dry_non_recyclable,11424.0
+2025-03-01,Karol Bagh,dry_non_recyclable,12648.0
+2025-04-01,Karol Bagh,dry_non_recyclable,12240.0
+2025-05-01,Karol Bagh,dry_non_recyclable,12648.0
+2025-06-01,Karol Bagh,dry_non_recyclable,12240.0
+2025-07-01,Karol Bagh,dry_non_recyclable,12648.0
+2025-08-01,Karol Bagh,dry_non_recyclable,12648.0
+2025-09-01,Karol Bagh,dry_non_recyclable,12240.0
+2025-10-01,Karol Bagh,dry_non_recyclable,12648.0
+2025-11-01,Karol Bagh,dry_non_recyclable,12240.0
+2025-12-01,Karol Bagh,dry_non_recyclable,12648.0
+2024-01-01,Karol Bagh,dry_recyclable,3162.0
+2024-02-01,Karol Bagh,dry_recyclable,2958.0
+2024-03-01,Karol Bagh,dry_recyclable,3162.0
+2024-04-01,Karol Bagh,dry_recyclable,3060.0
+2024-05-01,Karol Bagh,dry_recyclable,3162.0
+2024-06-01,Karol Bagh,dry_recyclable,3060.0
+2024-07-01,Karol Bagh,dry_recyclable,3162.0
+2024-08-01,Karol Bagh,dry_recyclable,3162.0
+2024-09-01,Karol Bagh,dry_recyclable,3060.0
+2024-10-01,Karol Bagh,dry_recyclable,3162.0
+2024-11-01,Karol Bagh,dry_recyclable,3060.0
+2024-12-01,Karol Bagh,dry_recyclable,3162.0
+2025-01-01,Karol Bagh,dry_recyclable,3162.0
+2025-02-01,Karol Bagh,dry_recyclable,2856.0
+2025-03-01,Karol Bagh,dry_recyclable,3162.0
+2025-04-01,Karol Bagh,dry_recyclable,3060.0
+2025-05-01,Karol Bagh,dry_recyclable,3162.0
+2025-06-01,Karol Bagh,dry_recyclable,3060.0
+2025-07-01,Karol Bagh,dry_recyclable,3162.0
+2025-08-01,Karol Bagh,dry_recyclable,3162.0
+2025-09-01,Karol Bagh,dry_recyclable,3060.0
+2025-10-01,Karol Bagh,dry_recyclable,3162.0
+2025-11-01,Karol Bagh,dry_recyclable,3060.0
+2025-12-01,Karol Bagh,dry_recyclable,3162.0
+2024-01-01,Karol Bagh,wet,10540.0
+2024-02-01,Karol Bagh,wet,9860.0
+2024-03-01,Karol Bagh,wet,10540.0
+2024-04-01,Karol Bagh,wet,10200.0
+2024-05-01,Karol Bagh,wet,10540.0
+2024-06-01,Karol Bagh,wet,10200.0
+2024-07-01,Karol Bagh,wet,10540.0
+2024-08-01,Karol Bagh,wet,10540.0
+2024-09-01,Karol Bagh,wet,10200.0
+2024-10-01,Karol Bagh,wet,10540.0
+2024-11-01,Karol Bagh,wet,10200.0
+2024-12-01,Karol Bagh,wet,10540.0
+2025-01-01,Karol Bagh,wet,10540.0
+2025-02-01,Karol Bagh,wet,9520.0
+2025-03-01,Karol Bagh,wet,10540.0
+2025-04-01,Karol Bagh,wet,10200.0
+2025-05-01,Karol Bagh,wet,10540.0
+2025-06-01,Karol Bagh,wet,10200.0
+2025-07-01,Karol Bagh,wet,10540.0
+2025-08-01,Karol Bagh,wet,10540.0
+2025-09-01,Karol Bagh,wet,10200.0
+2025-10-01,Karol Bagh,wet,10540.0
+2025-11-01,Karol Bagh,wet,10200.0
+2025-12-01,Karol Bagh,wet,10540.0
+2024-01-01,Keshavpuram,MSW_total,24800.0
+2024-02-01,Keshavpuram,MSW_total,23200.0
+2024-03-01,Keshavpuram,MSW_total,24800.0
+2024-04-01,Keshavpuram,MSW_total,24000.0
+2024-05-01,Keshavpuram,MSW_total,24800.0
+2024-06-01,Keshavpuram,MSW_total,24000.0
+2024-07-01,Keshavpuram,MSW_total,24800.0
+2024-08-01,Keshavpuram,MSW_total,24800.0
+2024-09-01,Keshavpuram,MSW_total,24000.0
+2024-10-01,Keshavpuram,MSW_total,24800.0
+2024-11-01,Keshavpuram,MSW_total,24000.0
+2024-12-01,Keshavpuram,MSW_total,24800.0
+2025-01-01,Keshavpuram,MSW_total,24800.0
+2025-02-01,Keshavpuram,MSW_total,22400.0
+2025-03-01,Keshavpuram,MSW_total,24800.0
+2025-04-01,Keshavpuram,MSW_total,24000.0
+2025-05-01,Keshavpuram,MSW_total,24800.0
+2025-06-01,Keshavpuram,MSW_total,24000.0
+2025-07-01,Keshavpuram,MSW_total,24800.0
+2025-08-01,Keshavpuram,MSW_total,24800.0
+2025-09-01,Keshavpuram,MSW_total,24000.0
+2025-10-01,Keshavpuram,MSW_total,24800.0
+2025-11-01,Keshavpuram,MSW_total,24000.0
+2025-12-01,Keshavpuram,MSW_total,24800.0
+2024-01-01,Keshavpuram,dry_non_recyclable,11904.0
+2024-02-01,Keshavpuram,dry_non_recyclable,11136.0
+2024-03-01,Keshavpuram,dry_non_recyclable,11904.0
+2024-04-01,Keshavpuram,dry_non_recyclable,11520.0
+2024-05-01,Keshavpuram,dry_non_recyclable,11904.0
+2024-06-01,Keshavpuram,dry_non_recyclable,11520.0
+2024-07-01,Keshavpuram,dry_non_recyclable,11904.0
+2024-08-01,Keshavpuram,dry_non_recyclable,11904.0
+2024-09-01,Keshavpuram,dry_non_recyclable,11520.0
+2024-10-01,Keshavpuram,dry_non_recyclable,11904.0
+2024-11-01,Keshavpuram,dry_non_recyclable,11520.0
+2024-12-01,Keshavpuram,dry_non_recyclable,11904.0
+2025-01-01,Keshavpuram,dry_non_recyclable,11904.0
+2025-02-01,Keshavpuram,dry_non_recyclable,10752.0
+2025-03-01,Keshavpuram,dry_non_recyclable,11904.0
+2025-04-01,Keshavpuram,dry_non_recyclable,11520.0
+2025-05-01,Keshavpuram,dry_non_recyclable,11904.0
+2025-06-01,Keshavpuram,dry_non_recyclable,11520.0
+2025-07-01,Keshavpuram,dry_non_recyclable,11904.0
+2025-08-01,Keshavpuram,dry_non_recyclable,11904.0
+2025-09-01,Keshavpuram,dry_non_recyclable,11520.0
+2025-10-01,Keshavpuram,dry_non_recyclable,11904.0
+2025-11-01,Keshavpuram,dry_non_recyclable,11520.0
+2025-12-01,Keshavpuram,dry_non_recyclable,11904.0
+2024-01-01,Keshavpuram,dry_recyclable,2976.0
+2024-02-01,Keshavpuram,dry_recyclable,2784.0
+2024-03-01,Keshavpuram,dry_recyclable,2976.0
+2024-04-01,Keshavpuram,dry_recyclable,2880.0
+2024-05-01,Keshavpuram,dry_recyclable,2976.0
+2024-06-01,Keshavpuram,dry_recyclable,2880.0
+2024-07-01,Keshavpuram,dry_recyclable,2976.0
+2024-08-01,Keshavpuram,dry_recyclable,2976.0
+2024-09-01,Keshavpuram,dry_recyclable,2880.0
+2024-10-01,Keshavpuram,dry_recyclable,2976.0
+2024-11-01,Keshavpuram,dry_recyclable,2880.0
+2024-12-01,Keshavpuram,dry_recyclable,2976.0
+2025-01-01,Keshavpuram,dry_recyclable,2976.0
+2025-02-01,Keshavpuram,dry_recyclable,2688.0
+2025-03-01,Keshavpuram,dry_recyclable,2976.0
+2025-04-01,Keshavpuram,dry_recyclable,2880.0
+2025-05-01,Keshavpuram,dry_recyclable,2976.0
+2025-06-01,Keshavpuram,dry_recyclable,2880.0
+2025-07-01,Keshavpuram,dry_recyclable,2976.0
+2025-08-01,Keshavpuram,dry_recyclable,2976.0
+2025-09-01,Keshavpuram,dry_recyclable,2880.0
+2025-10-01,Keshavpuram,dry_recyclable,2976.0
+2025-11-01,Keshavpuram,dry_recyclable,2880.0
+2025-12-01,Keshavpuram,dry_recyclable,2976.0
+2024-01-01,Keshavpuram,wet,9920.0
+2024-02-01,Keshavpuram,wet,9280.0
+2024-03-01,Keshavpuram,wet,9920.0
+2024-04-01,Keshavpuram,wet,9600.0
+2024-05-01,Keshavpuram,wet,9920.0
+2024-06-01,Keshavpuram,wet,9600.0
+2024-07-01,Keshavpuram,wet,9920.0
+2024-08-01,Keshavpuram,wet,9920.0
+2024-09-01,Keshavpuram,wet,9600.0
+2024-10-01,Keshavpuram,wet,9920.0
+2024-11-01,Keshavpuram,wet,9600.0
+2024-12-01,Keshavpuram,wet,9920.0
+2025-01-01,Keshavpuram,wet,9920.0
+2025-02-01,Keshavpuram,wet,8960.0
+2025-03-01,Keshavpuram,wet,9920.0
+2025-04-01,Keshavpuram,wet,9600.0
+2025-05-01,Keshavpuram,wet,9920.0
+2025-06-01,Keshavpuram,wet,9600.0
+2025-07-01,Keshavpuram,wet,9920.0
+2025-08-01,Keshavpuram,wet,9920.0
+2025-09-01,Keshavpuram,wet,9600.0
+2025-10-01,Keshavpuram,wet,9920.0
+2025-11-01,Keshavpuram,wet,9600.0
+2025-12-01,Keshavpuram,wet,9920.0
+2024-01-01,L,MSW_total,15221.0
+2024-01-01,L,MSW_total,15221.0
+2024-02-01,L,MSW_total,14239.0
+2024-02-01,L,MSW_total,14239.0
+2024-03-01,L,MSW_total,15221.0
+2024-03-01,L,MSW_total,15221.0
+2024-04-01,L,MSW_total,14730.0
+2024-04-01,L,MSW_total,14730.0
+2024-05-01,L,MSW_total,15221.0
+2024-05-01,L,MSW_total,15221.0
+2024-06-01,L,MSW_total,14730.0
+2024-06-01,L,MSW_total,14730.0
+2024-07-01,L,MSW_total,15221.0
+2024-07-01,L,MSW_total,15221.0
+2024-08-01,L,MSW_total,15221.0
+2024-08-01,L,MSW_total,15221.0
+2024-09-01,L,MSW_total,14730.0
+2024-09-01,L,MSW_total,14730.0
+2024-10-01,L,MSW_total,15221.0
+2024-10-01,L,MSW_total,15221.0
+2024-11-01,L,MSW_total,14730.0
+2024-11-01,L,MSW_total,14730.0
+2024-12-01,L,MSW_total,15221.0
+2024-12-01,L,MSW_total,15221.0
+2025-01-01,L,MSW_total,15221.0
+2025-01-01,L,MSW_total,15221.0
+2025-02-01,L,MSW_total,13748.0
+2025-02-01,L,MSW_total,13748.0
+2025-03-01,L,MSW_total,15221.0
+2025-03-01,L,MSW_total,15221.0
+2025-04-01,L,MSW_total,14730.0
+2025-04-01,L,MSW_total,14730.0
+2025-05-01,L,MSW_total,15221.0
+2025-05-01,L,MSW_total,15221.0
+2025-06-01,L,MSW_total,14730.0
+2025-06-01,L,MSW_total,14730.0
+2025-07-01,L,MSW_total,15221.0
+2025-07-01,L,MSW_total,15221.0
+2025-08-01,L,MSW_total,15221.0
+2025-08-01,L,MSW_total,15221.0
+2025-09-01,L,MSW_total,14730.0
+2025-09-01,L,MSW_total,14730.0
+2025-10-01,L,MSW_total,15221.0
+2025-10-01,L,MSW_total,15221.0
+2025-11-01,L,MSW_total,14730.0
+2025-11-01,L,MSW_total,14730.0
+2025-12-01,L,MSW_total,15221.0
+2025-12-01,L,MSW_total,15221.0
+2024-01-01,L,dry_non_recyclable,7306.08
+2024-02-01,L,dry_non_recyclable,6834.72
+2024-03-01,L,dry_non_recyclable,7306.08
+2024-04-01,L,dry_non_recyclable,7070.400000000001
+2024-05-01,L,dry_non_recyclable,7306.08
+2024-06-01,L,dry_non_recyclable,7070.400000000001
+2024-07-01,L,dry_non_recyclable,7306.08
+2024-08-01,L,dry_non_recyclable,7306.08
+2024-09-01,L,dry_non_recyclable,7070.400000000001
+2024-10-01,L,dry_non_recyclable,7306.08
+2024-11-01,L,dry_non_recyclable,7070.400000000001
+2024-12-01,L,dry_non_recyclable,7306.08
+2025-01-01,L,dry_non_recyclable,7306.08
+2025-02-01,L,dry_non_recyclable,6599.04
+2025-03-01,L,dry_non_recyclable,7306.08
+2025-04-01,L,dry_non_recyclable,7070.400000000001
+2025-05-01,L,dry_non_recyclable,7306.08
+2025-06-01,L,dry_non_recyclable,7070.400000000001
+2025-07-01,L,dry_non_recyclable,7306.08
+2025-08-01,L,dry_non_recyclable,7306.08
+2025-09-01,L,dry_non_recyclable,7070.400000000001
+2025-10-01,L,dry_non_recyclable,7306.08
+2025-11-01,L,dry_non_recyclable,7070.400000000001
+2025-12-01,L,dry_non_recyclable,7306.08
+2024-01-01,L,dry_recyclable,1826.52
+2024-02-01,L,dry_recyclable,1708.68
+2024-03-01,L,dry_recyclable,1826.52
+2024-04-01,L,dry_recyclable,1767.6000000000001
+2024-05-01,L,dry_recyclable,1826.52
+2024-06-01,L,dry_recyclable,1767.6000000000001
+2024-07-01,L,dry_recyclable,1826.52
+2024-08-01,L,dry_recyclable,1826.52
+2024-09-01,L,dry_recyclable,1767.6000000000001
+2024-10-01,L,dry_recyclable,1826.52
+2024-11-01,L,dry_recyclable,1767.6000000000001
+2024-12-01,L,dry_recyclable,1826.52
+2025-01-01,L,dry_recyclable,1826.52
+2025-02-01,L,dry_recyclable,1649.76
+2025-03-01,L,dry_recyclable,1826.52
+2025-04-01,L,dry_recyclable,1767.6000000000001
+2025-05-01,L,dry_recyclable,1826.52
+2025-06-01,L,dry_recyclable,1767.6000000000001
+2025-07-01,L,dry_recyclable,1826.52
+2025-08-01,L,dry_recyclable,1826.52
+2025-09-01,L,dry_recyclable,1767.6000000000001
+2025-10-01,L,dry_recyclable,1826.52
+2025-11-01,L,dry_recyclable,1767.6000000000001
+2025-12-01,L,dry_recyclable,1826.52
+2024-01-01,L,wet,6088.400000000001
+2024-02-01,L,wet,5695.6
+2024-03-01,L,wet,6088.400000000001
+2024-04-01,L,wet,5892.0
+2024-05-01,L,wet,6088.400000000001
+2024-06-01,L,wet,5892.0
+2024-07-01,L,wet,6088.400000000001
+2024-08-01,L,wet,6088.400000000001
+2024-09-01,L,wet,5892.0
+2024-10-01,L,wet,6088.400000000001
+2024-11-01,L,wet,5892.0
+2024-12-01,L,wet,6088.400000000001
+2025-01-01,L,wet,6088.400000000001
+2025-02-01,L,wet,5499.2
+2025-03-01,L,wet,6088.400000000001
+2025-04-01,L,wet,5892.0
+2025-05-01,L,wet,6088.400000000001
+2025-06-01,L,wet,5892.0
+2025-07-01,L,wet,6088.400000000001
+2025-08-01,L,wet,6088.400000000001
+2025-09-01,L,wet,5892.0
+2025-10-01,L,wet,6088.400000000001
+2025-11-01,L,wet,5892.0
+2025-12-01,L,wet,6088.400000000001
+2024-01-01,M/E,MSW_total,10013.0
+2024-01-01,M/E,MSW_total,10013.0
+2024-02-01,M/E,MSW_total,9367.0
+2024-02-01,M/E,MSW_total,9367.0
+2024-03-01,M/E,MSW_total,10013.0
+2024-03-01,M/E,MSW_total,10013.0
+2024-04-01,M/E,MSW_total,9690.0
+2024-04-01,M/E,MSW_total,9690.0
+2024-05-01,M/E,MSW_total,10013.0
+2024-05-01,M/E,MSW_total,10013.0
+2024-06-01,M/E,MSW_total,9690.0
+2024-06-01,M/E,MSW_total,9690.0
+2024-07-01,M/E,MSW_total,10013.0
+2024-07-01,M/E,MSW_total,10013.0
+2024-08-01,M/E,MSW_total,10013.0
+2024-08-01,M/E,MSW_total,10013.0
+2024-09-01,M/E,MSW_total,9690.0
+2024-09-01,M/E,MSW_total,9690.0
+2024-10-01,M/E,MSW_total,10013.0
+2024-10-01,M/E,MSW_total,10013.0
+2024-11-01,M/E,MSW_total,9690.0
+2024-11-01,M/E,MSW_total,9690.0
+2024-12-01,M/E,MSW_total,10013.0
+2024-12-01,M/E,MSW_total,10013.0
+2025-01-01,M/E,MSW_total,10013.0
+2025-01-01,M/E,MSW_total,10013.0
+2025-02-01,M/E,MSW_total,9044.0
+2025-02-01,M/E,MSW_total,9044.0
+2025-03-01,M/E,MSW_total,10013.0
+2025-03-01,M/E,MSW_total,10013.0
+2025-04-01,M/E,MSW_total,9690.0
+2025-04-01,M/E,MSW_total,9690.0
+2025-05-01,M/E,MSW_total,10013.0
+2025-05-01,M/E,MSW_total,10013.0
+2025-06-01,M/E,MSW_total,9690.0
+2025-06-01,M/E,MSW_total,9690.0
+2025-07-01,M/E,MSW_total,10013.0
+2025-07-01,M/E,MSW_total,10013.0
+2025-08-01,M/E,MSW_total,10013.0
+2025-08-01,M/E,MSW_total,10013.0
+2025-09-01,M/E,MSW_total,9690.0
+2025-09-01,M/E,MSW_total,9690.0
+2025-10-01,M/E,MSW_total,10013.0
+2025-10-01,M/E,MSW_total,10013.0
+2025-11-01,M/E,MSW_total,9690.0
+2025-11-01,M/E,MSW_total,9690.0
+2025-12-01,M/E,MSW_total,10013.0
+2025-12-01,M/E,MSW_total,10013.0
+2024-01-01,M/E,dry_non_recyclable,4806.24
+2024-02-01,M/E,dry_non_recyclable,4496.16
+2024-03-01,M/E,dry_non_recyclable,4806.24
+2024-04-01,M/E,dry_non_recyclable,4651.2
+2024-05-01,M/E,dry_non_recyclable,4806.24
+2024-06-01,M/E,dry_non_recyclable,4651.2
+2024-07-01,M/E,dry_non_recyclable,4806.24
+2024-08-01,M/E,dry_non_recyclable,4806.24
+2024-09-01,M/E,dry_non_recyclable,4651.2
+2024-10-01,M/E,dry_non_recyclable,4806.24
+2024-11-01,M/E,dry_non_recyclable,4651.2
+2024-12-01,M/E,dry_non_recyclable,4806.24
+2025-01-01,M/E,dry_non_recyclable,4806.24
+2025-02-01,M/E,dry_non_recyclable,4341.12
+2025-03-01,M/E,dry_non_recyclable,4806.24
+2025-04-01,M/E,dry_non_recyclable,4651.2
+2025-05-01,M/E,dry_non_recyclable,4806.24
+2025-06-01,M/E,dry_non_recyclable,4651.2
+2025-07-01,M/E,dry_non_recyclable,4806.24
+2025-08-01,M/E,dry_non_recyclable,4806.24
+2025-09-01,M/E,dry_non_recyclable,4651.2
+2025-10-01,M/E,dry_non_recyclable,4806.24
+2025-11-01,M/E,dry_non_recyclable,4651.2
+2025-12-01,M/E,dry_non_recyclable,4806.24
+2024-01-01,M/E,dry_recyclable,1201.56
+2024-02-01,M/E,dry_recyclable,1124.04
+2024-03-01,M/E,dry_recyclable,1201.56
+2024-04-01,M/E,dry_recyclable,1162.8
+2024-05-01,M/E,dry_recyclable,1201.56
+2024-06-01,M/E,dry_recyclable,1162.8
+2024-07-01,M/E,dry_recyclable,1201.56
+2024-08-01,M/E,dry_recyclable,1201.56
+2024-09-01,M/E,dry_recyclable,1162.8
+2024-10-01,M/E,dry_recyclable,1201.56
+2024-11-01,M/E,dry_recyclable,1162.8
+2024-12-01,M/E,dry_recyclable,1201.56
+2025-01-01,M/E,dry_recyclable,1201.56
+2025-02-01,M/E,dry_recyclable,1085.28
+2025-03-01,M/E,dry_recyclable,1201.56
+2025-04-01,M/E,dry_recyclable,1162.8
+2025-05-01,M/E,dry_recyclable,1201.56
+2025-06-01,M/E,dry_recyclable,1162.8
+2025-07-01,M/E,dry_recyclable,1201.56
+2025-08-01,M/E,dry_recyclable,1201.56
+2025-09-01,M/E,dry_recyclable,1162.8
+2025-10-01,M/E,dry_recyclable,1201.56
+2025-11-01,M/E,dry_recyclable,1162.8
+2025-12-01,M/E,dry_recyclable,1201.56
+2024-01-01,M/E,wet,4005.2
+2024-02-01,M/E,wet,3746.7999999999997
+2024-03-01,M/E,wet,4005.2
+2024-04-01,M/E,wet,3875.9999999999995
+2024-05-01,M/E,wet,4005.2
+2024-06-01,M/E,wet,3875.9999999999995
+2024-07-01,M/E,wet,4005.2
+2024-08-01,M/E,wet,4005.2
+2024-09-01,M/E,wet,3875.9999999999995
+2024-10-01,M/E,wet,4005.2
+2024-11-01,M/E,wet,3875.9999999999995
+2024-12-01,M/E,wet,4005.2
+2025-01-01,M/E,wet,4005.2
+2025-02-01,M/E,wet,3617.5999999999995
+2025-03-01,M/E,wet,4005.2
+2025-04-01,M/E,wet,3875.9999999999995
+2025-05-01,M/E,wet,4005.2
+2025-06-01,M/E,wet,3875.9999999999995
+2025-07-01,M/E,wet,4005.2
+2025-08-01,M/E,wet,4005.2
+2025-09-01,M/E,wet,3875.9999999999995
+2025-10-01,M/E,wet,4005.2
+2025-11-01,M/E,wet,3875.9999999999995
+2025-12-01,M/E,wet,4005.2
+2024-01-01,M/W,MSW_total,6448.0
+2024-01-01,M/W,MSW_total,6448.0
+2024-02-01,M/W,MSW_total,6032.0
+2024-02-01,M/W,MSW_total,6032.0
+2024-03-01,M/W,MSW_total,6448.0
+2024-03-01,M/W,MSW_total,6448.0
+2024-04-01,M/W,MSW_total,6240.0
+2024-04-01,M/W,MSW_total,6240.0
+2024-05-01,M/W,MSW_total,6448.0
+2024-05-01,M/W,MSW_total,6448.0
+2024-06-01,M/W,MSW_total,6240.0
+2024-06-01,M/W,MSW_total,6240.0
+2024-07-01,M/W,MSW_total,6448.0
+2024-07-01,M/W,MSW_total,6448.0
+2024-08-01,M/W,MSW_total,6448.0
+2024-08-01,M/W,MSW_total,6448.0
+2024-09-01,M/W,MSW_total,6240.0
+2024-09-01,M/W,MSW_total,6240.0
+2024-10-01,M/W,MSW_total,6448.0
+2024-10-01,M/W,MSW_total,6448.0
+2024-11-01,M/W,MSW_total,6240.0
+2024-11-01,M/W,MSW_total,6240.0
+2024-12-01,M/W,MSW_total,6448.0
+2024-12-01,M/W,MSW_total,6448.0
+2025-01-01,M/W,MSW_total,6448.0
+2025-01-01,M/W,MSW_total,6448.0
+2025-02-01,M/W,MSW_total,5824.0
+2025-02-01,M/W,MSW_total,5824.0
+2025-03-01,M/W,MSW_total,6448.0
+2025-03-01,M/W,MSW_total,6448.0
+2025-04-01,M/W,MSW_total,6240.0
+2025-04-01,M/W,MSW_total,6240.0
+2025-05-01,M/W,MSW_total,6448.0
+2025-05-01,M/W,MSW_total,6448.0
+2025-06-01,M/W,MSW_total,6240.0
+2025-06-01,M/W,MSW_total,6240.0
+2025-07-01,M/W,MSW_total,6448.0
+2025-07-01,M/W,MSW_total,6448.0
+2025-08-01,M/W,MSW_total,6448.0
+2025-08-01,M/W,MSW_total,6448.0
+2025-09-01,M/W,MSW_total,6240.0
+2025-09-01,M/W,MSW_total,6240.0
+2025-10-01,M/W,MSW_total,6448.0
+2025-10-01,M/W,MSW_total,6448.0
+2025-11-01,M/W,MSW_total,6240.0
+2025-11-01,M/W,MSW_total,6240.0
+2025-12-01,M/W,MSW_total,6448.0
+2025-12-01,M/W,MSW_total,6448.0
+2024-01-01,M/W,dry_non_recyclable,3095.04
+2024-02-01,M/W,dry_non_recyclable,2895.36
+2024-03-01,M/W,dry_non_recyclable,3095.04
+2024-04-01,M/W,dry_non_recyclable,2995.2000000000003
+2024-05-01,M/W,dry_non_recyclable,3095.04
+2024-06-01,M/W,dry_non_recyclable,2995.2000000000003
+2024-07-01,M/W,dry_non_recyclable,3095.04
+2024-08-01,M/W,dry_non_recyclable,3095.04
+2024-09-01,M/W,dry_non_recyclable,2995.2000000000003
+2024-10-01,M/W,dry_non_recyclable,3095.04
+2024-11-01,M/W,dry_non_recyclable,2995.2000000000003
+2024-12-01,M/W,dry_non_recyclable,3095.04
+2025-01-01,M/W,dry_non_recyclable,3095.04
+2025-02-01,M/W,dry_non_recyclable,2795.52
+2025-03-01,M/W,dry_non_recyclable,3095.04
+2025-04-01,M/W,dry_non_recyclable,2995.2000000000003
+2025-05-01,M/W,dry_non_recyclable,3095.04
+2025-06-01,M/W,dry_non_recyclable,2995.2000000000003
+2025-07-01,M/W,dry_non_recyclable,3095.04
+2025-08-01,M/W,dry_non_recyclable,3095.04
+2025-09-01,M/W,dry_non_recyclable,2995.2000000000003
+2025-10-01,M/W,dry_non_recyclable,3095.04
+2025-11-01,M/W,dry_non_recyclable,2995.2000000000003
+2025-12-01,M/W,dry_non_recyclable,3095.04
+2024-01-01,M/W,dry_recyclable,773.76
+2024-02-01,M/W,dry_recyclable,723.84
+2024-03-01,M/W,dry_recyclable,773.76
+2024-04-01,M/W,dry_recyclable,748.8000000000001
+2024-05-01,M/W,dry_recyclable,773.76
+2024-06-01,M/W,dry_recyclable,748.8000000000001
+2024-07-01,M/W,dry_recyclable,773.76
+2024-08-01,M/W,dry_recyclable,773.76
+2024-09-01,M/W,dry_recyclable,748.8000000000001
+2024-10-01,M/W,dry_recyclable,773.76
+2024-11-01,M/W,dry_recyclable,748.8000000000001
+2024-12-01,M/W,dry_recyclable,773.76
+2025-01-01,M/W,dry_recyclable,773.76
+2025-02-01,M/W,dry_recyclable,698.88
+2025-03-01,M/W,dry_recyclable,773.76
+2025-04-01,M/W,dry_recyclable,748.8000000000001
+2025-05-01,M/W,dry_recyclable,773.76
+2025-06-01,M/W,dry_recyclable,748.8000000000001
+2025-07-01,M/W,dry_recyclable,773.76
+2025-08-01,M/W,dry_recyclable,773.76
+2025-09-01,M/W,dry_recyclable,748.8000000000001
+2025-10-01,M/W,dry_recyclable,773.76
+2025-11-01,M/W,dry_recyclable,748.8000000000001
+2025-12-01,M/W,dry_recyclable,773.76
+2024-01-01,M/W,wet,2579.2000000000003
+2024-02-01,M/W,wet,2412.8
+2024-03-01,M/W,wet,2579.2000000000003
+2024-04-01,M/W,wet,2496.0
+2024-05-01,M/W,wet,2579.2000000000003
+2024-06-01,M/W,wet,2496.0
+2024-07-01,M/W,wet,2579.2000000000003
+2024-08-01,M/W,wet,2579.2000000000003
+2024-09-01,M/W,wet,2496.0
+2024-10-01,M/W,wet,2579.2000000000003
+2024-11-01,M/W,wet,2496.0
+2024-12-01,M/W,wet,2579.2000000000003
+2025-01-01,M/W,wet,2579.2000000000003
+2025-02-01,M/W,wet,2329.6
+2025-03-01,M/W,wet,2579.2000000000003
+2025-04-01,M/W,wet,2496.0
+2025-05-01,M/W,wet,2579.2000000000003
+2025-06-01,M/W,wet,2496.0
+2025-07-01,M/W,wet,2579.2000000000003
+2025-08-01,M/W,wet,2579.2000000000003
+2025-09-01,M/W,wet,2496.0
+2025-10-01,M/W,wet,2579.2000000000003
+2025-11-01,M/W,wet,2496.0
+2025-12-01,M/W,wet,2579.2000000000003
+2024-01-01,N,MSW_total,5642.0
+2024-01-01,N,MSW_total,5642.0
+2024-02-01,N,MSW_total,5278.0
+2024-02-01,N,MSW_total,5278.0
+2024-03-01,N,MSW_total,5642.0
+2024-03-01,N,MSW_total,5642.0
+2024-04-01,N,MSW_total,5460.0
+2024-04-01,N,MSW_total,5460.0
+2024-05-01,N,MSW_total,5642.0
+2024-05-01,N,MSW_total,5642.0
+2024-06-01,N,MSW_total,5460.0
+2024-06-01,N,MSW_total,5460.0
+2024-07-01,N,MSW_total,5642.0
+2024-07-01,N,MSW_total,5642.0
+2024-08-01,N,MSW_total,5642.0
+2024-08-01,N,MSW_total,5642.0
+2024-09-01,N,MSW_total,5460.0
+2024-09-01,N,MSW_total,5460.0
+2024-10-01,N,MSW_total,5642.0
+2024-10-01,N,MSW_total,5642.0
+2024-11-01,N,MSW_total,5460.0
+2024-11-01,N,MSW_total,5460.0
+2024-12-01,N,MSW_total,5642.0
+2024-12-01,N,MSW_total,5642.0
+2025-01-01,N,MSW_total,5642.0
+2025-01-01,N,MSW_total,5642.0
+2025-02-01,N,MSW_total,5096.0
+2025-02-01,N,MSW_total,5096.0
+2025-03-01,N,MSW_total,5642.0
+2025-03-01,N,MSW_total,5642.0
+2025-04-01,N,MSW_total,5460.0
+2025-04-01,N,MSW_total,5460.0
+2025-05-01,N,MSW_total,5642.0
+2025-05-01,N,MSW_total,5642.0
+2025-06-01,N,MSW_total,5460.0
+2025-06-01,N,MSW_total,5460.0
+2025-07-01,N,MSW_total,5642.0
+2025-07-01,N,MSW_total,5642.0
+2025-08-01,N,MSW_total,5642.0
+2025-08-01,N,MSW_total,5642.0
+2025-09-01,N,MSW_total,5460.0
+2025-09-01,N,MSW_total,5460.0
+2025-10-01,N,MSW_total,5642.0
+2025-10-01,N,MSW_total,5642.0
+2025-11-01,N,MSW_total,5460.0
+2025-11-01,N,MSW_total,5460.0
+2025-12-01,N,MSW_total,5642.0
+2025-12-01,N,MSW_total,5642.0
+2024-01-01,N,dry_non_recyclable,2708.16
+2024-02-01,N,dry_non_recyclable,2533.44
+2024-03-01,N,dry_non_recyclable,2708.16
+2024-04-01,N,dry_non_recyclable,2620.8
+2024-05-01,N,dry_non_recyclable,2708.16
+2024-06-01,N,dry_non_recyclable,2620.8
+2024-07-01,N,dry_non_recyclable,2708.16
+2024-08-01,N,dry_non_recyclable,2708.16
+2024-09-01,N,dry_non_recyclable,2620.8
+2024-10-01,N,dry_non_recyclable,2708.16
+2024-11-01,N,dry_non_recyclable,2620.8
+2024-12-01,N,dry_non_recyclable,2708.16
+2025-01-01,N,dry_non_recyclable,2708.16
+2025-02-01,N,dry_non_recyclable,2446.08
+2025-03-01,N,dry_non_recyclable,2708.16
+2025-04-01,N,dry_non_recyclable,2620.8
+2025-05-01,N,dry_non_recyclable,2708.16
+2025-06-01,N,dry_non_recyclable,2620.8
+2025-07-01,N,dry_non_recyclable,2708.16
+2025-08-01,N,dry_non_recyclable,2708.16
+2025-09-01,N,dry_non_recyclable,2620.8
+2025-10-01,N,dry_non_recyclable,2708.16
+2025-11-01,N,dry_non_recyclable,2620.8
+2025-12-01,N,dry_non_recyclable,2708.16
+2024-01-01,N,dry_recyclable,677.04
+2024-02-01,N,dry_recyclable,633.36
+2024-03-01,N,dry_recyclable,677.04
+2024-04-01,N,dry_recyclable,655.2
+2024-05-01,N,dry_recyclable,677.04
+2024-06-01,N,dry_recyclable,655.2
+2024-07-01,N,dry_recyclable,677.04
+2024-08-01,N,dry_recyclable,677.04
+2024-09-01,N,dry_recyclable,655.2
+2024-10-01,N,dry_recyclable,677.04
+2024-11-01,N,dry_recyclable,655.2
+2024-12-01,N,dry_recyclable,677.04
+2025-01-01,N,dry_recyclable,677.04
+2025-02-01,N,dry_recyclable,611.52
+2025-03-01,N,dry_recyclable,677.04
+2025-04-01,N,dry_recyclable,655.2
+2025-05-01,N,dry_recyclable,677.04
+2025-06-01,N,dry_recyclable,655.2
+2025-07-01,N,dry_recyclable,677.04
+2025-08-01,N,dry_recyclable,677.04
+2025-09-01,N,dry_recyclable,655.2
+2025-10-01,N,dry_recyclable,677.04
+2025-11-01,N,dry_recyclable,655.2
+2025-12-01,N,dry_recyclable,677.04
+2024-01-01,N,wet,2256.7999999999997
+2024-02-01,N,wet,2111.2
+2024-03-01,N,wet,2256.7999999999997
+2024-04-01,N,wet,2184.0
+2024-05-01,N,wet,2256.7999999999997
+2024-06-01,N,wet,2184.0
+2024-07-01,N,wet,2256.7999999999997
+2024-08-01,N,wet,2256.7999999999997
+2024-09-01,N,wet,2184.0
+2024-10-01,N,wet,2256.7999999999997
+2024-11-01,N,wet,2184.0
+2024-12-01,N,wet,2256.7999999999997
+2025-01-01,N,wet,2256.7999999999997
+2025-02-01,N,wet,2038.3999999999999
+2025-03-01,N,wet,2256.7999999999997
+2025-04-01,N,wet,2184.0
+2025-05-01,N,wet,2256.7999999999997
+2025-06-01,N,wet,2184.0
+2025-07-01,N,wet,2256.7999999999997
+2025-08-01,N,wet,2256.7999999999997
+2025-09-01,N,wet,2184.0
+2025-10-01,N,wet,2256.7999999999997
+2025-11-01,N,wet,2184.0
+2025-12-01,N,wet,2256.7999999999997
+2024-01-01,Najafgarh,MSW_total,27900.0
+2024-02-01,Najafgarh,MSW_total,26100.0
+2024-03-01,Najafgarh,MSW_total,27900.0
+2024-04-01,Najafgarh,MSW_total,27000.0
+2024-05-01,Najafgarh,MSW_total,27900.0
+2024-06-01,Najafgarh,MSW_total,27000.0
+2024-07-01,Najafgarh,MSW_total,27900.0
+2024-08-01,Najafgarh,MSW_total,27900.0
+2024-09-01,Najafgarh,MSW_total,27000.0
+2024-10-01,Najafgarh,MSW_total,27900.0
+2024-11-01,Najafgarh,MSW_total,27000.0
+2024-12-01,Najafgarh,MSW_total,27900.0
+2025-01-01,Najafgarh,MSW_total,27900.0
+2025-02-01,Najafgarh,MSW_total,25200.0
+2025-03-01,Najafgarh,MSW_total,27900.0
+2025-04-01,Najafgarh,MSW_total,27000.0
+2025-05-01,Najafgarh,MSW_total,27900.0
+2025-06-01,Najafgarh,MSW_total,27000.0
+2025-07-01,Najafgarh,MSW_total,27900.0
+2025-08-01,Najafgarh,MSW_total,27900.0
+2025-09-01,Najafgarh,MSW_total,27000.0
+2025-10-01,Najafgarh,MSW_total,27900.0
+2025-11-01,Najafgarh,MSW_total,27000.0
+2025-12-01,Najafgarh,MSW_total,27900.0
+2024-01-01,Najafgarh,dry_non_recyclable,13392.0
+2024-02-01,Najafgarh,dry_non_recyclable,12528.0
+2024-03-01,Najafgarh,dry_non_recyclable,13392.0
+2024-04-01,Najafgarh,dry_non_recyclable,12960.0
+2024-05-01,Najafgarh,dry_non_recyclable,13392.0
+2024-06-01,Najafgarh,dry_non_recyclable,12960.0
+2024-07-01,Najafgarh,dry_non_recyclable,13392.0
+2024-08-01,Najafgarh,dry_non_recyclable,13392.0
+2024-09-01,Najafgarh,dry_non_recyclable,12960.0
+2024-10-01,Najafgarh,dry_non_recyclable,13392.0
+2024-11-01,Najafgarh,dry_non_recyclable,12960.0
+2024-12-01,Najafgarh,dry_non_recyclable,13392.0
+2025-01-01,Najafgarh,dry_non_recyclable,13392.0
+2025-02-01,Najafgarh,dry_non_recyclable,12096.0
+2025-03-01,Najafgarh,dry_non_recyclable,13392.0
+2025-04-01,Najafgarh,dry_non_recyclable,12960.0
+2025-05-01,Najafgarh,dry_non_recyclable,13392.0
+2025-06-01,Najafgarh,dry_non_recyclable,12960.0
+2025-07-01,Najafgarh,dry_non_recyclable,13392.0
+2025-08-01,Najafgarh,dry_non_recyclable,13392.0
+2025-09-01,Najafgarh,dry_non_recyclable,12960.0
+2025-10-01,Najafgarh,dry_non_recyclable,13392.0
+2025-11-01,Najafgarh,dry_non_recyclable,12960.0
+2025-12-01,Najafgarh,dry_non_recyclable,13392.0
+2024-01-01,Najafgarh,dry_recyclable,3348.0
+2024-02-01,Najafgarh,dry_recyclable,3132.0
+2024-03-01,Najafgarh,dry_recyclable,3348.0
+2024-04-01,Najafgarh,dry_recyclable,3240.0
+2024-05-01,Najafgarh,dry_recyclable,3348.0
+2024-06-01,Najafgarh,dry_recyclable,3240.0
+2024-07-01,Najafgarh,dry_recyclable,3348.0
+2024-08-01,Najafgarh,dry_recyclable,3348.0
+2024-09-01,Najafgarh,dry_recyclable,3240.0
+2024-10-01,Najafgarh,dry_recyclable,3348.0
+2024-11-01,Najafgarh,dry_recyclable,3240.0
+2024-12-01,Najafgarh,dry_recyclable,3348.0
+2025-01-01,Najafgarh,dry_recyclable,3348.0
+2025-02-01,Najafgarh,dry_recyclable,3024.0
+2025-03-01,Najafgarh,dry_recyclable,3348.0
+2025-04-01,Najafgarh,dry_recyclable,3240.0
+2025-05-01,Najafgarh,dry_recyclable,3348.0
+2025-06-01,Najafgarh,dry_recyclable,3240.0
+2025-07-01,Najafgarh,dry_recyclable,3348.0
+2025-08-01,Najafgarh,dry_recyclable,3348.0
+2025-09-01,Najafgarh,dry_recyclable,3240.0
+2025-10-01,Najafgarh,dry_recyclable,3348.0
+2025-11-01,Najafgarh,dry_recyclable,3240.0
+2025-12-01,Najafgarh,dry_recyclable,3348.0
+2024-01-01,Najafgarh,wet,11160.0
+2024-02-01,Najafgarh,wet,10440.0
+2024-03-01,Najafgarh,wet,11160.0
+2024-04-01,Najafgarh,wet,10800.0
+2024-05-01,Najafgarh,wet,11160.0
+2024-06-01,Najafgarh,wet,10800.0
+2024-07-01,Najafgarh,wet,11160.0
+2024-08-01,Najafgarh,wet,11160.0
+2024-09-01,Najafgarh,wet,10800.0
+2024-10-01,Najafgarh,wet,11160.0
+2024-11-01,Najafgarh,wet,10800.0
+2024-12-01,Najafgarh,wet,11160.0
+2025-01-01,Najafgarh,wet,11160.0
+2025-02-01,Najafgarh,wet,10080.0
+2025-03-01,Najafgarh,wet,11160.0
+2025-04-01,Najafgarh,wet,10800.0
+2025-05-01,Najafgarh,wet,11160.0
+2025-06-01,Najafgarh,wet,10800.0
+2025-07-01,Najafgarh,wet,11160.0
+2025-08-01,Najafgarh,wet,11160.0
+2025-09-01,Najafgarh,wet,10800.0
+2025-10-01,Najafgarh,wet,11160.0
+2025-11-01,Najafgarh,wet,10800.0
+2025-12-01,Najafgarh,wet,11160.0
+2024-01-01,Narela,MSW_total,15500.0
+2024-02-01,Narela,MSW_total,14500.0
+2024-03-01,Narela,MSW_total,15500.0
+2024-04-01,Narela,MSW_total,15000.0
+2024-05-01,Narela,MSW_total,15500.0
+2024-06-01,Narela,MSW_total,15000.0
+2024-07-01,Narela,MSW_total,15500.0
+2024-08-01,Narela,MSW_total,15500.0
+2024-09-01,Narela,MSW_total,15000.0
+2024-10-01,Narela,MSW_total,15500.0
+2024-11-01,Narela,MSW_total,15000.0
+2024-12-01,Narela,MSW_total,15500.0
+2025-01-01,Narela,MSW_total,15500.0
+2025-02-01,Narela,MSW_total,14000.0
+2025-03-01,Narela,MSW_total,15500.0
+2025-04-01,Narela,MSW_total,15000.0
+2025-05-01,Narela,MSW_total,15500.0
+2025-06-01,Narela,MSW_total,15000.0
+2025-07-01,Narela,MSW_total,15500.0
+2025-08-01,Narela,MSW_total,15500.0
+2025-09-01,Narela,MSW_total,15000.0
+2025-10-01,Narela,MSW_total,15500.0
+2025-11-01,Narela,MSW_total,15000.0
+2025-12-01,Narela,MSW_total,15500.0
+2024-01-01,Narela,dry_non_recyclable,7440.0
+2024-02-01,Narela,dry_non_recyclable,6960.0
+2024-03-01,Narela,dry_non_recyclable,7440.0
+2024-04-01,Narela,dry_non_recyclable,7200.0
+2024-05-01,Narela,dry_non_recyclable,7440.0
+2024-06-01,Narela,dry_non_recyclable,7200.0
+2024-07-01,Narela,dry_non_recyclable,7440.0
+2024-08-01,Narela,dry_non_recyclable,7440.0
+2024-09-01,Narela,dry_non_recyclable,7200.0
+2024-10-01,Narela,dry_non_recyclable,7440.0
+2024-11-01,Narela,dry_non_recyclable,7200.0
+2024-12-01,Narela,dry_non_recyclable,7440.0
+2025-01-01,Narela,dry_non_recyclable,7440.0
+2025-02-01,Narela,dry_non_recyclable,6720.0
+2025-03-01,Narela,dry_non_recyclable,7440.0
+2025-04-01,Narela,dry_non_recyclable,7200.0
+2025-05-01,Narela,dry_non_recyclable,7440.0
+2025-06-01,Narela,dry_non_recyclable,7200.0
+2025-07-01,Narela,dry_non_recyclable,7440.0
+2025-08-01,Narela,dry_non_recyclable,7440.0
+2025-09-01,Narela,dry_non_recyclable,7200.0
+2025-10-01,Narela,dry_non_recyclable,7440.0
+2025-11-01,Narela,dry_non_recyclable,7200.0
+2025-12-01,Narela,dry_non_recyclable,7440.0
+2024-01-01,Narela,dry_recyclable,1860.0
+2024-02-01,Narela,dry_recyclable,1740.0
+2024-03-01,Narela,dry_recyclable,1860.0
+2024-04-01,Narela,dry_recyclable,1800.0
+2024-05-01,Narela,dry_recyclable,1860.0
+2024-06-01,Narela,dry_recyclable,1800.0
+2024-07-01,Narela,dry_recyclable,1860.0
+2024-08-01,Narela,dry_recyclable,1860.0
+2024-09-01,Narela,dry_recyclable,1800.0
+2024-10-01,Narela,dry_recyclable,1860.0
+2024-11-01,Narela,dry_recyclable,1800.0
+2024-12-01,Narela,dry_recyclable,1860.0
+2025-01-01,Narela,dry_recyclable,1860.0
+2025-02-01,Narela,dry_recyclable,1680.0
+2025-03-01,Narela,dry_recyclable,1860.0
+2025-04-01,Narela,dry_recyclable,1800.0
+2025-05-01,Narela,dry_recyclable,1860.0
+2025-06-01,Narela,dry_recyclable,1800.0
+2025-07-01,Narela,dry_recyclable,1860.0
+2025-08-01,Narela,dry_recyclable,1860.0
+2025-09-01,Narela,dry_recyclable,1800.0
+2025-10-01,Narela,dry_recyclable,1860.0
+2025-11-01,Narela,dry_recyclable,1800.0
+2025-12-01,Narela,dry_recyclable,1860.0
+2024-01-01,Narela,wet,6200.0
+2024-02-01,Narela,wet,5800.0
+2024-03-01,Narela,wet,6200.0
+2024-04-01,Narela,wet,6000.0
+2024-05-01,Narela,wet,6200.0
+2024-06-01,Narela,wet,6000.0
+2024-07-01,Narela,wet,6200.0
+2024-08-01,Narela,wet,6200.0
+2024-09-01,Narela,wet,6000.0
+2024-10-01,Narela,wet,6200.0
+2024-11-01,Narela,wet,6000.0
+2024-12-01,Narela,wet,6200.0
+2025-01-01,Narela,wet,6200.0
+2025-02-01,Narela,wet,5600.0
+2025-03-01,Narela,wet,6200.0
+2025-04-01,Narela,wet,6000.0
+2025-05-01,Narela,wet,6200.0
+2025-06-01,Narela,wet,6000.0
+2025-07-01,Narela,wet,6200.0
+2025-08-01,Narela,wet,6200.0
+2025-09-01,Narela,wet,6000.0
+2025-10-01,Narela,wet,6200.0
+2025-11-01,Narela,wet,6000.0
+2025-12-01,Narela,wet,6200.0
+2024-01-01,P/N,MSW_total,13485.0
+2024-01-01,P/N,MSW_total,13485.0
+2024-02-01,P/N,MSW_total,12615.0
+2024-02-01,P/N,MSW_total,12615.0
+2024-03-01,P/N,MSW_total,13485.0
+2024-03-01,P/N,MSW_total,13485.0
+2024-04-01,P/N,MSW_total,13050.0
+2024-04-01,P/N,MSW_total,13050.0
+2024-05-01,P/N,MSW_total,13485.0
+2024-05-01,P/N,MSW_total,13485.0
+2024-06-01,P/N,MSW_total,13050.0
+2024-06-01,P/N,MSW_total,13050.0
+2024-07-01,P/N,MSW_total,13485.0
+2024-07-01,P/N,MSW_total,13485.0
+2024-08-01,P/N,MSW_total,13485.0
+2024-08-01,P/N,MSW_total,13485.0
+2024-09-01,P/N,MSW_total,13050.0
+2024-09-01,P/N,MSW_total,13050.0
+2024-10-01,P/N,MSW_total,13485.0
+2024-10-01,P/N,MSW_total,13485.0
+2024-11-01,P/N,MSW_total,13050.0
+2024-11-01,P/N,MSW_total,13050.0
+2024-12-01,P/N,MSW_total,13485.0
+2024-12-01,P/N,MSW_total,13485.0
+2025-01-01,P/N,MSW_total,13485.0
+2025-01-01,P/N,MSW_total,13485.0
+2025-02-01,P/N,MSW_total,12180.0
+2025-02-01,P/N,MSW_total,12180.0
+2025-03-01,P/N,MSW_total,13485.0
+2025-03-01,P/N,MSW_total,13485.0
+2025-04-01,P/N,MSW_total,13050.0
+2025-04-01,P/N,MSW_total,13050.0
+2025-05-01,P/N,MSW_total,13485.0
+2025-05-01,P/N,MSW_total,13485.0
+2025-06-01,P/N,MSW_total,13050.0
+2025-06-01,P/N,MSW_total,13050.0
+2025-07-01,P/N,MSW_total,13485.0
+2025-07-01,P/N,MSW_total,13485.0
+2025-08-01,P/N,MSW_total,13485.0
+2025-08-01,P/N,MSW_total,13485.0
+2025-09-01,P/N,MSW_total,13050.0
+2025-09-01,P/N,MSW_total,13050.0
+2025-10-01,P/N,MSW_total,13485.0
+2025-10-01,P/N,MSW_total,13485.0
+2025-11-01,P/N,MSW_total,13050.0
+2025-11-01,P/N,MSW_total,13050.0
+2025-12-01,P/N,MSW_total,13485.0
+2025-12-01,P/N,MSW_total,13485.0
+2024-01-01,P/N,dry_non_recyclable,6472.8
+2024-02-01,P/N,dry_non_recyclable,6055.200000000001
+2024-03-01,P/N,dry_non_recyclable,6472.8
+2024-04-01,P/N,dry_non_recyclable,6264.0
+2024-05-01,P/N,dry_non_recyclable,6472.8
+2024-06-01,P/N,dry_non_recyclable,6264.0
+2024-07-01,P/N,dry_non_recyclable,6472.8
+2024-08-01,P/N,dry_non_recyclable,6472.8
+2024-09-01,P/N,dry_non_recyclable,6264.0
+2024-10-01,P/N,dry_non_recyclable,6472.8
+2024-11-01,P/N,dry_non_recyclable,6264.0
+2024-12-01,P/N,dry_non_recyclable,6472.8
+2025-01-01,P/N,dry_non_recyclable,6472.8
+2025-02-01,P/N,dry_non_recyclable,5846.400000000001
+2025-03-01,P/N,dry_non_recyclable,6472.8
+2025-04-01,P/N,dry_non_recyclable,6264.0
+2025-05-01,P/N,dry_non_recyclable,6472.8
+2025-06-01,P/N,dry_non_recyclable,6264.0
+2025-07-01,P/N,dry_non_recyclable,6472.8
+2025-08-01,P/N,dry_non_recyclable,6472.8
+2025-09-01,P/N,dry_non_recyclable,6264.0
+2025-10-01,P/N,dry_non_recyclable,6472.8
+2025-11-01,P/N,dry_non_recyclable,6264.0
+2025-12-01,P/N,dry_non_recyclable,6472.8
+2024-01-01,P/N,dry_recyclable,1618.2
+2024-02-01,P/N,dry_recyclable,1513.8000000000002
+2024-03-01,P/N,dry_recyclable,1618.2
+2024-04-01,P/N,dry_recyclable,1566.0
+2024-05-01,P/N,dry_recyclable,1618.2
+2024-06-01,P/N,dry_recyclable,1566.0
+2024-07-01,P/N,dry_recyclable,1618.2
+2024-08-01,P/N,dry_recyclable,1618.2
+2024-09-01,P/N,dry_recyclable,1566.0
+2024-10-01,P/N,dry_recyclable,1618.2
+2024-11-01,P/N,dry_recyclable,1566.0
+2024-12-01,P/N,dry_recyclable,1618.2
+2025-01-01,P/N,dry_recyclable,1618.2
+2025-02-01,P/N,dry_recyclable,1461.6000000000001
+2025-03-01,P/N,dry_recyclable,1618.2
+2025-04-01,P/N,dry_recyclable,1566.0
+2025-05-01,P/N,dry_recyclable,1618.2
+2025-06-01,P/N,dry_recyclable,1566.0
+2025-07-01,P/N,dry_recyclable,1618.2
+2025-08-01,P/N,dry_recyclable,1618.2
+2025-09-01,P/N,dry_recyclable,1566.0
+2025-10-01,P/N,dry_recyclable,1618.2
+2025-11-01,P/N,dry_recyclable,1566.0
+2025-12-01,P/N,dry_recyclable,1618.2
+2024-01-01,P/N,wet,5394.0
+2024-02-01,P/N,wet,5046.0
+2024-03-01,P/N,wet,5394.0
+2024-04-01,P/N,wet,5220.0
+2024-05-01,P/N,wet,5394.0
+2024-06-01,P/N,wet,5220.0
+2024-07-01,P/N,wet,5394.0
+2024-08-01,P/N,wet,5394.0
+2024-09-01,P/N,wet,5220.0
+2024-10-01,P/N,wet,5394.0
+2024-11-01,P/N,wet,5220.0
+2024-12-01,P/N,wet,5394.0
+2025-01-01,P/N,wet,5394.0
+2025-02-01,P/N,wet,4872.0
+2025-03-01,P/N,wet,5394.0
+2025-04-01,P/N,wet,5220.0
+2025-05-01,P/N,wet,5394.0
+2025-06-01,P/N,wet,5220.0
+2025-07-01,P/N,wet,5394.0
+2025-08-01,P/N,wet,5394.0
+2025-09-01,P/N,wet,5220.0
+2025-10-01,P/N,wet,5394.0
+2025-11-01,P/N,wet,5220.0
+2025-12-01,P/N,wet,5394.0
+2024-01-01,P/S,MSW_total,8277.0
+2024-01-01,P/S,MSW_total,8277.0
+2024-02-01,P/S,MSW_total,7743.0
+2024-02-01,P/S,MSW_total,7743.0
+2024-03-01,P/S,MSW_total,8277.0
+2024-03-01,P/S,MSW_total,8277.0
+2024-04-01,P/S,MSW_total,8010.0
+2024-04-01,P/S,MSW_total,8010.0
+2024-05-01,P/S,MSW_total,8277.0
+2024-05-01,P/S,MSW_total,8277.0
+2024-06-01,P/S,MSW_total,8010.0
+2024-06-01,P/S,MSW_total,8010.0
+2024-07-01,P/S,MSW_total,8277.0
+2024-07-01,P/S,MSW_total,8277.0
+2024-08-01,P/S,MSW_total,8277.0
+2024-08-01,P/S,MSW_total,8277.0
+2024-09-01,P/S,MSW_total,8010.0
+2024-09-01,P/S,MSW_total,8010.0
+2024-10-01,P/S,MSW_total,8277.0
+2024-10-01,P/S,MSW_total,8277.0
+2024-11-01,P/S,MSW_total,8010.0
+2024-11-01,P/S,MSW_total,8010.0
+2024-12-01,P/S,MSW_total,8277.0
+2024-12-01,P/S,MSW_total,8277.0
+2025-01-01,P/S,MSW_total,8277.0
+2025-01-01,P/S,MSW_total,8277.0
+2025-02-01,P/S,MSW_total,7476.0
+2025-02-01,P/S,MSW_total,7476.0
+2025-03-01,P/S,MSW_total,8277.0
+2025-03-01,P/S,MSW_total,8277.0
+2025-04-01,P/S,MSW_total,8010.0
+2025-04-01,P/S,MSW_total,8010.0
+2025-05-01,P/S,MSW_total,8277.0
+2025-05-01,P/S,MSW_total,8277.0
+2025-06-01,P/S,MSW_total,8010.0
+2025-06-01,P/S,MSW_total,8010.0
+2025-07-01,P/S,MSW_total,8277.0
+2025-07-01,P/S,MSW_total,8277.0
+2025-08-01,P/S,MSW_total,8277.0
+2025-08-01,P/S,MSW_total,8277.0
+2025-09-01,P/S,MSW_total,8010.0
+2025-09-01,P/S,MSW_total,8010.0
+2025-10-01,P/S,MSW_total,8277.0
+2025-10-01,P/S,MSW_total,8277.0
+2025-11-01,P/S,MSW_total,8010.0
+2025-11-01,P/S,MSW_total,8010.0
+2025-12-01,P/S,MSW_total,8277.0
+2025-12-01,P/S,MSW_total,8277.0
+2024-01-01,P/S,dry_non_recyclable,3972.96
+2024-02-01,P/S,dry_non_recyclable,3716.64
+2024-03-01,P/S,dry_non_recyclable,3972.96
+2024-04-01,P/S,dry_non_recyclable,3844.7999999999997
+2024-05-01,P/S,dry_non_recyclable,3972.96
+2024-06-01,P/S,dry_non_recyclable,3844.7999999999997
+2024-07-01,P/S,dry_non_recyclable,3972.96
+2024-08-01,P/S,dry_non_recyclable,3972.96
+2024-09-01,P/S,dry_non_recyclable,3844.7999999999997
+2024-10-01,P/S,dry_non_recyclable,3972.96
+2024-11-01,P/S,dry_non_recyclable,3844.7999999999997
+2024-12-01,P/S,dry_non_recyclable,3972.96
+2025-01-01,P/S,dry_non_recyclable,3972.96
+2025-02-01,P/S,dry_non_recyclable,3588.48
+2025-03-01,P/S,dry_non_recyclable,3972.96
+2025-04-01,P/S,dry_non_recyclable,3844.7999999999997
+2025-05-01,P/S,dry_non_recyclable,3972.96
+2025-06-01,P/S,dry_non_recyclable,3844.7999999999997
+2025-07-01,P/S,dry_non_recyclable,3972.96
+2025-08-01,P/S,dry_non_recyclable,3972.96
+2025-09-01,P/S,dry_non_recyclable,3844.7999999999997
+2025-10-01,P/S,dry_non_recyclable,3972.96
+2025-11-01,P/S,dry_non_recyclable,3844.7999999999997
+2025-12-01,P/S,dry_non_recyclable,3972.96
+2024-01-01,P/S,dry_recyclable,993.24
+2024-02-01,P/S,dry_recyclable,929.16
+2024-03-01,P/S,dry_recyclable,993.24
+2024-04-01,P/S,dry_recyclable,961.1999999999999
+2024-05-01,P/S,dry_recyclable,993.24
+2024-06-01,P/S,dry_recyclable,961.1999999999999
+2024-07-01,P/S,dry_recyclable,993.24
+2024-08-01,P/S,dry_recyclable,993.24
+2024-09-01,P/S,dry_recyclable,961.1999999999999
+2024-10-01,P/S,dry_recyclable,993.24
+2024-11-01,P/S,dry_recyclable,961.1999999999999
+2024-12-01,P/S,dry_recyclable,993.24
+2025-01-01,P/S,dry_recyclable,993.24
+2025-02-01,P/S,dry_recyclable,897.12
+2025-03-01,P/S,dry_recyclable,993.24
+2025-04-01,P/S,dry_recyclable,961.1999999999999
+2025-05-01,P/S,dry_recyclable,993.24
+2025-06-01,P/S,dry_recyclable,961.1999999999999
+2025-07-01,P/S,dry_recyclable,993.24
+2025-08-01,P/S,dry_recyclable,993.24
+2025-09-01,P/S,dry_recyclable,961.1999999999999
+2025-10-01,P/S,dry_recyclable,993.24
+2025-11-01,P/S,dry_recyclable,961.1999999999999
+2025-12-01,P/S,dry_recyclable,993.24
+2024-01-01,P/S,wet,3310.7999999999997
+2024-02-01,P/S,wet,3097.2
+2024-03-01,P/S,wet,3310.7999999999997
+2024-04-01,P/S,wet,3204.0
+2024-05-01,P/S,wet,3310.7999999999997
+2024-06-01,P/S,wet,3204.0
+2024-07-01,P/S,wet,3310.7999999999997
+2024-08-01,P/S,wet,3310.7999999999997
+2024-09-01,P/S,wet,3204.0
+2024-10-01,P/S,wet,3310.7999999999997
+2024-11-01,P/S,wet,3204.0
+2024-12-01,P/S,wet,3310.7999999999997
+2025-01-01,P/S,wet,3310.7999999999997
+2025-02-01,P/S,wet,2990.4
+2025-03-01,P/S,wet,3310.7999999999997
+2025-04-01,P/S,wet,3204.0
+2025-05-01,P/S,wet,3310.7999999999997
+2025-06-01,P/S,wet,3204.0
+2025-07-01,P/S,wet,3310.7999999999997
+2025-08-01,P/S,wet,3310.7999999999997
+2025-09-01,P/S,wet,3204.0
+2025-10-01,P/S,wet,3310.7999999999997
+2025-11-01,P/S,wet,3204.0
+2025-12-01,P/S,wet,3310.7999999999997
+2024-01-01,R/C,MSW_total,8184.0
+2024-01-01,R/C,MSW_total,8184.0
+2024-02-01,R/C,MSW_total,7656.0
+2024-02-01,R/C,MSW_total,7656.0
+2024-03-01,R/C,MSW_total,8184.0
+2024-03-01,R/C,MSW_total,8184.0
+2024-04-01,R/C,MSW_total,7920.0
+2024-04-01,R/C,MSW_total,7920.0
+2024-05-01,R/C,MSW_total,8184.0
+2024-05-01,R/C,MSW_total,8184.0
+2024-06-01,R/C,MSW_total,7920.0
+2024-06-01,R/C,MSW_total,7920.0
+2024-07-01,R/C,MSW_total,8184.0
+2024-07-01,R/C,MSW_total,8184.0
+2024-08-01,R/C,MSW_total,8184.0
+2024-08-01,R/C,MSW_total,8184.0
+2024-09-01,R/C,MSW_total,7920.0
+2024-09-01,R/C,MSW_total,7920.0
+2024-10-01,R/C,MSW_total,8184.0
+2024-10-01,R/C,MSW_total,8184.0
+2024-11-01,R/C,MSW_total,7920.0
+2024-11-01,R/C,MSW_total,7920.0
+2024-12-01,R/C,MSW_total,8184.0
+2024-12-01,R/C,MSW_total,8184.0
+2025-01-01,R/C,MSW_total,8184.0
+2025-01-01,R/C,MSW_total,8184.0
+2025-02-01,R/C,MSW_total,7392.0
+2025-02-01,R/C,MSW_total,7392.0
+2025-03-01,R/C,MSW_total,8184.0
+2025-03-01,R/C,MSW_total,8184.0
+2025-04-01,R/C,MSW_total,7920.0
+2025-04-01,R/C,MSW_total,7920.0
+2025-05-01,R/C,MSW_total,8184.0
+2025-05-01,R/C,MSW_total,8184.0
+2025-06-01,R/C,MSW_total,7920.0
+2025-06-01,R/C,MSW_total,7920.0
+2025-07-01,R/C,MSW_total,8184.0
+2025-07-01,R/C,MSW_total,8184.0
+2025-08-01,R/C,MSW_total,8184.0
+2025-08-01,R/C,MSW_total,8184.0
+2025-09-01,R/C,MSW_total,7920.0
+2025-09-01,R/C,MSW_total,7920.0
+2025-10-01,R/C,MSW_total,8184.0
+2025-10-01,R/C,MSW_total,8184.0
+2025-11-01,R/C,MSW_total,7920.0
+2025-11-01,R/C,MSW_total,7920.0
+2025-12-01,R/C,MSW_total,8184.0
+2025-12-01,R/C,MSW_total,8184.0
+2024-01-01,R/C,dry_non_recyclable,3928.32
+2024-02-01,R/C,dry_non_recyclable,3674.88
+2024-03-01,R/C,dry_non_recyclable,3928.32
+2024-04-01,R/C,dry_non_recyclable,3801.6
+2024-05-01,R/C,dry_non_recyclable,3928.32
+2024-06-01,R/C,dry_non_recyclable,3801.6
+2024-07-01,R/C,dry_non_recyclable,3928.32
+2024-08-01,R/C,dry_non_recyclable,3928.32
+2024-09-01,R/C,dry_non_recyclable,3801.6
+2024-10-01,R/C,dry_non_recyclable,3928.32
+2024-11-01,R/C,dry_non_recyclable,3801.6
+2024-12-01,R/C,dry_non_recyclable,3928.32
+2025-01-01,R/C,dry_non_recyclable,3928.32
+2025-02-01,R/C,dry_non_recyclable,3548.16
+2025-03-01,R/C,dry_non_recyclable,3928.32
+2025-04-01,R/C,dry_non_recyclable,3801.6
+2025-05-01,R/C,dry_non_recyclable,3928.32
+2025-06-01,R/C,dry_non_recyclable,3801.6
+2025-07-01,R/C,dry_non_recyclable,3928.32
+2025-08-01,R/C,dry_non_recyclable,3928.32
+2025-09-01,R/C,dry_non_recyclable,3801.6
+2025-10-01,R/C,dry_non_recyclable,3928.32
+2025-11-01,R/C,dry_non_recyclable,3801.6
+2025-12-01,R/C,dry_non_recyclable,3928.32
+2024-01-01,R/C,dry_recyclable,982.08
+2024-02-01,R/C,dry_recyclable,918.72
+2024-03-01,R/C,dry_recyclable,982.08
+2024-04-01,R/C,dry_recyclable,950.4
+2024-05-01,R/C,dry_recyclable,982.08
+2024-06-01,R/C,dry_recyclable,950.4
+2024-07-01,R/C,dry_recyclable,982.08
+2024-08-01,R/C,dry_recyclable,982.08
+2024-09-01,R/C,dry_recyclable,950.4
+2024-10-01,R/C,dry_recyclable,982.08
+2024-11-01,R/C,dry_recyclable,950.4
+2024-12-01,R/C,dry_recyclable,982.08
+2025-01-01,R/C,dry_recyclable,982.08
+2025-02-01,R/C,dry_recyclable,887.04
+2025-03-01,R/C,dry_recyclable,982.08
+2025-04-01,R/C,dry_recyclable,950.4
+2025-05-01,R/C,dry_recyclable,982.08
+2025-06-01,R/C,dry_recyclable,950.4
+2025-07-01,R/C,dry_recyclable,982.08
+2025-08-01,R/C,dry_recyclable,982.08
+2025-09-01,R/C,dry_recyclable,950.4
+2025-10-01,R/C,dry_recyclable,982.08
+2025-11-01,R/C,dry_recyclable,950.4
+2025-12-01,R/C,dry_recyclable,982.08
+2024-01-01,R/C,wet,3273.6
+2024-02-01,R/C,wet,3062.3999999999996
+2024-03-01,R/C,wet,3273.6
+2024-04-01,R/C,wet,3168.0
+2024-05-01,R/C,wet,3273.6
+2024-06-01,R/C,wet,3168.0
+2024-07-01,R/C,wet,3273.6
+2024-08-01,R/C,wet,3273.6
+2024-09-01,R/C,wet,3168.0
+2024-10-01,R/C,wet,3273.6
+2024-11-01,R/C,wet,3168.0
+2024-12-01,R/C,wet,3273.6
+2025-01-01,R/C,wet,3273.6
+2025-02-01,R/C,wet,2956.7999999999997
+2025-03-01,R/C,wet,3273.6
+2025-04-01,R/C,wet,3168.0
+2025-05-01,R/C,wet,3273.6
+2025-06-01,R/C,wet,3168.0
+2025-07-01,R/C,wet,3273.6
+2025-08-01,R/C,wet,3273.6
+2025-09-01,R/C,wet,3168.0
+2025-10-01,R/C,wet,3273.6
+2025-11-01,R/C,wet,3168.0
+2025-12-01,R/C,wet,3273.6
+2024-01-01,R/N,MSW_total,5053.0
+2024-01-01,R/N,MSW_total,5053.0
+2024-02-01,R/N,MSW_total,4727.0
+2024-02-01,R/N,MSW_total,4727.0
+2024-03-01,R/N,MSW_total,5053.0
+2024-03-01,R/N,MSW_total,5053.0
+2024-04-01,R/N,MSW_total,4890.0
+2024-04-01,R/N,MSW_total,4890.0
+2024-05-01,R/N,MSW_total,5053.0
+2024-05-01,R/N,MSW_total,5053.0
+2024-06-01,R/N,MSW_total,4890.0
+2024-06-01,R/N,MSW_total,4890.0
+2024-07-01,R/N,MSW_total,5053.0
+2024-07-01,R/N,MSW_total,5053.0
+2024-08-01,R/N,MSW_total,5053.0
+2024-08-01,R/N,MSW_total,5053.0
+2024-09-01,R/N,MSW_total,4890.0
+2024-09-01,R/N,MSW_total,4890.0
+2024-10-01,R/N,MSW_total,5053.0
+2024-10-01,R/N,MSW_total,5053.0
+2024-11-01,R/N,MSW_total,4890.0
+2024-11-01,R/N,MSW_total,4890.0
+2024-12-01,R/N,MSW_total,5053.0
+2024-12-01,R/N,MSW_total,5053.0
+2025-01-01,R/N,MSW_total,5053.0
+2025-01-01,R/N,MSW_total,5053.0
+2025-02-01,R/N,MSW_total,4564.0
+2025-02-01,R/N,MSW_total,4564.0
+2025-03-01,R/N,MSW_total,5053.0
+2025-03-01,R/N,MSW_total,5053.0
+2025-04-01,R/N,MSW_total,4890.0
+2025-04-01,R/N,MSW_total,4890.0
+2025-05-01,R/N,MSW_total,5053.0
+2025-05-01,R/N,MSW_total,5053.0
+2025-06-01,R/N,MSW_total,4890.0
+2025-06-01,R/N,MSW_total,4890.0
+2025-07-01,R/N,MSW_total,5053.0
+2025-07-01,R/N,MSW_total,5053.0
+2025-08-01,R/N,MSW_total,5053.0
+2025-08-01,R/N,MSW_total,5053.0
+2025-09-01,R/N,MSW_total,4890.0
+2025-09-01,R/N,MSW_total,4890.0
+2025-10-01,R/N,MSW_total,5053.0
+2025-10-01,R/N,MSW_total,5053.0
+2025-11-01,R/N,MSW_total,4890.0
+2025-11-01,R/N,MSW_total,4890.0
+2025-12-01,R/N,MSW_total,5053.0
+2025-12-01,R/N,MSW_total,5053.0
+2024-01-01,R/N,dry_non_recyclable,2425.44
+2024-02-01,R/N,dry_non_recyclable,2268.96
+2024-03-01,R/N,dry_non_recyclable,2425.44
+2024-04-01,R/N,dry_non_recyclable,2347.2
+2024-05-01,R/N,dry_non_recyclable,2425.44
+2024-06-01,R/N,dry_non_recyclable,2347.2
+2024-07-01,R/N,dry_non_recyclable,2425.44
+2024-08-01,R/N,dry_non_recyclable,2425.44
+2024-09-01,R/N,dry_non_recyclable,2347.2
+2024-10-01,R/N,dry_non_recyclable,2425.44
+2024-11-01,R/N,dry_non_recyclable,2347.2
+2024-12-01,R/N,dry_non_recyclable,2425.44
+2025-01-01,R/N,dry_non_recyclable,2425.44
+2025-02-01,R/N,dry_non_recyclable,2190.72
+2025-03-01,R/N,dry_non_recyclable,2425.44
+2025-04-01,R/N,dry_non_recyclable,2347.2
+2025-05-01,R/N,dry_non_recyclable,2425.44
+2025-06-01,R/N,dry_non_recyclable,2347.2
+2025-07-01,R/N,dry_non_recyclable,2425.44
+2025-08-01,R/N,dry_non_recyclable,2425.44
+2025-09-01,R/N,dry_non_recyclable,2347.2
+2025-10-01,R/N,dry_non_recyclable,2425.44
+2025-11-01,R/N,dry_non_recyclable,2347.2
+2025-12-01,R/N,dry_non_recyclable,2425.44
+2024-01-01,R/N,dry_recyclable,606.36
+2024-02-01,R/N,dry_recyclable,567.24
+2024-03-01,R/N,dry_recyclable,606.36
+2024-04-01,R/N,dry_recyclable,586.8
+2024-05-01,R/N,dry_recyclable,606.36
+2024-06-01,R/N,dry_recyclable,586.8
+2024-07-01,R/N,dry_recyclable,606.36
+2024-08-01,R/N,dry_recyclable,606.36
+2024-09-01,R/N,dry_recyclable,586.8
+2024-10-01,R/N,dry_recyclable,606.36
+2024-11-01,R/N,dry_recyclable,586.8
+2024-12-01,R/N,dry_recyclable,606.36
+2025-01-01,R/N,dry_recyclable,606.36
+2025-02-01,R/N,dry_recyclable,547.68
+2025-03-01,R/N,dry_recyclable,606.36
+2025-04-01,R/N,dry_recyclable,586.8
+2025-05-01,R/N,dry_recyclable,606.36
+2025-06-01,R/N,dry_recyclable,586.8
+2025-07-01,R/N,dry_recyclable,606.36
+2025-08-01,R/N,dry_recyclable,606.36
+2025-09-01,R/N,dry_recyclable,586.8
+2025-10-01,R/N,dry_recyclable,606.36
+2025-11-01,R/N,dry_recyclable,586.8
+2025-12-01,R/N,dry_recyclable,606.36
+2024-01-01,R/N,wet,2021.2
+2024-02-01,R/N,wet,1890.8000000000002
+2024-03-01,R/N,wet,2021.2
+2024-04-01,R/N,wet,1956.0
+2024-05-01,R/N,wet,2021.2
+2024-06-01,R/N,wet,1956.0
+2024-07-01,R/N,wet,2021.2
+2024-08-01,R/N,wet,2021.2
+2024-09-01,R/N,wet,1956.0
+2024-10-01,R/N,wet,2021.2
+2024-11-01,R/N,wet,1956.0
+2024-12-01,R/N,wet,2021.2
+2025-01-01,R/N,wet,2021.2
+2025-02-01,R/N,wet,1825.6000000000001
+2025-03-01,R/N,wet,2021.2
+2025-04-01,R/N,wet,1956.0
+2025-05-01,R/N,wet,2021.2
+2025-06-01,R/N,wet,1956.0
+2025-07-01,R/N,wet,2021.2
+2025-08-01,R/N,wet,2021.2
+2025-09-01,R/N,wet,1956.0
+2025-10-01,R/N,wet,2021.2
+2025-11-01,R/N,wet,1956.0
+2025-12-01,R/N,wet,2021.2
+2024-01-01,R/S,MSW_total,8308.0
+2024-01-01,R/S,MSW_total,8308.0
+2024-02-01,R/S,MSW_total,7772.0
+2024-02-01,R/S,MSW_total,7772.0
+2024-03-01,R/S,MSW_total,8308.0
+2024-03-01,R/S,MSW_total,8308.0
+2024-04-01,R/S,MSW_total,8040.0
+2024-04-01,R/S,MSW_total,8040.0
+2024-05-01,R/S,MSW_total,8308.0
+2024-05-01,R/S,MSW_total,8308.0
+2024-06-01,R/S,MSW_total,8040.0
+2024-06-01,R/S,MSW_total,8040.0
+2024-07-01,R/S,MSW_total,8308.0
+2024-07-01,R/S,MSW_total,8308.0
+2024-08-01,R/S,MSW_total,8308.0
+2024-08-01,R/S,MSW_total,8308.0
+2024-09-01,R/S,MSW_total,8040.0
+2024-09-01,R/S,MSW_total,8040.0
+2024-10-01,R/S,MSW_total,8308.0
+2024-10-01,R/S,MSW_total,8308.0
+2024-11-01,R/S,MSW_total,8040.0
+2024-11-01,R/S,MSW_total,8040.0
+2024-12-01,R/S,MSW_total,8308.0
+2024-12-01,R/S,MSW_total,8308.0
+2025-01-01,R/S,MSW_total,8308.0
+2025-01-01,R/S,MSW_total,8308.0
+2025-02-01,R/S,MSW_total,7504.0
+2025-02-01,R/S,MSW_total,7504.0
+2025-03-01,R/S,MSW_total,8308.0
+2025-03-01,R/S,MSW_total,8308.0
+2025-04-01,R/S,MSW_total,8040.0
+2025-04-01,R/S,MSW_total,8040.0
+2025-05-01,R/S,MSW_total,8308.0
+2025-05-01,R/S,MSW_total,8308.0
+2025-06-01,R/S,MSW_total,8040.0
+2025-06-01,R/S,MSW_total,8040.0
+2025-07-01,R/S,MSW_total,8308.0
+2025-07-01,R/S,MSW_total,8308.0
+2025-08-01,R/S,MSW_total,8308.0
+2025-08-01,R/S,MSW_total,8308.0
+2025-09-01,R/S,MSW_total,8040.0
+2025-09-01,R/S,MSW_total,8040.0
+2025-10-01,R/S,MSW_total,8308.0
+2025-10-01,R/S,MSW_total,8308.0
+2025-11-01,R/S,MSW_total,8040.0
+2025-11-01,R/S,MSW_total,8040.0
+2025-12-01,R/S,MSW_total,8308.0
+2025-12-01,R/S,MSW_total,8308.0
+2024-01-01,R/S,dry_non_recyclable,3987.8399999999997
+2024-02-01,R/S,dry_non_recyclable,3730.5599999999995
+2024-03-01,R/S,dry_non_recyclable,3987.8399999999997
+2024-04-01,R/S,dry_non_recyclable,3859.2
+2024-05-01,R/S,dry_non_recyclable,3987.8399999999997
+2024-06-01,R/S,dry_non_recyclable,3859.2
+2024-07-01,R/S,dry_non_recyclable,3987.8399999999997
+2024-08-01,R/S,dry_non_recyclable,3987.8399999999997
+2024-09-01,R/S,dry_non_recyclable,3859.2
+2024-10-01,R/S,dry_non_recyclable,3987.8399999999997
+2024-11-01,R/S,dry_non_recyclable,3859.2
+2024-12-01,R/S,dry_non_recyclable,3987.8399999999997
+2025-01-01,R/S,dry_non_recyclable,3987.8399999999997
+2025-02-01,R/S,dry_non_recyclable,3601.9199999999996
+2025-03-01,R/S,dry_non_recyclable,3987.8399999999997
+2025-04-01,R/S,dry_non_recyclable,3859.2
+2025-05-01,R/S,dry_non_recyclable,3987.8399999999997
+2025-06-01,R/S,dry_non_recyclable,3859.2
+2025-07-01,R/S,dry_non_recyclable,3987.8399999999997
+2025-08-01,R/S,dry_non_recyclable,3987.8399999999997
+2025-09-01,R/S,dry_non_recyclable,3859.2
+2025-10-01,R/S,dry_non_recyclable,3987.8399999999997
+2025-11-01,R/S,dry_non_recyclable,3859.2
+2025-12-01,R/S,dry_non_recyclable,3987.8399999999997
+2024-01-01,R/S,dry_recyclable,996.9599999999999
+2024-02-01,R/S,dry_recyclable,932.6399999999999
+2024-03-01,R/S,dry_recyclable,996.9599999999999
+2024-04-01,R/S,dry_recyclable,964.8
+2024-05-01,R/S,dry_recyclable,996.9599999999999
+2024-06-01,R/S,dry_recyclable,964.8
+2024-07-01,R/S,dry_recyclable,996.9599999999999
+2024-08-01,R/S,dry_recyclable,996.9599999999999
+2024-09-01,R/S,dry_recyclable,964.8
+2024-10-01,R/S,dry_recyclable,996.9599999999999
+2024-11-01,R/S,dry_recyclable,964.8
+2024-12-01,R/S,dry_recyclable,996.9599999999999
+2025-01-01,R/S,dry_recyclable,996.9599999999999
+2025-02-01,R/S,dry_recyclable,900.4799999999999
+2025-03-01,R/S,dry_recyclable,996.9599999999999
+2025-04-01,R/S,dry_recyclable,964.8
+2025-05-01,R/S,dry_recyclable,996.9599999999999
+2025-06-01,R/S,dry_recyclable,964.8
+2025-07-01,R/S,dry_recyclable,996.9599999999999
+2025-08-01,R/S,dry_recyclable,996.9599999999999
+2025-09-01,R/S,dry_recyclable,964.8
+2025-10-01,R/S,dry_recyclable,996.9599999999999
+2025-11-01,R/S,dry_recyclable,964.8
+2025-12-01,R/S,dry_recyclable,996.9599999999999
+2024-01-01,R/S,wet,3323.2000000000003
+2024-02-01,R/S,wet,3108.8
+2024-03-01,R/S,wet,3323.2000000000003
+2024-04-01,R/S,wet,3216.0
+2024-05-01,R/S,wet,3323.2000000000003
+2024-06-01,R/S,wet,3216.0
+2024-07-01,R/S,wet,3323.2000000000003
+2024-08-01,R/S,wet,3323.2000000000003
+2024-09-01,R/S,wet,3216.0
+2024-10-01,R/S,wet,3323.2000000000003
+2024-11-01,R/S,wet,3216.0
+2024-12-01,R/S,wet,3323.2000000000003
+2025-01-01,R/S,wet,3323.2000000000003
+2025-02-01,R/S,wet,3001.6
+2025-03-01,R/S,wet,3323.2000000000003
+2025-04-01,R/S,wet,3216.0
+2025-05-01,R/S,wet,3323.2000000000003
+2025-06-01,R/S,wet,3216.0
+2025-07-01,R/S,wet,3323.2000000000003
+2025-08-01,R/S,wet,3323.2000000000003
+2025-09-01,R/S,wet,3216.0
+2025-10-01,R/S,wet,3323.2000000000003
+2025-11-01,R/S,wet,3216.0
+2025-12-01,R/S,wet,3323.2000000000003
+2024-01-01,Rohini,MSW_total,29450.0
+2024-02-01,Rohini,MSW_total,27550.0
+2024-03-01,Rohini,MSW_total,29450.0
+2024-04-01,Rohini,MSW_total,28500.0
+2024-05-01,Rohini,MSW_total,29450.0
+2024-06-01,Rohini,MSW_total,28500.0
+2024-07-01,Rohini,MSW_total,29450.0
+2024-08-01,Rohini,MSW_total,29450.0
+2024-09-01,Rohini,MSW_total,28500.0
+2024-10-01,Rohini,MSW_total,29450.0
+2024-11-01,Rohini,MSW_total,28500.0
+2024-12-01,Rohini,MSW_total,29450.0
+2025-01-01,Rohini,MSW_total,29450.0
+2025-02-01,Rohini,MSW_total,26600.0
+2025-03-01,Rohini,MSW_total,29450.0
+2025-04-01,Rohini,MSW_total,28500.0
+2025-05-01,Rohini,MSW_total,29450.0
+2025-06-01,Rohini,MSW_total,28500.0
+2025-07-01,Rohini,MSW_total,29450.0
+2025-08-01,Rohini,MSW_total,29450.0
+2025-09-01,Rohini,MSW_total,28500.0
+2025-10-01,Rohini,MSW_total,29450.0
+2025-11-01,Rohini,MSW_total,28500.0
+2025-12-01,Rohini,MSW_total,29450.0
+2024-01-01,Rohini,dry_non_recyclable,14136.0
+2024-02-01,Rohini,dry_non_recyclable,13224.0
+2024-03-01,Rohini,dry_non_recyclable,14136.0
+2024-04-01,Rohini,dry_non_recyclable,13680.0
+2024-05-01,Rohini,dry_non_recyclable,14136.0
+2024-06-01,Rohini,dry_non_recyclable,13680.0
+2024-07-01,Rohini,dry_non_recyclable,14136.0
+2024-08-01,Rohini,dry_non_recyclable,14136.0
+2024-09-01,Rohini,dry_non_recyclable,13680.0
+2024-10-01,Rohini,dry_non_recyclable,14136.0
+2024-11-01,Rohini,dry_non_recyclable,13680.0
+2024-12-01,Rohini,dry_non_recyclable,14136.0
+2025-01-01,Rohini,dry_non_recyclable,14136.0
+2025-02-01,Rohini,dry_non_recyclable,12768.0
+2025-03-01,Rohini,dry_non_recyclable,14136.0
+2025-04-01,Rohini,dry_non_recyclable,13680.0
+2025-05-01,Rohini,dry_non_recyclable,14136.0
+2025-06-01,Rohini,dry_non_recyclable,13680.0
+2025-07-01,Rohini,dry_non_recyclable,14136.0
+2025-08-01,Rohini,dry_non_recyclable,14136.0
+2025-09-01,Rohini,dry_non_recyclable,13680.0
+2025-10-01,Rohini,dry_non_recyclable,14136.0
+2025-11-01,Rohini,dry_non_recyclable,13680.0
+2025-12-01,Rohini,dry_non_recyclable,14136.0
+2024-01-01,Rohini,dry_recyclable,3534.0
+2024-02-01,Rohini,dry_recyclable,3306.0
+2024-03-01,Rohini,dry_recyclable,3534.0
+2024-04-01,Rohini,dry_recyclable,3420.0
+2024-05-01,Rohini,dry_recyclable,3534.0
+2024-06-01,Rohini,dry_recyclable,3420.0
+2024-07-01,Rohini,dry_recyclable,3534.0
+2024-08-01,Rohini,dry_recyclable,3534.0
+2024-09-01,Rohini,dry_recyclable,3420.0
+2024-10-01,Rohini,dry_recyclable,3534.0
+2024-11-01,Rohini,dry_recyclable,3420.0
+2024-12-01,Rohini,dry_recyclable,3534.0
+2025-01-01,Rohini,dry_recyclable,3534.0
+2025-02-01,Rohini,dry_recyclable,3192.0
+2025-03-01,Rohini,dry_recyclable,3534.0
+2025-04-01,Rohini,dry_recyclable,3420.0
+2025-05-01,Rohini,dry_recyclable,3534.0
+2025-06-01,Rohini,dry_recyclable,3420.0
+2025-07-01,Rohini,dry_recyclable,3534.0
+2025-08-01,Rohini,dry_recyclable,3534.0
+2025-09-01,Rohini,dry_recyclable,3420.0
+2025-10-01,Rohini,dry_recyclable,3534.0
+2025-11-01,Rohini,dry_recyclable,3420.0
+2025-12-01,Rohini,dry_recyclable,3534.0
+2024-01-01,Rohini,wet,11780.0
+2024-02-01,Rohini,wet,11020.0
+2024-03-01,Rohini,wet,11780.0
+2024-04-01,Rohini,wet,11400.0
+2024-05-01,Rohini,wet,11780.0
+2024-06-01,Rohini,wet,11400.0
+2024-07-01,Rohini,wet,11780.0
+2024-08-01,Rohini,wet,11780.0
+2024-09-01,Rohini,wet,11400.0
+2024-10-01,Rohini,wet,11780.0
+2024-11-01,Rohini,wet,11400.0
+2024-12-01,Rohini,wet,11780.0
+2025-01-01,Rohini,wet,11780.0
+2025-02-01,Rohini,wet,10640.0
+2025-03-01,Rohini,wet,11780.0
+2025-04-01,Rohini,wet,11400.0
+2025-05-01,Rohini,wet,11780.0
+2025-06-01,Rohini,wet,11400.0
+2025-07-01,Rohini,wet,11780.0
+2025-08-01,Rohini,wet,11780.0
+2025-09-01,Rohini,wet,11400.0
+2025-10-01,Rohini,wet,11780.0
+2025-11-01,Rohini,wet,11400.0
+2025-12-01,Rohini,wet,11780.0
+2024-01-01,S,MSW_total,8153.0
+2024-01-01,S,MSW_total,8153.0
+2024-02-01,S,MSW_total,7627.0
+2024-02-01,S,MSW_total,7627.0
+2024-03-01,S,MSW_total,8153.0
+2024-03-01,S,MSW_total,8153.0
+2024-04-01,S,MSW_total,7890.0
+2024-04-01,S,MSW_total,7890.0
+2024-05-01,S,MSW_total,8153.0
+2024-05-01,S,MSW_total,8153.0
+2024-06-01,S,MSW_total,7890.0
+2024-06-01,S,MSW_total,7890.0
+2024-07-01,S,MSW_total,8153.0
+2024-07-01,S,MSW_total,8153.0
+2024-08-01,S,MSW_total,8153.0
+2024-08-01,S,MSW_total,8153.0
+2024-09-01,S,MSW_total,7890.0
+2024-09-01,S,MSW_total,7890.0
+2024-10-01,S,MSW_total,8153.0
+2024-10-01,S,MSW_total,8153.0
+2024-11-01,S,MSW_total,7890.0
+2024-11-01,S,MSW_total,7890.0
+2024-12-01,S,MSW_total,8153.0
+2024-12-01,S,MSW_total,8153.0
+2025-01-01,S,MSW_total,8153.0
+2025-01-01,S,MSW_total,8153.0
+2025-02-01,S,MSW_total,7364.0
+2025-02-01,S,MSW_total,7364.0
+2025-03-01,S,MSW_total,8153.0
+2025-03-01,S,MSW_total,8153.0
+2025-04-01,S,MSW_total,7890.0
+2025-04-01,S,MSW_total,7890.0
+2025-05-01,S,MSW_total,8153.0
+2025-05-01,S,MSW_total,8153.0
+2025-06-01,S,MSW_total,7890.0
+2025-06-01,S,MSW_total,7890.0
+2025-07-01,S,MSW_total,8153.0
+2025-07-01,S,MSW_total,8153.0
+2025-08-01,S,MSW_total,8153.0
+2025-08-01,S,MSW_total,8153.0
+2025-09-01,S,MSW_total,7890.0
+2025-09-01,S,MSW_total,7890.0
+2025-10-01,S,MSW_total,8153.0
+2025-10-01,S,MSW_total,8153.0
+2025-11-01,S,MSW_total,7890.0
+2025-11-01,S,MSW_total,7890.0
+2025-12-01,S,MSW_total,8153.0
+2025-12-01,S,MSW_total,8153.0
+2024-01-01,S,dry_non_recyclable,3913.44
+2024-02-01,S,dry_non_recyclable,3660.96
+2024-03-01,S,dry_non_recyclable,3913.44
+2024-04-01,S,dry_non_recyclable,3787.2
+2024-05-01,S,dry_non_recyclable,3913.44
+2024-06-01,S,dry_non_recyclable,3787.2
+2024-07-01,S,dry_non_recyclable,3913.44
+2024-08-01,S,dry_non_recyclable,3913.44
+2024-09-01,S,dry_non_recyclable,3787.2
+2024-10-01,S,dry_non_recyclable,3913.44
+2024-11-01,S,dry_non_recyclable,3787.2
+2024-12-01,S,dry_non_recyclable,3913.44
+2025-01-01,S,dry_non_recyclable,3913.44
+2025-02-01,S,dry_non_recyclable,3534.72
+2025-03-01,S,dry_non_recyclable,3913.44
+2025-04-01,S,dry_non_recyclable,3787.2
+2025-05-01,S,dry_non_recyclable,3913.44
+2025-06-01,S,dry_non_recyclable,3787.2
+2025-07-01,S,dry_non_recyclable,3913.44
+2025-08-01,S,dry_non_recyclable,3913.44
+2025-09-01,S,dry_non_recyclable,3787.2
+2025-10-01,S,dry_non_recyclable,3913.44
+2025-11-01,S,dry_non_recyclable,3787.2
+2025-12-01,S,dry_non_recyclable,3913.44
+2024-01-01,S,dry_recyclable,978.36
+2024-02-01,S,dry_recyclable,915.24
+2024-03-01,S,dry_recyclable,978.36
+2024-04-01,S,dry_recyclable,946.8
+2024-05-01,S,dry_recyclable,978.36
+2024-06-01,S,dry_recyclable,946.8
+2024-07-01,S,dry_recyclable,978.36
+2024-08-01,S,dry_recyclable,978.36
+2024-09-01,S,dry_recyclable,946.8
+2024-10-01,S,dry_recyclable,978.36
+2024-11-01,S,dry_recyclable,946.8
+2024-12-01,S,dry_recyclable,978.36
+2025-01-01,S,dry_recyclable,978.36
+2025-02-01,S,dry_recyclable,883.68
+2025-03-01,S,dry_recyclable,978.36
+2025-04-01,S,dry_recyclable,946.8
+2025-05-01,S,dry_recyclable,978.36
+2025-06-01,S,dry_recyclable,946.8
+2025-07-01,S,dry_recyclable,978.36
+2025-08-01,S,dry_recyclable,978.36
+2025-09-01,S,dry_recyclable,946.8
+2025-10-01,S,dry_recyclable,978.36
+2025-11-01,S,dry_recyclable,946.8
+2025-12-01,S,dry_recyclable,978.36
+2024-01-01,S,wet,3261.2000000000003
+2024-02-01,S,wet,3050.8
+2024-03-01,S,wet,3261.2000000000003
+2024-04-01,S,wet,3156.0
+2024-05-01,S,wet,3261.2000000000003
+2024-06-01,S,wet,3156.0
+2024-07-01,S,wet,3261.2000000000003
+2024-08-01,S,wet,3261.2000000000003
+2024-09-01,S,wet,3156.0
+2024-10-01,S,wet,3261.2000000000003
+2024-11-01,S,wet,3156.0
+2024-12-01,S,wet,3261.2000000000003
+2025-01-01,S,wet,3261.2000000000003
+2025-02-01,S,wet,2945.6
+2025-03-01,S,wet,3261.2000000000003
+2025-04-01,S,wet,3156.0
+2025-05-01,S,wet,3261.2000000000003
+2025-06-01,S,wet,3156.0
+2025-07-01,S,wet,3261.2000000000003
+2025-08-01,S,wet,3261.2000000000003
+2025-09-01,S,wet,3156.0
+2025-10-01,S,wet,3261.2000000000003
+2025-11-01,S,wet,3156.0
+2025-12-01,S,wet,3261.2000000000003
+2024-01-01,Shahdara North,MSW_total,38750.0
+2024-02-01,Shahdara North,MSW_total,36250.0
+2024-03-01,Shahdara North,MSW_total,38750.0
+2024-04-01,Shahdara North,MSW_total,37500.0
+2024-05-01,Shahdara North,MSW_total,38750.0
+2024-06-01,Shahdara North,MSW_total,37500.0
+2024-07-01,Shahdara North,MSW_total,38750.0
+2024-08-01,Shahdara North,MSW_total,38750.0
+2024-09-01,Shahdara North,MSW_total,37500.0
+2024-10-01,Shahdara North,MSW_total,38750.0
+2024-11-01,Shahdara North,MSW_total,37500.0
+2024-12-01,Shahdara North,MSW_total,38750.0
+2025-01-01,Shahdara North,MSW_total,38750.0
+2025-02-01,Shahdara North,MSW_total,35000.0
+2025-03-01,Shahdara North,MSW_total,38750.0
+2025-04-01,Shahdara North,MSW_total,37500.0
+2025-05-01,Shahdara North,MSW_total,38750.0
+2025-06-01,Shahdara North,MSW_total,37500.0
+2025-07-01,Shahdara North,MSW_total,38750.0
+2025-08-01,Shahdara North,MSW_total,38750.0
+2025-09-01,Shahdara North,MSW_total,37500.0
+2025-10-01,Shahdara North,MSW_total,38750.0
+2025-11-01,Shahdara North,MSW_total,37500.0
+2025-12-01,Shahdara North,MSW_total,38750.0
+2024-01-01,Shahdara North,dry_non_recyclable,18600.0
+2024-02-01,Shahdara North,dry_non_recyclable,17400.0
+2024-03-01,Shahdara North,dry_non_recyclable,18600.0
+2024-04-01,Shahdara North,dry_non_recyclable,18000.0
+2024-05-01,Shahdara North,dry_non_recyclable,18600.0
+2024-06-01,Shahdara North,dry_non_recyclable,18000.0
+2024-07-01,Shahdara North,dry_non_recyclable,18600.0
+2024-08-01,Shahdara North,dry_non_recyclable,18600.0
+2024-09-01,Shahdara North,dry_non_recyclable,18000.0
+2024-10-01,Shahdara North,dry_non_recyclable,18600.0
+2024-11-01,Shahdara North,dry_non_recyclable,18000.0
+2024-12-01,Shahdara North,dry_non_recyclable,18600.0
+2025-01-01,Shahdara North,dry_non_recyclable,18600.0
+2025-02-01,Shahdara North,dry_non_recyclable,16800.0
+2025-03-01,Shahdara North,dry_non_recyclable,18600.0
+2025-04-01,Shahdara North,dry_non_recyclable,18000.0
+2025-05-01,Shahdara North,dry_non_recyclable,18600.0
+2025-06-01,Shahdara North,dry_non_recyclable,18000.0
+2025-07-01,Shahdara North,dry_non_recyclable,18600.0
+2025-08-01,Shahdara North,dry_non_recyclable,18600.0
+2025-09-01,Shahdara North,dry_non_recyclable,18000.0
+2025-10-01,Shahdara North,dry_non_recyclable,18600.0
+2025-11-01,Shahdara North,dry_non_recyclable,18000.0
+2025-12-01,Shahdara North,dry_non_recyclable,18600.0
+2024-01-01,Shahdara North,dry_recyclable,4650.0
+2024-02-01,Shahdara North,dry_recyclable,4350.0
+2024-03-01,Shahdara North,dry_recyclable,4650.0
+2024-04-01,Shahdara North,dry_recyclable,4500.0
+2024-05-01,Shahdara North,dry_recyclable,4650.0
+2024-06-01,Shahdara North,dry_recyclable,4500.0
+2024-07-01,Shahdara North,dry_recyclable,4650.0
+2024-08-01,Shahdara North,dry_recyclable,4650.0
+2024-09-01,Shahdara North,dry_recyclable,4500.0
+2024-10-01,Shahdara North,dry_recyclable,4650.0
+2024-11-01,Shahdara North,dry_recyclable,4500.0
+2024-12-01,Shahdara North,dry_recyclable,4650.0
+2025-01-01,Shahdara North,dry_recyclable,4650.0
+2025-02-01,Shahdara North,dry_recyclable,4200.0
+2025-03-01,Shahdara North,dry_recyclable,4650.0
+2025-04-01,Shahdara North,dry_recyclable,4500.0
+2025-05-01,Shahdara North,dry_recyclable,4650.0
+2025-06-01,Shahdara North,dry_recyclable,4500.0
+2025-07-01,Shahdara North,dry_recyclable,4650.0
+2025-08-01,Shahdara North,dry_recyclable,4650.0
+2025-09-01,Shahdara North,dry_recyclable,4500.0
+2025-10-01,Shahdara North,dry_recyclable,4650.0
+2025-11-01,Shahdara North,dry_recyclable,4500.0
+2025-12-01,Shahdara North,dry_recyclable,4650.0
+2024-01-01,Shahdara North,wet,15500.0
+2024-02-01,Shahdara North,wet,14500.0
+2024-03-01,Shahdara North,wet,15500.0
+2024-04-01,Shahdara North,wet,15000.0
+2024-05-01,Shahdara North,wet,15500.0
+2024-06-01,Shahdara North,wet,15000.0
+2024-07-01,Shahdara North,wet,15500.0
+2024-08-01,Shahdara North,wet,15500.0
+2024-09-01,Shahdara North,wet,15000.0
+2024-10-01,Shahdara North,wet,15500.0
+2024-11-01,Shahdara North,wet,15000.0
+2024-12-01,Shahdara North,wet,15500.0
+2025-01-01,Shahdara North,wet,15500.0
+2025-02-01,Shahdara North,wet,14000.0
+2025-03-01,Shahdara North,wet,15500.0
+2025-04-01,Shahdara North,wet,15000.0
+2025-05-01,Shahdara North,wet,15500.0
+2025-06-01,Shahdara North,wet,15000.0
+2025-07-01,Shahdara North,wet,15500.0
+2025-08-01,Shahdara North,wet,15500.0
+2025-09-01,Shahdara North,wet,15000.0
+2025-10-01,Shahdara North,wet,15500.0
+2025-11-01,Shahdara North,wet,15000.0
+2025-12-01,Shahdara North,wet,15500.0
+2024-01-01,Shahdara South,MSW_total,37200.0
+2024-02-01,Shahdara South,MSW_total,34800.0
+2024-03-01,Shahdara South,MSW_total,37200.0
+2024-04-01,Shahdara South,MSW_total,36000.0
+2024-05-01,Shahdara South,MSW_total,37200.0
+2024-06-01,Shahdara South,MSW_total,36000.0
+2024-07-01,Shahdara South,MSW_total,37200.0
+2024-08-01,Shahdara South,MSW_total,37200.0
+2024-09-01,Shahdara South,MSW_total,36000.0
+2024-10-01,Shahdara South,MSW_total,37200.0
+2024-11-01,Shahdara South,MSW_total,36000.0
+2024-12-01,Shahdara South,MSW_total,37200.0
+2025-01-01,Shahdara South,MSW_total,37200.0
+2025-02-01,Shahdara South,MSW_total,33600.0
+2025-03-01,Shahdara South,MSW_total,37200.0
+2025-04-01,Shahdara South,MSW_total,36000.0
+2025-05-01,Shahdara South,MSW_total,37200.0
+2025-06-01,Shahdara South,MSW_total,36000.0
+2025-07-01,Shahdara South,MSW_total,37200.0
+2025-08-01,Shahdara South,MSW_total,37200.0
+2025-09-01,Shahdara South,MSW_total,36000.0
+2025-10-01,Shahdara South,MSW_total,37200.0
+2025-11-01,Shahdara South,MSW_total,36000.0
+2025-12-01,Shahdara South,MSW_total,37200.0
+2024-01-01,Shahdara South,dry_non_recyclable,17856.0
+2024-02-01,Shahdara South,dry_non_recyclable,16704.0
+2024-03-01,Shahdara South,dry_non_recyclable,17856.0
+2024-04-01,Shahdara South,dry_non_recyclable,17280.0
+2024-05-01,Shahdara South,dry_non_recyclable,17856.0
+2024-06-01,Shahdara South,dry_non_recyclable,17280.0
+2024-07-01,Shahdara South,dry_non_recyclable,17856.0
+2024-08-01,Shahdara South,dry_non_recyclable,17856.0
+2024-09-01,Shahdara South,dry_non_recyclable,17280.0
+2024-10-01,Shahdara South,dry_non_recyclable,17856.0
+2024-11-01,Shahdara South,dry_non_recyclable,17280.0
+2024-12-01,Shahdara South,dry_non_recyclable,17856.0
+2025-01-01,Shahdara South,dry_non_recyclable,17856.0
+2025-02-01,Shahdara South,dry_non_recyclable,16128.0
+2025-03-01,Shahdara South,dry_non_recyclable,17856.0
+2025-04-01,Shahdara South,dry_non_recyclable,17280.0
+2025-05-01,Shahdara South,dry_non_recyclable,17856.0
+2025-06-01,Shahdara South,dry_non_recyclable,17280.0
+2025-07-01,Shahdara South,dry_non_recyclable,17856.0
+2025-08-01,Shahdara South,dry_non_recyclable,17856.0
+2025-09-01,Shahdara South,dry_non_recyclable,17280.0
+2025-10-01,Shahdara South,dry_non_recyclable,17856.0
+2025-11-01,Shahdara South,dry_non_recyclable,17280.0
+2025-12-01,Shahdara South,dry_non_recyclable,17856.0
+2024-01-01,Shahdara South,dry_recyclable,4464.0
+2024-02-01,Shahdara South,dry_recyclable,4176.0
+2024-03-01,Shahdara South,dry_recyclable,4464.0
+2024-04-01,Shahdara South,dry_recyclable,4320.0
+2024-05-01,Shahdara South,dry_recyclable,4464.0
+2024-06-01,Shahdara South,dry_recyclable,4320.0
+2024-07-01,Shahdara South,dry_recyclable,4464.0
+2024-08-01,Shahdara South,dry_recyclable,4464.0
+2024-09-01,Shahdara South,dry_recyclable,4320.0
+2024-10-01,Shahdara South,dry_recyclable,4464.0
+2024-11-01,Shahdara South,dry_recyclable,4320.0
+2024-12-01,Shahdara South,dry_recyclable,4464.0
+2025-01-01,Shahdara South,dry_recyclable,4464.0
+2025-02-01,Shahdara South,dry_recyclable,4032.0
+2025-03-01,Shahdara South,dry_recyclable,4464.0
+2025-04-01,Shahdara South,dry_recyclable,4320.0
+2025-05-01,Shahdara South,dry_recyclable,4464.0
+2025-06-01,Shahdara South,dry_recyclable,4320.0
+2025-07-01,Shahdara South,dry_recyclable,4464.0
+2025-08-01,Shahdara South,dry_recyclable,4464.0
+2025-09-01,Shahdara South,dry_recyclable,4320.0
+2025-10-01,Shahdara South,dry_recyclable,4464.0
+2025-11-01,Shahdara South,dry_recyclable,4320.0
+2025-12-01,Shahdara South,dry_recyclable,4464.0
+2024-01-01,Shahdara South,wet,14880.0
+2024-02-01,Shahdara South,wet,13920.0
+2024-03-01,Shahdara South,wet,14880.0
+2024-04-01,Shahdara South,wet,14400.0
+2024-05-01,Shahdara South,wet,14880.0
+2024-06-01,Shahdara South,wet,14400.0
+2024-07-01,Shahdara South,wet,14880.0
+2024-08-01,Shahdara South,wet,14880.0
+2024-09-01,Shahdara South,wet,14400.0
+2024-10-01,Shahdara South,wet,14880.0
+2024-11-01,Shahdara South,wet,14400.0
+2024-12-01,Shahdara South,wet,14880.0
+2025-01-01,Shahdara South,wet,14880.0
+2025-02-01,Shahdara South,wet,13440.0
+2025-03-01,Shahdara South,wet,14880.0
+2025-04-01,Shahdara South,wet,14400.0
+2025-05-01,Shahdara South,wet,14880.0
+2025-06-01,Shahdara South,wet,14400.0
+2025-07-01,Shahdara South,wet,14880.0
+2025-08-01,Shahdara South,wet,14880.0
+2025-09-01,Shahdara South,wet,14400.0
+2025-10-01,Shahdara South,wet,14880.0
+2025-11-01,Shahdara South,wet,14400.0
+2025-12-01,Shahdara South,wet,14880.0
+2024-01-01,South,MSW_total,27900.0
+2024-02-01,South,MSW_total,26100.0
+2024-03-01,South,MSW_total,27900.0
+2024-04-01,South,MSW_total,27000.0
+2024-05-01,South,MSW_total,27900.0
+2024-06-01,South,MSW_total,27000.0
+2024-07-01,South,MSW_total,27900.0
+2024-08-01,South,MSW_total,27900.0
+2024-09-01,South,MSW_total,27000.0
+2024-10-01,South,MSW_total,27900.0
+2024-11-01,South,MSW_total,27000.0
+2024-12-01,South,MSW_total,27900.0
+2025-01-01,South,MSW_total,27900.0
+2025-02-01,South,MSW_total,25200.0
+2025-03-01,South,MSW_total,27900.0
+2025-04-01,South,MSW_total,27000.0
+2025-05-01,South,MSW_total,27900.0
+2025-06-01,South,MSW_total,27000.0
+2025-07-01,South,MSW_total,27900.0
+2025-08-01,South,MSW_total,27900.0
+2025-09-01,South,MSW_total,27000.0
+2025-10-01,South,MSW_total,27900.0
+2025-11-01,South,MSW_total,27000.0
+2025-12-01,South,MSW_total,27900.0
+2024-01-01,South,dry_non_recyclable,13392.0
+2024-02-01,South,dry_non_recyclable,12528.0
+2024-03-01,South,dry_non_recyclable,13392.0
+2024-04-01,South,dry_non_recyclable,12960.0
+2024-05-01,South,dry_non_recyclable,13392.0
+2024-06-01,South,dry_non_recyclable,12960.0
+2024-07-01,South,dry_non_recyclable,13392.0
+2024-08-01,South,dry_non_recyclable,13392.0
+2024-09-01,South,dry_non_recyclable,12960.0
+2024-10-01,South,dry_non_recyclable,13392.0
+2024-11-01,South,dry_non_recyclable,12960.0
+2024-12-01,South,dry_non_recyclable,13392.0
+2025-01-01,South,dry_non_recyclable,13392.0
+2025-02-01,South,dry_non_recyclable,12096.0
+2025-03-01,South,dry_non_recyclable,13392.0
+2025-04-01,South,dry_non_recyclable,12960.0
+2025-05-01,South,dry_non_recyclable,13392.0
+2025-06-01,South,dry_non_recyclable,12960.0
+2025-07-01,South,dry_non_recyclable,13392.0
+2025-08-01,South,dry_non_recyclable,13392.0
+2025-09-01,South,dry_non_recyclable,12960.0
+2025-10-01,South,dry_non_recyclable,13392.0
+2025-11-01,South,dry_non_recyclable,12960.0
+2025-12-01,South,dry_non_recyclable,13392.0
+2024-01-01,South,dry_recyclable,3348.0
+2024-02-01,South,dry_recyclable,3132.0
+2024-03-01,South,dry_recyclable,3348.0
+2024-04-01,South,dry_recyclable,3240.0
+2024-05-01,South,dry_recyclable,3348.0
+2024-06-01,South,dry_recyclable,3240.0
+2024-07-01,South,dry_recyclable,3348.0
+2024-08-01,South,dry_recyclable,3348.0
+2024-09-01,South,dry_recyclable,3240.0
+2024-10-01,South,dry_recyclable,3348.0
+2024-11-01,South,dry_recyclable,3240.0
+2024-12-01,South,dry_recyclable,3348.0
+2025-01-01,South,dry_recyclable,3348.0
+2025-02-01,South,dry_recyclable,3024.0
+2025-03-01,South,dry_recyclable,3348.0
+2025-04-01,South,dry_recyclable,3240.0
+2025-05-01,South,dry_recyclable,3348.0
+2025-06-01,South,dry_recyclable,3240.0
+2025-07-01,South,dry_recyclable,3348.0
+2025-08-01,South,dry_recyclable,3348.0
+2025-09-01,South,dry_recyclable,3240.0
+2025-10-01,South,dry_recyclable,3348.0
+2025-11-01,South,dry_recyclable,3240.0
+2025-12-01,South,dry_recyclable,3348.0
+2024-01-01,South,wet,11160.0
+2024-02-01,South,wet,10440.0
+2024-03-01,South,wet,11160.0
+2024-04-01,South,wet,10800.0
+2024-05-01,South,wet,11160.0
+2024-06-01,South,wet,10800.0
+2024-07-01,South,wet,11160.0
+2024-08-01,South,wet,11160.0
+2024-09-01,South,wet,10800.0
+2024-10-01,South,wet,11160.0
+2024-11-01,South,wet,10800.0
+2024-12-01,South,wet,11160.0
+2025-01-01,South,wet,11160.0
+2025-02-01,South,wet,10080.0
+2025-03-01,South,wet,11160.0
+2025-04-01,South,wet,10800.0
+2025-05-01,South,wet,11160.0
+2025-06-01,South,wet,10800.0
+2025-07-01,South,wet,11160.0
+2025-08-01,South,wet,11160.0
+2025-09-01,South,wet,10800.0
+2025-10-01,South,wet,11160.0
+2025-11-01,South,wet,10800.0
+2025-12-01,South,wet,11160.0
+2024-01-01,T,MSW_total,4681.0
+2024-01-01,T,MSW_total,4681.0
+2024-02-01,T,MSW_total,4379.0
+2024-02-01,T,MSW_total,4379.0
+2024-03-01,T,MSW_total,4681.0
+2024-03-01,T,MSW_total,4681.0
+2024-04-01,T,MSW_total,4530.0
+2024-04-01,T,MSW_total,4530.0
+2024-05-01,T,MSW_total,4681.0
+2024-05-01,T,MSW_total,4681.0
+2024-06-01,T,MSW_total,4530.0
+2024-06-01,T,MSW_total,4530.0
+2024-07-01,T,MSW_total,4681.0
+2024-07-01,T,MSW_total,4681.0
+2024-08-01,T,MSW_total,4681.0
+2024-08-01,T,MSW_total,4681.0
+2024-09-01,T,MSW_total,4530.0
+2024-09-01,T,MSW_total,4530.0
+2024-10-01,T,MSW_total,4681.0
+2024-10-01,T,MSW_total,4681.0
+2024-11-01,T,MSW_total,4530.0
+2024-11-01,T,MSW_total,4530.0
+2024-12-01,T,MSW_total,4681.0
+2024-12-01,T,MSW_total,4681.0
+2025-01-01,T,MSW_total,4681.0
+2025-01-01,T,MSW_total,4681.0
+2025-02-01,T,MSW_total,4228.0
+2025-02-01,T,MSW_total,4228.0
+2025-03-01,T,MSW_total,4681.0
+2025-03-01,T,MSW_total,4681.0
+2025-04-01,T,MSW_total,4530.0
+2025-04-01,T,MSW_total,4530.0
+2025-05-01,T,MSW_total,4681.0
+2025-05-01,T,MSW_total,4681.0
+2025-06-01,T,MSW_total,4530.0
+2025-06-01,T,MSW_total,4530.0
+2025-07-01,T,MSW_total,4681.0
+2025-07-01,T,MSW_total,4681.0
+2025-08-01,T,MSW_total,4681.0
+2025-08-01,T,MSW_total,4681.0
+2025-09-01,T,MSW_total,4530.0
+2025-09-01,T,MSW_total,4530.0
+2025-10-01,T,MSW_total,4681.0
+2025-10-01,T,MSW_total,4681.0
+2025-11-01,T,MSW_total,4530.0
+2025-11-01,T,MSW_total,4530.0
+2025-12-01,T,MSW_total,4681.0
+2025-12-01,T,MSW_total,4681.0
+2024-01-01,T,dry_non_recyclable,2246.88
+2024-02-01,T,dry_non_recyclable,2101.92
+2024-03-01,T,dry_non_recyclable,2246.88
+2024-04-01,T,dry_non_recyclable,2174.4
+2024-05-01,T,dry_non_recyclable,2246.88
+2024-06-01,T,dry_non_recyclable,2174.4
+2024-07-01,T,dry_non_recyclable,2246.88
+2024-08-01,T,dry_non_recyclable,2246.88
+2024-09-01,T,dry_non_recyclable,2174.4
+2024-10-01,T,dry_non_recyclable,2246.88
+2024-11-01,T,dry_non_recyclable,2174.4
+2024-12-01,T,dry_non_recyclable,2246.88
+2025-01-01,T,dry_non_recyclable,2246.88
+2025-02-01,T,dry_non_recyclable,2029.44
+2025-03-01,T,dry_non_recyclable,2246.88
+2025-04-01,T,dry_non_recyclable,2174.4
+2025-05-01,T,dry_non_recyclable,2246.88
+2025-06-01,T,dry_non_recyclable,2174.4
+2025-07-01,T,dry_non_recyclable,2246.88
+2025-08-01,T,dry_non_recyclable,2246.88
+2025-09-01,T,dry_non_recyclable,2174.4
+2025-10-01,T,dry_non_recyclable,2246.88
+2025-11-01,T,dry_non_recyclable,2174.4
+2025-12-01,T,dry_non_recyclable,2246.88
+2024-01-01,T,dry_recyclable,561.72
+2024-02-01,T,dry_recyclable,525.48
+2024-03-01,T,dry_recyclable,561.72
+2024-04-01,T,dry_recyclable,543.6
+2024-05-01,T,dry_recyclable,561.72
+2024-06-01,T,dry_recyclable,543.6
+2024-07-01,T,dry_recyclable,561.72
+2024-08-01,T,dry_recyclable,561.72
+2024-09-01,T,dry_recyclable,543.6
+2024-10-01,T,dry_recyclable,561.72
+2024-11-01,T,dry_recyclable,543.6
+2024-12-01,T,dry_recyclable,561.72
+2025-01-01,T,dry_recyclable,561.72
+2025-02-01,T,dry_recyclable,507.36
+2025-03-01,T,dry_recyclable,561.72
+2025-04-01,T,dry_recyclable,543.6
+2025-05-01,T,dry_recyclable,561.72
+2025-06-01,T,dry_recyclable,543.6
+2025-07-01,T,dry_recyclable,561.72
+2025-08-01,T,dry_recyclable,561.72
+2025-09-01,T,dry_recyclable,543.6
+2025-10-01,T,dry_recyclable,561.72
+2025-11-01,T,dry_recyclable,543.6
+2025-12-01,T,dry_recyclable,561.72
+2024-01-01,T,wet,1872.3999999999999
+2024-02-01,T,wet,1751.6
+2024-03-01,T,wet,1872.3999999999999
+2024-04-01,T,wet,1812.0
+2024-05-01,T,wet,1872.3999999999999
+2024-06-01,T,wet,1812.0
+2024-07-01,T,wet,1872.3999999999999
+2024-08-01,T,wet,1872.3999999999999
+2024-09-01,T,wet,1812.0
+2024-10-01,T,wet,1872.3999999999999
+2024-11-01,T,wet,1812.0
+2024-12-01,T,wet,1872.3999999999999
+2025-01-01,T,wet,1872.3999999999999
+2025-02-01,T,wet,1691.2
+2025-03-01,T,wet,1872.3999999999999
+2025-04-01,T,wet,1812.0
+2025-05-01,T,wet,1872.3999999999999
+2025-06-01,T,wet,1812.0
+2025-07-01,T,wet,1872.3999999999999
+2025-08-01,T,wet,1872.3999999999999
+2025-09-01,T,wet,1812.0
+2025-10-01,T,wet,1872.3999999999999
+2025-11-01,T,wet,1812.0
+2025-12-01,T,wet,1872.3999999999999
+2024-01-01,West,MSW_total,27900.0
+2024-02-01,West,MSW_total,26100.0
+2024-03-01,West,MSW_total,27900.0
+2024-04-01,West,MSW_total,27000.0
+2024-05-01,West,MSW_total,27900.0
+2024-06-01,West,MSW_total,27000.0
+2024-07-01,West,MSW_total,27900.0
+2024-08-01,West,MSW_total,27900.0
+2024-09-01,West,MSW_total,27000.0
+2024-10-01,West,MSW_total,27900.0
+2024-11-01,West,MSW_total,27000.0
+2024-12-01,West,MSW_total,27900.0
+2025-01-01,West,MSW_total,27900.0
+2025-02-01,West,MSW_total,25200.0
+2025-03-01,West,MSW_total,27900.0
+2025-04-01,West,MSW_total,27000.0
+2025-05-01,West,MSW_total,27900.0
+2025-06-01,West,MSW_total,27000.0
+2025-07-01,West,MSW_total,27900.0
+2025-08-01,West,MSW_total,27900.0
+2025-09-01,West,MSW_total,27000.0
+2025-10-01,West,MSW_total,27900.0
+2025-11-01,West,MSW_total,27000.0
+2025-12-01,West,MSW_total,27900.0
+2024-01-01,West,dry_non_recyclable,13392.0
+2024-02-01,West,dry_non_recyclable,12528.0
+2024-03-01,West,dry_non_recyclable,13392.0
+2024-04-01,West,dry_non_recyclable,12960.0
+2024-05-01,West,dry_non_recyclable,13392.0
+2024-06-01,West,dry_non_recyclable,12960.0
+2024-07-01,West,dry_non_recyclable,13392.0
+2024-08-01,West,dry_non_recyclable,13392.0
+2024-09-01,West,dry_non_recyclable,12960.0
+2024-10-01,West,dry_non_recyclable,13392.0
+2024-11-01,West,dry_non_recyclable,12960.0
+2024-12-01,West,dry_non_recyclable,13392.0
+2025-01-01,West,dry_non_recyclable,13392.0
+2025-02-01,West,dry_non_recyclable,12096.0
+2025-03-01,West,dry_non_recyclable,13392.0
+2025-04-01,West,dry_non_recyclable,12960.0
+2025-05-01,West,dry_non_recyclable,13392.0
+2025-06-01,West,dry_non_recyclable,12960.0
+2025-07-01,West,dry_non_recyclable,13392.0
+2025-08-01,West,dry_non_recyclable,13392.0
+2025-09-01,West,dry_non_recyclable,12960.0
+2025-10-01,West,dry_non_recyclable,13392.0
+2025-11-01,West,dry_non_recyclable,12960.0
+2025-12-01,West,dry_non_recyclable,13392.0
+2024-01-01,West,dry_recyclable,3348.0
+2024-02-01,West,dry_recyclable,3132.0
+2024-03-01,West,dry_recyclable,3348.0
+2024-04-01,West,dry_recyclable,3240.0
+2024-05-01,West,dry_recyclable,3348.0
+2024-06-01,West,dry_recyclable,3240.0
+2024-07-01,West,dry_recyclable,3348.0
+2024-08-01,West,dry_recyclable,3348.0
+2024-09-01,West,dry_recyclable,3240.0
+2024-10-01,West,dry_recyclable,3348.0
+2024-11-01,West,dry_recyclable,3240.0
+2024-12-01,West,dry_recyclable,3348.0
+2025-01-01,West,dry_recyclable,3348.0
+2025-02-01,West,dry_recyclable,3024.0
+2025-03-01,West,dry_recyclable,3348.0
+2025-04-01,West,dry_recyclable,3240.0
+2025-05-01,West,dry_recyclable,3348.0
+2025-06-01,West,dry_recyclable,3240.0
+2025-07-01,West,dry_recyclable,3348.0
+2025-08-01,West,dry_recyclable,3348.0
+2025-09-01,West,dry_recyclable,3240.0
+2025-10-01,West,dry_recyclable,3348.0
+2025-11-01,West,dry_recyclable,3240.0
+2025-12-01,West,dry_recyclable,3348.0
+2024-01-01,West,wet,11160.0
+2024-02-01,West,wet,10440.0
+2024-03-01,West,wet,11160.0
+2024-04-01,West,wet,10800.0
+2024-05-01,West,wet,11160.0
+2024-06-01,West,wet,10800.0
+2024-07-01,West,wet,11160.0
+2024-08-01,West,wet,11160.0
+2024-09-01,West,wet,10800.0
+2024-10-01,West,wet,11160.0
+2024-11-01,West,wet,10800.0
+2024-12-01,West,wet,11160.0
+2025-01-01,West,wet,11160.0
+2025-02-01,West,wet,10080.0
+2025-03-01,West,wet,11160.0
+2025-04-01,West,wet,10800.0
+2025-05-01,West,wet,11160.0
+2025-06-01,West,wet,10800.0
+2025-07-01,West,wet,11160.0
+2025-08-01,West,wet,11160.0
+2025-09-01,West,wet,10800.0
+2025-10-01,West,wet,11160.0
+2025-11-01,West,wet,10800.0
+2025-12-01,West,wet,11160.0

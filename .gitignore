@@ -23,11 +23,6 @@ env/
 # Logs
 *.log
 
-# Local data outputs (keep preview samples tracked via negation rules)
-data/raw/
-!data/raw/*_csv_preview.csv
-data/processed/
-
 # Derived artefacts
 models/
 reports/

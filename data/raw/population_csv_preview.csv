@@ -1,0 +1,21 @@
+city,zone_id,population_2025,population_source_value,population_source_year,land_area_km2,land_area_source
+Delhi,Central,1584479,1584479,2023,26.5,Delhi MCD reports 2023
+Delhi,City SP,604933,604933,2023,27.6,Delhi MCD reports 2023
+Delhi,Civil Line,1337940,1337940,2023,40.6,Delhi MCD reports 2023
+Delhi,Karol Bagh,904480,904480,2023,13.4,Delhi MCD reports 2023
+Delhi,Keshavpuram,1103615,1103615,2023,12.5,Delhi MCD reports 2023
+Delhi,Najafgarh,1466223,1466223,2023,129.0,Delhi MCD reports 2023
+Delhi,Narela,3047052,3047052,2023,81.8,Delhi MCD reports 2023
+Delhi,Rohini,2017010,2017010,2023,60.3,Delhi MCD reports 2023
+Delhi,Shahdara North,2035747,2035747,2023,24.7,Delhi MCD reports 2023
+Delhi,Shahdara South,2006488,2006488,2023,43.7,Delhi MCD reports 2023
+Delhi,South,1459624,1459624,2023,65.6,Delhi MCD reports 2023
+Delhi,West,1703735,1703735,2023,68.8,Delhi MCD reports 2023
+Mumbai,A,192830,192830,2022,3.98,MyBMC ward page
+Mumbai,B,132667,132667,2022,2.47,MyBMC ward page
+Mumbai,C,173180,173180,2022,1.78,MyBMC ward page
+Mumbai,D,361519,361519,2022,7.35,MyBMC ward page
+Mumbai,E,409900,409900,2022,7.40,MyBMC ward page
+Mumbai,F/N,551383,551383,2022,9.95,MyBMC ward page
+Mumbai,F/S,376221,376221,2022,7.35,MyBMC ward page
+Mumbai,G/N,624345,624345,2022,9.65,MyBMC ward page

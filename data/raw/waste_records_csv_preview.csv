@@ -1,0 +1,169 @@
+city,zone_id,collection_type,tonnage_tpd
+Delhi,Central,MSW_total,1000.0
+Delhi,Central,wet,400.0
+Delhi,Central,dry_non_recyclable,480.0
+Delhi,Central,dry_recyclable,120.0
+Delhi,City SP,MSW_total,950.0
+Delhi,City SP,wet,380.0
+Delhi,City SP,dry_non_recyclable,456.0
+Delhi,City SP,dry_recyclable,114.0
+Delhi,Civil Line,MSW_total,800.0
+Delhi,Civil Line,wet,320.0
+Delhi,Civil Line,dry_non_recyclable,384.0
+Delhi,Civil Line,dry_recyclable,96.0
+Delhi,Karol Bagh,MSW_total,850.0
+Delhi,Karol Bagh,wet,340.0
+Delhi,Karol Bagh,dry_non_recyclable,408.0
+Delhi,Karol Bagh,dry_recyclable,102.0
+Delhi,Keshavpuram,MSW_total,800.0
+Delhi,Keshavpuram,wet,320.0
+Delhi,Keshavpuram,dry_non_recyclable,384.0
+Delhi,Keshavpuram,dry_recyclable,96.0
+Delhi,Najafgarh,MSW_total,900.0
+Delhi,Najafgarh,wet,360.0
+Delhi,Najafgarh,dry_non_recyclable,432.0
+Delhi,Najafgarh,dry_recyclable,108.0
+Delhi,Narela,MSW_total,500.0
+Delhi,Narela,wet,200.0
+Delhi,Narela,dry_non_recyclable,240.0
+Delhi,Narela,dry_recyclable,60.0
+Delhi,Rohini,MSW_total,950.0
+Delhi,Rohini,wet,380.0
+Delhi,Rohini,dry_non_recyclable,456.0
+Delhi,Rohini,dry_recyclable,114.0
+Delhi,Shahdara North,MSW_total,1250.0
+Delhi,Shahdara North,wet,500.0
+Delhi,Shahdara North,dry_non_recyclable,600.0
+Delhi,Shahdara North,dry_recyclable,150.0
+Delhi,Shahdara South,MSW_total,1200.0
+Delhi,Shahdara South,wet,480.0
+Delhi,Shahdara South,dry_non_recyclable,576.0
+Delhi,Shahdara South,dry_recyclable,144.0
+Delhi,South,MSW_total,900.0
+Delhi,South,wet,360.0
+Delhi,South,dry_non_recyclable,432.0
+Delhi,South,dry_recyclable,108.0
+Delhi,West,MSW_total,900.0
+Delhi,West,wet,360.0
+Delhi,West,dry_non_recyclable,432.0
+Delhi,West,dry_recyclable,108.0
+Mumbai,A,MSW_total,174.0
+Mumbai,B,MSW_total,112.0
+Mumbai,C,MSW_total,128.0
+Mumbai,D,MSW_total,203.0
+Mumbai,E,MSW_total,253.0
+Mumbai,F/N,MSW_total,265.0
+Mumbai,F/S,MSW_total,163.0
+Mumbai,G/N,MSW_total,459.0
+Mumbai,G/S,MSW_total,212.0
+Mumbai,H/E,MSW_total,314.0
+Mumbai,H/W,MSW_total,243.0
+Mumbai,K/E,MSW_total,441.0
+Mumbai,K/W,MSW_total,405.0
+Mumbai,P/N,MSW_total,435.0
+Mumbai,P/S,MSW_total,267.0
+Mumbai,R/C,MSW_total,264.0
+Mumbai,R/N,MSW_total,163.0
+Mumbai,R/S,MSW_total,268.0
+Mumbai,L,MSW_total,491.0
+Mumbai,M/E,MSW_total,323.0
+Mumbai,M/W,MSW_total,208.0
+Mumbai,N,MSW_total,182.0
+Mumbai,S,MSW_total,263.0
+Mumbai,T,MSW_total,151.0
+Mumbai,A,MSW_total,174.0
+Mumbai,A,wet,69.6
+Mumbai,A,dry_non_recyclable,83.52
+Mumbai,A,dry_recyclable,20.88
+Mumbai,B,MSW_total,112.0
+Mumbai,B,wet,44.8
+Mumbai,B,dry_non_recyclable,53.76
+Mumbai,B,dry_recyclable,13.44
+Mumbai,C,MSW_total,128.0
+Mumbai,C,wet,51.2
+Mumbai,C,dry_non_recyclable,61.44
+Mumbai,C,dry_recyclable,15.36
+Mumbai,D,MSW_total,203.0
+Mumbai,D,wet,81.2
+Mumbai,D,dry_non_recyclable,97.44
+Mumbai,D,dry_recyclable,24.36
+Mumbai,E,MSW_total,253.0
+Mumbai,E,wet,101.2
+Mumbai,E,dry_non_recyclable,121.44
+Mumbai,E,dry_recyclable,30.36
+Mumbai,F/N,MSW_total,265.0
+Mumbai,F/N,wet,106.0
+Mumbai,F/N,dry_non_recyclable,127.2
+Mumbai,F/N,dry_recyclable,31.8
+Mumbai,F/S,MSW_total,163.0
+Mumbai,F/S,wet,65.2
+Mumbai,F/S,dry_non_recyclable,78.24
+Mumbai,F/S,dry_recyclable,19.56
+Mumbai,G/N,MSW_total,459.0
+Mumbai,G/N,wet,183.6
+Mumbai,G/N,dry_non_recyclable,220.32
+Mumbai,G/N,dry_recyclable,55.08
+Mumbai,G/S,MSW_total,212.0
+Mumbai,G/S,wet,84.8
+Mumbai,G/S,dry_non_recyclable,101.76
+Mumbai,G/S,dry_recyclable,25.44
+Mumbai,H/E,MSW_total,314.0
+Mumbai,H/E,wet,125.6
+Mumbai,H/E,dry_non_recyclable,150.72
+Mumbai,H/E,dry_recyclable,37.68
+Mumbai,H/W,MSW_total,243.0
+Mumbai,H/W,wet,97.2
+Mumbai,H/W,dry_non_recyclable,116.64
+Mumbai,H/W,dry_recyclable,29.16
+Mumbai,K/E,MSW_total,441.0
+Mumbai,K/E,wet,176.4
+Mumbai,K/E,dry_non_recyclable,211.68
+Mumbai,K/E,dry_recyclable,52.92
+Mumbai,K/W,MSW_total,405.0
+Mumbai,K/W,wet,162.0
+Mumbai,K/W,dry_non_recyclable,194.4
+Mumbai,K/W,dry_recyclable,48.6
+Mumbai,P/N,MSW_total,435.0
+Mumbai,P/N,wet,174.0
+Mumbai,P/N,dry_non_recyclable,208.8
+Mumbai,P/N,dry_recyclable,52.2
+Mumbai,P/S,MSW_total,267.0
+Mumbai,P/S,wet,106.8
+Mumbai,P/S,dry_non_recyclable,128.16
+Mumbai,P/S,dry_recyclable,32.04
+Mumbai,R/C,MSW_total,264.0
+Mumbai,R/C,wet,105.6
+Mumbai,R/C,dry_non_recyclable,126.72
+Mumbai,R/C,dry_recyclable,31.68
+Mumbai,R/N,MSW_total,163.0
+Mumbai,R/N,wet,65.2
+Mumbai,R/N,dry_non_recyclable,78.24
+Mumbai,R/N,dry_recyclable,19.56
+Mumbai,R/S,MSW_total,268.0
+Mumbai,R/S,wet,107.2
+Mumbai,R/S,dry_non_recyclable,128.64
+Mumbai,R/S,dry_recyclable,32.16
+Mumbai,L,MSW_total,491.0
+Mumbai,L,wet,196.4
+Mumbai,L,dry_non_recyclable,235.68
+Mumbai,L,dry_recyclable,58.92
+Mumbai,M/E,MSW_total,323.0
+Mumbai,M/E,wet,129.2
+Mumbai,M/E,dry_non_recyclable,155.04
+Mumbai,M/E,dry_recyclable,38.76
+Mumbai,M/W,MSW_total,208.0
+Mumbai,M/W,wet,83.2
+Mumbai,M/W,dry_non_recyclable,99.84
+Mumbai,M/W,dry_recyclable,24.96
+Mumbai,N,MSW_total,182.0
+Mumbai,N,wet,72.8
+Mumbai,N,dry_non_recyclable,87.36
+Mumbai,N,dry_recyclable,21.84
+Mumbai,S,MSW_total,263.0
+Mumbai,S,wet,105.2
+Mumbai,S,dry_non_recyclable,126.24
+Mumbai,S,dry_recyclable,31.56
+Mumbai,T,MSW_total,151.0
+Mumbai,T,wet,60.4
+Mumbai,T,dry_non_recyclable,72.48
+Mumbai,T,dry_recyclable,18.12
