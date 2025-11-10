@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Streamlit runtime artifacts
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Local data outputs (keep preview samples tracked via negation rules)
+data/raw/
+!data/raw/*_csv_preview.csv
+data/processed/
+
+# Derived artefacts
+models/
+reports/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
